@@ -24,6 +24,11 @@ def read_snapshot(path: Path):
     }
 
 
+def select_reference_records(raw: pd.DataFrame) -> pd.DataFrame:
+    """Keep the original order and index of records represented in Cleaned."""
+    return raw.loc[raw["release_date"].ne("") & raw["total_sales"].ne("")]
+
+
 def compare_records(raw: pd.DataFrame, cleaned: pd.DataFrame) -> dict:
     shared_required = {*TEXT_FIELDS, "total_sales", "critic_score"}
     for name, table, date_field in (("Raw", raw, "release_date"), ("Cleaned", cleaned, "release_year")):
@@ -31,7 +36,7 @@ def compare_records(raw: pd.DataFrame, cleaned: pd.DataFrame) -> dict:
         if missing:
             raise ValueError(f"{name} is missing columns: {', '.join(missing)}")
 
-    eligible = raw.loc[raw["release_date"].ne("") & raw["total_sales"].ne("")]
+    eligible = select_reference_records(raw)
     if eligible.empty or len(eligible) != len(cleaned):
         raise ValueError(f"Cannot align {len(eligible):,} eligible Raw records with {len(cleaned):,} Cleaned records.")
 
