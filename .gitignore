@@ -5,3 +5,5 @@ __pycache__/
 .env
 data/raw/
 data/processed/
+data/processed-rebuild/
+data/.prepare-r06-*/
