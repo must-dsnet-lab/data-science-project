@@ -20,21 +20,26 @@ OUTPUT_DIR = ROOT / "reports" / "r07_global_sales"
 YEAR_START, YEAR_END = 2000, 2015
 
 
-def load_training_sales(input_dir: Path) -> tuple[list[Decimal], str]:
+def load_training_records(input_dir: Path) -> tuple[list[dict[str, str]], str]:
     manifest = json.loads((input_dir / "dataset_manifest.json").read_text(encoding="utf-8"))
     main_csv = (input_dir / "games_main.csv").read_bytes()
     if hashlib.sha256(main_csv).hexdigest() != manifest["artifacts_sha256"]["games_main.csv"]:
         raise ValueError("games_main.csv does not match the SHA-256 in the dataset manifest.")
 
     rows = csv.DictReader(io.StringIO(main_csv.decode("utf-8"), newline=""))
+    training = [row for row in rows if YEAR_START <= int(row["release_year"]) <= YEAR_END]
+    return training, manifest["dataset_version"]
+
+
+def load_training_sales(input_dir: Path) -> tuple[list[Decimal], str]:
+    training, version = load_training_records(input_dir)
     sales = []
-    for row in rows:
-        if YEAR_START <= int(row["release_year"]) <= YEAR_END:
-            value = Decimal(row["total_sales"])
-            if not value.is_finite() or value < 0:
-                raise ValueError(f"Invalid total sales at source record {row['source_row']}.")
-            sales.append(value)
-    return sales, manifest["dataset_version"]
+    for row in training:
+        value = Decimal(row["total_sales"])
+        if not value.is_finite() or value < 0:
+            raise ValueError(f"Invalid total sales at source record {row['source_row']}.")
+        sales.append(value)
+    return sales, version
 
 
 def summarize_sales(sales: list[Decimal]) -> tuple[list[dict], dict]:
