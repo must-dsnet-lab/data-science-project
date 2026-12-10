@@ -2,7 +2,6 @@
 
 import argparse
 import csv
-import hashlib
 import io
 import json
 from decimal import Decimal, InvalidOperation
@@ -14,19 +13,14 @@ from matplotlib.backends.backend_agg import FigureCanvasAgg
 from matplotlib.figure import Figure
 from matplotlib.ticker import PercentFormatter
 
-ROOT = Path(__file__).resolve().parent
-INPUT_DIR = ROOT / "data" / "processed-rebuild"
+from sample_data import INPUT_DIR, ROOT, TRAIN_YEARS, load_main_records
+
 OUTPUT_DIR = ROOT / "reports" / "r07_global_sales"
-YEAR_START, YEAR_END = 2000, 2015
+YEAR_START, YEAR_END = TRAIN_YEARS
 
 
 def load_training_records(input_dir: Path) -> tuple[list[dict[str, str]], str]:
-    manifest = json.loads((input_dir / "dataset_manifest.json").read_text(encoding="utf-8"))
-    main_csv = (input_dir / "games_main.csv").read_bytes()
-    if hashlib.sha256(main_csv).hexdigest() != manifest["artifacts_sha256"]["games_main.csv"]:
-        raise ValueError("games_main.csv does not match the SHA-256 in the dataset manifest.")
-
-    rows = csv.DictReader(io.StringIO(main_csv.decode("utf-8"), newline=""))
+    rows, manifest = load_main_records(input_dir)
     training = [row for row in rows if YEAR_START <= int(row["release_year"]) <= YEAR_END]
     return training, manifest["dataset_version"]
 
