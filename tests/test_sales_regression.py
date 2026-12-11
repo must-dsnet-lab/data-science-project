@@ -2,7 +2,7 @@ import unittest
 
 import numpy as np
 
-from train_sales_regression import fit_feature_encoder, fit_ridge
+from train_sales_regression import fit_feature_encoder, fit_ridge, summarize_regression
 
 
 def metadata(**changes):
@@ -39,3 +39,24 @@ class SalesRegressionTests(unittest.TestCase):
 
         np.testing.assert_allclose(model.predict([first, second]), [1.25, 1.25])
         np.testing.assert_array_equal(model.encoder.transform([first]), model.encoder.transform([second]))
+
+    def test_scores_ps4_japan_labels_with_a_baseline_fitted_on_all_platforms(self):
+        rows = [
+            metadata(record_id="a", title_group="phi", jp_sales="0.0", na_sales="90.0"),
+            metadata(record_id="b", title_group="phi", jp_sales="2.0", na_sales="90.0"),
+            metadata(record_id="c", title_group="eta", jp_sales="4.0", na_sales="90.0", console_key="ps3"),
+            metadata(record_id="d", title_group="delta", jp_sales="6.0", na_sales="90.0", console_key="ps3"),
+            metadata(record_id="e", title_group="alpha", jp_sales="8.0", na_sales="90.0", console_key="x360"),
+            metadata(record_id="f", title_group="beta", jp_sales="10.0", na_sales="90.0", console_key="x360"),
+            metadata(record_id="g", title_group="omega", jp_sales="", na_sales="90.0"),
+        ]
+
+        result = summarize_regression(rows, "jp_sales", include_ps4=True)
+
+        self.assertEqual(result["observed_target_records"], 6)
+        self.assertEqual(result["full_training_median_million"], "5.000000")
+        self.assertEqual(result["ps4_validation"]["records"], 2)
+        self.assertEqual(result["ps4_validation"]["title_groups"], 1)
+        self.assertEqual(result["ps4_validation"]["median_mae_million"], "6.000000")
+        revised_na = [{**row, "na_sales": "1000.0"} for row in rows]
+        self.assertEqual(summarize_regression(revised_na, "jp_sales", include_ps4=True), result)

@@ -19,6 +19,10 @@ MIN_CATEGORY_COUNT = 10
 RIDGE_PENALTY = 10.0
 SALES_SCALE_MILLION = 0.01
 OUTPUT = ROOT / "reports" / "r11_sales_regression" / "na_ridge_regression.json"
+EXAMPLE_PS4 = {
+    "console_key": "ps4", "genre": "Action", "publisher": "Example Studio (unseen)",
+    "developer": "", "release_year": "2015",
+}
 
 
 @dataclass(frozen=True)
@@ -85,10 +89,7 @@ def fit_ridge(records: list[GameRecord], sales: np.ndarray) -> SalesRidge:
 
 
 def explain_example(model: SalesRidge) -> dict:
-    example = {
-        "console_key": "ps4", "genre": "Action", "publisher": "Example Studio (unseen)",
-        "developer": "", "release_year": "2015",
-    }
+    example = EXAMPLE_PS4.copy()
     encoded = model.encoder.transform([example])[0]
     active = {
         name: round(float(value), 6)
@@ -102,19 +103,28 @@ def explain_example(model: SalesRidge) -> dict:
     }
 
 
-def summarize_regression(training: list[GameRecord]) -> dict:
-    baseline = summarize_baseline(training)
-    observed = observed_target_records(training, TARGET)
+def summarize_regression(training: list[GameRecord], target: str = TARGET, *, include_ps4: bool = False) -> dict:
+    baseline = summarize_baseline(training, target)
+    observed = observed_target_records(training, target)
     folds = grouped_validation_folds(observed)
     results = []
     total_absolute_error = 0.0
+    ps4_records = []
+    ps4_median_error = 0.0
+    ps4_ridge_error = 0.0
     for index, (validation, reference) in enumerate(zip(folds, baseline["folds"], strict=True)):
         fitting = [row for fold in folds[:index] + folds[index + 1:] for row in fold]
-        fit_sales = np.array([float(row[TARGET]) for row in fitting])
-        validation_sales = np.array([float(row[TARGET]) for row in validation])
+        fit_sales = np.array([float(row[target]) for row in fitting])
+        validation_sales = np.array([float(row[target]) for row in validation])
         model = fit_ridge(fitting, fit_sales)
-        absolute_error = float(np.abs(model.predict(validation) - validation_sales).sum())
+        errors = np.abs(model.predict(validation) - validation_sales)
+        absolute_error = float(errors.sum())
         total_absolute_error += absolute_error
+        if include_ps4:
+            ps4 = [row["console_key"] == "ps4" for row in validation]
+            ps4_records.extend(row for row, eligible in zip(validation, ps4, strict=True) if eligible)
+            ps4_median_error += float(np.abs(validation_sales[ps4] - np.median(fit_sales)).sum())
+            ps4_ridge_error += float(errors[ps4].sum())
         results.append({
             "fold": reference["fold"],
             "fit_records": len(fitting),
@@ -126,8 +136,8 @@ def summarize_regression(training: list[GameRecord]) -> dict:
             "ridge_mae_million": f"{absolute_error / len(validation):.6f}",
         })
 
-    full_model = fit_ridge(observed, np.array([float(row[TARGET]) for row in observed]))
-    return {
+    full_model = fit_ridge(observed, np.array([float(row[target]) for row in observed]))
+    report = {
         "observed_target_records": len(observed),
         "observed_title_groups": baseline["observed_title_groups"],
         "median_validation_mae_million": baseline["validation_mae_million"],
@@ -135,6 +145,17 @@ def summarize_regression(training: list[GameRecord]) -> dict:
         "folds": results,
         "illustrative_training_window_prediction": explain_example(full_model),
     }
+    if include_ps4:
+        count = len(ps4_records)
+        report["full_training_median_million"] = baseline["full_training_median_million"]
+        report["ps4_validation"] = {
+            "records": count,
+            "title_groups": len({row["title_group"] for row in ps4_records}),
+            "record_ids_sha256": record_ids_sha256(ps4_records),
+            "median_mae_million": f"{ps4_median_error / count:.6f}" if count else None,
+            "ridge_mae_million": f"{ps4_ridge_error / count:.6f}" if count else None,
+        }
+    return report
 
 
 def main() -> None:

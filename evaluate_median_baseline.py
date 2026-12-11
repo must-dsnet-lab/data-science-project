@@ -30,10 +30,10 @@ def grouped_validation_folds(records: list[GameRecord]) -> list[list[GameRecord]
     return folds
 
 
-def summarize_baseline(training: list[GameRecord]) -> dict:
-    observed = observed_target_records(training, TARGET)
+def summarize_baseline(training: list[GameRecord], target: str = TARGET) -> dict:
+    observed = observed_target_records(training, target)
     folds = grouped_validation_folds(observed)
-    fold_sales = [[Decimal(row[TARGET]) for row in fold] for fold in folds]
+    fold_sales = [[Decimal(row[target]) for row in fold] for fold in folds]
     all_sales = list(chain.from_iterable(fold_sales))
 
     fold_results = []
