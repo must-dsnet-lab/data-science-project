@@ -7,7 +7,8 @@ import json
 from pathlib import Path
 from tempfile import TemporaryDirectory
 
-ROOT = Path(__file__).resolve().parent
+from src.paths import ROOT
+
 INPUT_DIR = ROOT / "data" / "processed-rebuild"
 TRAIN_YEARS = (2000, 2015)
 GameRecord = dict[str, str]

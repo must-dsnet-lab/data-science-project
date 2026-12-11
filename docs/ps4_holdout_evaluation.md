@@ -39,7 +39,7 @@
 
 ```powershell
 .\.venv\Scripts\python.exe -m unittest discover -s tests -v
-.\.venv\Scripts\python.exe .\evaluate_ps4_holdout.py
+.\.venv\Scripts\python.exe -m src.modeling.evaluate_ps4_holdout
 ```
 
 运行报告包含各区训练与测试样本数、测试记录指纹、四区可比子集指纹、领先地区计数及更高精度的示例输出。 [PS4 留出评估报告](../reports/r13_ps4_holdout/ps4_holdout_evaluation.json)

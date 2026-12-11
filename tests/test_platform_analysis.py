@@ -1,6 +1,6 @@
 import unittest
 
-from platform_analysis import filter_records, global_breakdown, global_overview
+from src.analysis.platform_analysis import filter_records, global_breakdown, global_overview
 
 
 def release(year, platform="ps4", genre="Action", sales="0", title="game"):

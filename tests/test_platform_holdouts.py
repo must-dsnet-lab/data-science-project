@@ -1,7 +1,7 @@
 import unittest
 
-from evaluate_platform_holdouts import evaluate_platforms
-from split_model_data import REGION_TARGETS
+from src.modeling.evaluate_platform_holdouts import evaluate_platforms
+from src.modeling.split_model_data import REGION_TARGETS
 
 
 def release(platform, record_id, sales, year, **overrides):

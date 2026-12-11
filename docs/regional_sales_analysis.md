@@ -23,7 +23,7 @@
 在装有 `requirements-eda.txt` 的 Python 3.12 环境中，从项目根目录运行：
 
 ```powershell
-python analyze_regional_sales.py
+python -m src.analysis.analyze_regional_sales
 ```
 
 脚本复用 R07 的样本清单校验与年份筛选，默认将总体比较图和包含两个分析范围的汇总表写入 `reports/r08_regional_sales/`。

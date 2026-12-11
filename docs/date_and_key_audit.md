@@ -24,7 +24,7 @@
 在仓库根目录用项目的 Python 环境运行。脚本默认读取 `data/raw/` 中的 Raw CSV。
 
 ```powershell
-python audit_dates_keys.py
+python -m src.data.audit_dates_keys
 ```
 
 输出文件指纹、两列日期审查结果、标题组与重复候选统计，以及两组可回查的原始记录。

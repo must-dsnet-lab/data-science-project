@@ -9,6 +9,12 @@
 - Yu Cuiyu 负责编制标题分组切分、建模、评估和误差分析。
 - 保留其他成员的进行中改动。提交时检查暂存区，确认只包含本批文件。推送、合并和课程提交按团队当前授权执行。
 
+## 目录与入口
+
+- 数据、分析、建模和页面模块分别放在 `src/data/`、`src/analysis/`、`src/modeling/` 和 `src/app/`。环境检查脚本放在 `scripts/`。
+- 在仓库根目录用 `python -m src.<目录>.<模块>` 运行相应模块，用 `python -m streamlit run dashboard.py` 启动页面。
+- 移动代码后同步检查 README、文档中的复现命令和测试入口。
+
 ## 数据与研究口径
 
 - 使用 [README](README.md) 指定的 Kaggle Raw CSV，保持原文件不变。数据路径通过参数传入，避免在代码、Notebook 和文档示例里依赖个人目录。

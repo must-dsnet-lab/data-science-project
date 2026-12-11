@@ -5,9 +5,9 @@ from decimal import Decimal
 from pathlib import Path
 from statistics import median
 
-from analyze_global_sales import summarize_sales
-from analyze_global_segments import CATEGORIES, build_segments
-from sample_data import INPUT_DIR, TRAIN_YEARS, GameRecord, load_main_records, load_sample_records
+from src.analysis.analyze_global_sales import summarize_sales
+from src.analysis.analyze_global_segments import CATEGORIES, build_segments
+from src.data.sample_data import INPUT_DIR, TRAIN_YEARS, GameRecord, load_main_records, load_sample_records
 
 
 def load_analysis_data(input_dir: Path = INPUT_DIR) -> tuple[list[GameRecord], list[GameRecord]]:

@@ -42,7 +42,7 @@
 
 ```powershell
 python -m pip install -r requirements-eda.txt
-python analyze_global_segments.py
+python -m src.analysis.analyze_global_segments
 ```
 
 脚本核验 `games_main.csv` 的清单指纹，再生成 85 行汇总和发行批次比较图。该版本在同一环境向另一目录重跑，两个文件均逐字节一致。

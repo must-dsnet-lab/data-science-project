@@ -11,10 +11,10 @@ from matplotlib.backends.backend_agg import FigureCanvasAgg
 from matplotlib.figure import Figure
 from matplotlib.ticker import PercentFormatter
 
-from analyze_regional_sales import (
+from src.analysis.analyze_regional_sales import (
     INPUT_DIR, REGIONS, ROOT, YEAR_END, YEAR_START, load_training_records, summarize_regions,
 )
-from sample_data import GameRecord
+from src.data.sample_data import GameRecord
 
 OUTPUT_DIR = ROOT / "reports" / "eda_regional_segments"
 MIN_COMPARABLE_RECORDS = 30

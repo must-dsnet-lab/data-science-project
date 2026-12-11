@@ -28,7 +28,7 @@
 在仓库根目录用项目的 Python 环境运行：
 
 ```powershell
-python prepare_samples.py
+python -m src.data.prepare_samples
 ```
 
 默认输出至 `data/processed-rebuild/`。

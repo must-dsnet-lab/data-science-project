@@ -10,6 +10,20 @@
 
 [英文技术报告](docs/final_project_report.md) · [六步证据与答辩核对](docs/defense_and_review.md) · [开发记录](docs/game_sales_platform_plan.md)
 
+## 项目结构
+
+| 路径 | 内容 |
+| --- | --- |
+| `dashboard.py` | Streamlit 启动入口。 |
+| [`src/app/`](src/app) | 四区销量预测、多维探索和情景试算页面。 |
+| [`src/data/`](src/data) | Raw 数据审查、样本重建与样本读取。 |
+| [`src/analysis/`](src/analysis) | 销量集中度、地区结构、分组比较和数据覆盖分析。 |
+| [`src/modeling/`](src/modeling) | 样本切分、基线与岭回归、留出评估、预测和试算。 |
+| [`scripts/`](scripts)、[`tests/`](tests) | 环境检查和自动化测试。 |
+| [`docs/`](docs)、[`reports/`](reports)、[`notebooks/`](notebooks) | 方法说明、结果产物和早期数据审查笔记。 |
+
+数据保存在本机的 `data/`。从仓库根目录用 `python -m src.<目录>.<模块>` 运行数据、分析和建模命令。早期审查保留原有 `python -m src.prepare_data` 入口。
+
 ## 本机启动
 
 从组内交付的 Git 版本检出代码，或解压组内提供的代码包。在 Windows PowerShell 中进入包含 `dashboard.py` 和 `requirements-dashboard.txt` 的仓库根目录。以下命令使用 Python 3.12，已核对的 Windows 解释器版本为 3.12.10。
@@ -39,7 +53,7 @@ $projectPython = '.\.venv\Scripts\python.exe'
 & $projectPython --version
 & $projectPython -m pip install -r requirements-dashboard.txt
 & $projectPython -m pip check
-& $projectPython .\prepare_samples.py
+& $projectPython -m src.data.prepare_samples
 ```
 
 脚本在 `data/processed-rebuild/` 生成以下文件。本地原始数据、生成数据和虚拟环境均由 Git 忽略。历史评估报告随代码交付，页面启动时会校验报告与重建数据是否对应。 [样本及台账](docs/sample_preparation.md)
@@ -97,29 +111,29 @@ $projectPython = '.\.venv\Scripts\python.exe'
 
 ## 从 Raw 复现
 
-启动流程中的 `prepare_samples.py` 会重建四份数据产物。若需要完整复算审查、图表和评估，可在仓库根目录按顺序运行。复算图表和评估脚本会将结果写入 `reports/` 下的默认路径。用 Git 检出的组员可执行 `git log -1 --oneline`，记录当前提交以便复核。
+启动流程中的 `src/data/prepare_samples.py` 会重建四份数据产物。若需要完整复算审查、图表和评估，可在仓库根目录按顺序运行。复算图表和评估脚本会将结果写入 `reports/` 下的默认路径。用 Git 检出的组员可执行 `git log -1 --oneline`，记录当前提交以便复核。
 
 ```powershell
 $projectPython = '.\.venv\Scripts\python.exe'
-& $projectPython .\read_raw.py
-& $projectPython .\audit_dates_keys.py
-& $projectPython .\prepare_samples.py
-& $projectPython .\audit_sales_coverage.py
-& $projectPython .\analyze_global_sales.py
-& $projectPython .\analyze_global_segments.py
-& $projectPython .\analyze_regional_sales.py
-& $projectPython .\analyze_regional_segments.py
-& $projectPython .\split_model_data.py
-& $projectPython .\evaluate_median_baseline.py
-& $projectPython .\train_sales_regression.py
-& $projectPython .\train_regional_models.py
-& $projectPython .\evaluate_ps4_holdout.py
-& $projectPython .\evaluate_platform_holdouts.py
-& $projectPython .\evaluate_historical_windows.py
+& $projectPython -m src.data.read_raw
+& $projectPython -m src.data.audit_dates_keys
+& $projectPython -m src.data.prepare_samples
+& $projectPython -m src.analysis.audit_sales_coverage
+& $projectPython -m src.analysis.analyze_global_sales
+& $projectPython -m src.analysis.analyze_global_segments
+& $projectPython -m src.analysis.analyze_regional_sales
+& $projectPython -m src.analysis.analyze_regional_segments
+& $projectPython -m src.modeling.split_model_data
+& $projectPython -m src.modeling.evaluate_median_baseline
+& $projectPython -m src.modeling.train_sales_regression
+& $projectPython -m src.modeling.train_regional_models
+& $projectPython -m src.modeling.evaluate_ps4_holdout
+& $projectPython -m src.modeling.evaluate_platform_holdouts
+& $projectPython -m src.modeling.evaluate_historical_windows
 & $projectPython -m unittest discover -s tests -v
 ```
 
-`read_raw.py` 应输出 **64,016 行、14 列**，时间与标题划分应输出 **15,141 条训练记录、1,859 条未见标题留出记录、标题组交集 0**。测试涵盖数据覆盖、拆分、模型、历史窗口、浏览器页面逻辑、情景参照等。 [历史窗口评估 JSON](reports/r20_historical_windows/historical_windows.json) · [多平台评估 JSON](reports/r19_platform_holdout/platform_holdout_evaluation.json) · [PS4 评估 JSON](reports/r13_ps4_holdout/ps4_holdout_evaluation.json)
+`src/data/read_raw.py` 应输出 **64,016 行、14 列**，时间与标题划分应输出 **15,141 条训练记录、1,859 条未见标题留出记录、标题组交集 0**。测试涵盖数据覆盖、拆分、模型、历史窗口、浏览器页面逻辑、情景参照等。 [历史窗口评估 JSON](reports/r20_historical_windows/historical_windows.json) · [多平台评估 JSON](reports/r19_platform_holdout/platform_holdout_evaluation.json) · [PS4 评估 JSON](reports/r13_ps4_holdout/ps4_holdout_evaluation.json)
 
 ### 命令行核对与定位问题
 
@@ -127,21 +141,21 @@ $projectPython = '.\.venv\Scripts\python.exe'
 
 ```powershell
 $projectPython = '.\.venv\Scripts\python.exe'
-& $projectPython .\env_check.py
-& $projectPython .\platform_prediction.py --platform PS4 --year 2017 --genre Action --publisher 'Example Studio (unseen)'
-& $projectPython .\scenario_prediction.py --platform PS4 --year 2027 --genre Action
-& $projectPython .\scenario_prediction.py --platform PS5 --year 2027 --genre Action
-& $projectPython .\scenario_prediction.py --platform PS5 --year 2027 --genre Action --reference-platform PS4
+& $projectPython .\scripts\env_check.py
+& $projectPython -m src.modeling.platform_prediction --platform PS4 --year 2017 --genre Action --publisher 'Example Studio (unseen)'
+& $projectPython -m src.modeling.scenario_prediction --platform PS4 --year 2027 --genre Action
+& $projectPython -m src.modeling.scenario_prediction --platform PS5 --year 2027 --genre Action
+& $projectPython -m src.modeling.scenario_prediction --platform PS5 --year 2027 --genre Action --reference-platform PS4
 ```
 
-`env_check.py` 应输出当前项目虚拟环境中的解释器路径与 `True`。试算的 PS5 无对照结果中，`status` 为 `insufficient_data`、`reference` 为 `null`。手动选择 PS4 后，`status` 为 `unvalidated_scenario`，可从 `input` 与 `reference` 核对两种平台及各自年份。
+`scripts/env_check.py` 应输出当前项目虚拟环境中的解释器路径与 `True`。试算的 PS5 无对照结果中，`status` 为 `insufficient_data`、`reference` 为 `null`。手动选择 PS4 后，`status` 为 `unvalidated_scenario`，可从 `input` 与 `reference` 核对两种平台及各自年份。
 
 | 现象 | 检查与处理 |
 | --- | --- |
 | 找不到 Python，或显示了其他版本 | 用 `Get-Command python` 核对路径，使用 Python 3.12 的解释器创建 `.venv`。`.venv` 已存在时，核对其中解释器的版本。 |
 | 依赖未装或导入失败 | 用项目解释器重跑 `-m pip install -r requirements-dashboard.txt` 和 `-m pip check`，确认安装命令成功结束。 |
 | Raw 找不到或 SHA-256 不符 | 核对完整文件名、存放路径和指纹。重新从 Kaggle 解压正确的 Raw 快照。 |
-| 生成目录内文件不同，或样本指纹不符 | 保留现有数据作为排查记录，将旧的 `data/processed-rebuild/` 改名后重新运行 `prepare_samples.py`，确保默认目录里的四份文件来自同一次重建。 |
+| 生成目录内文件不同，或样本指纹不符 | 保留现有数据作为排查记录，将旧的 `data/processed-rebuild/` 改名后重新运行 `src/data/prepare_samples.py`，确保默认目录里的四份文件来自同一次重建。 |
 | 找不到评估报告，或模型文档与样本版本不符 | 确认代码与 `reports/` 来自同一交付版本，再核对 Raw 和重建数据。需要复算报告时，按上面的顺序执行。 |
 | 本机页面打不开或端口被占用 | 保持启动终端运行，按终端地址打开。可给启动命令加 `--server.port 8502`，然后打开 `http://127.0.0.1:8502`。 |
 
@@ -150,8 +164,8 @@ $projectPython = '.\.venv\Scripts\python.exe'
 ```powershell
 $projectPython = '.\.venv\Scripts\python.exe'
 $cleanedReference = Read-Host '输入 Cleaned CSV 的完整路径'
-& $projectPython .\compare_sources.py --cleaned-reference $cleanedReference
-& $projectPython .\audit_missing_values.py --cleaned-reference $cleanedReference
+& $projectPython -m src.data.compare_sources --cleaned-reference $cleanedReference
+& $projectPython -m src.data.audit_missing_values --cleaned-reference $cleanedReference
 ```
 
 ## 方法、结果与适用范围
@@ -168,7 +182,7 @@ $cleanedReference = Read-Host '输入 Cleaned CSV 的完整路径'
 
 ## 早期数据审查与协作资料
 
-项目保留了 `data-audit` 阶段的 Notebook、数据字典、质量报告和 `src/` 脚本。复查早期审查时可用 `python -m src.prepare_data --raw "data/raw/Video Games Sales (1980-2024) - Raw.csv"` 生成 `data/processed/`。当前前端加载 `prepare_samples.py` 生成的 `data/processed-rebuild/`，请按本页「本机启动」步骤准备。 [审查 Notebook](notebooks/01_data_audit.ipynb) · [数据字典](docs/data_dictionary.md) · [数据质量报告](docs/data_quality_report.md)
+项目保留了 `data-audit` 阶段的 Notebook、数据字典、质量报告和 `src/` 脚本。复查早期审查时可用 `python -m src.prepare_data --raw "data/raw/Video Games Sales (1980-2024) - Raw.csv"` 生成 `data/processed/`。当前前端加载 `src/data/prepare_samples.py` 生成的 `data/processed-rebuild/`，请按本页「本机启动」步骤准备。 [审查 Notebook](notebooks/01_data_audit.ipynb) · [数据字典](docs/data_dictionary.md) · [数据质量报告](docs/data_quality_report.md)
 
 组员在复核与开发时记录代码版本、运行命令和实际结果。课程提交时间和格式请以课程正式通知为准。 [开发规范](CONTRIBUTING.md) · [仓库协作指令](AGENTS.md) · [课程要求核对](docs/course_requirements.md)
 

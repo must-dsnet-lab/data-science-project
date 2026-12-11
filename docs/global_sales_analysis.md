@@ -32,7 +32,7 @@
 
 ```powershell
 python -m pip install -r requirements-eda.txt
-python analyze_global_sales.py
+python -m src.analysis.analyze_global_sales
 ```
 
 脚本校验 `games_main.csv` 与 R06 清单中的 SHA-256，按发行年份筛出训练区间，再重建累计曲线图和底表。图中节点每隔约 5% 的条目数取一个累计值，90% 对应的余数用于计算头部份额。

@@ -3,9 +3,9 @@ from dataclasses import replace
 
 import numpy as np
 
-from platform_prediction import PS4Predictor
-from split_model_data import REGION_TARGETS
-from train_sales_regression import fit_ridge
+from src.modeling.platform_prediction import PS4Predictor
+from src.modeling.split_model_data import REGION_TARGETS
+from src.modeling.train_sales_regression import fit_ridge
 
 
 class PlatformPredictionTests(unittest.TestCase):
@@ -65,7 +65,7 @@ class PlatformPredictionTests(unittest.TestCase):
         self.assertEqual(predictor.platforms, ("ps4", "psv"))
 
     def test_uses_the_selected_platform_and_year_to_route_to_the_right_fit(self):
-        from platform_prediction import HistoricalPredictor
+        from src.modeling.platform_prediction import HistoricalPredictor
 
         xbox_evidence = {target: {"records": 43} for target in REGION_TARGETS}
         old_window = replace(
@@ -90,8 +90,8 @@ class PlatformPredictionTests(unittest.TestCase):
             historical.predict(2017, "Action", platform="Xbox 360")
 
     def test_rejects_a_report_that_omits_an_eligible_platform(self):
-        from evaluate_platform_holdouts import evaluate_platforms
-        from platform_prediction import read_platform_evidence
+        from src.modeling.evaluate_platform_holdouts import evaluate_platforms
+        from src.modeling.platform_prediction import read_platform_evidence
 
         release = {"console_key": "ps4", "genre": "Action", "publisher": "", "developer": "",
                    **dict.fromkeys(REGION_TARGETS, "0.1")}

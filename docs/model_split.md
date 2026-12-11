@@ -37,7 +37,7 @@
 
 ```powershell
 .\.venv\Scripts\python.exe -m unittest discover -s tests -v
-.\.venv\Scripts\python.exe .\split_model_data.py
+.\.venv\Scripts\python.exe -m src.modeling.split_model_data
 ```
 
 汇总报告记录输入主表的 SHA-256，以及各分组中排序后的 `record_id` 清单指纹。记录 ID 用 UTF-8 编码，每个 ID 后带一个 LF，便于重跑后核对是否仍是同一批记录。 [划分汇总](../reports/r09_model_split/split_summary.json)

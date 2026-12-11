@@ -8,7 +8,7 @@
 
 ```powershell
 .\.venv\Scripts\python.exe -m pip install -r requirements-dashboard.txt
-.\.venv\Scripts\python.exe .\prepare_samples.py
+.\.venv\Scripts\python.exe -m src.data.prepare_samples
 .\.venv\Scripts\python.exe -m streamlit run dashboard.py
 ```
 

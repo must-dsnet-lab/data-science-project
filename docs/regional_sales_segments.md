@@ -30,7 +30,7 @@
 在仓库根目录用装有 `requirements-eda.txt` 的 Python 3.12 运行。
 
 ```powershell
-python analyze_regional_segments.py
+python -m src.analysis.analyze_regional_segments
 ```
 
-用 Python 3.12.10 和 Matplotlib 3.11.2 重跑，四个输出逐字节一致。重新运行 `analyze_regional_sales.py` 也得到字节一致的原 R08 底表和图。
+用 Python 3.12.10 和 Matplotlib 3.11.2 重跑，四个输出逐字节一致。重新运行 `src/analysis/analyze_regional_sales.py` 也得到字节一致的原 R08 底表和图。

@@ -2,7 +2,7 @@ import unittest
 
 import numpy as np
 
-from train_sales_regression import fit_feature_encoder, fit_ridge, summarize_regression
+from src.modeling.train_sales_regression import fit_feature_encoder, fit_ridge, summarize_regression
 
 
 def metadata(**changes):

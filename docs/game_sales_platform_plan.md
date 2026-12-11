@@ -32,9 +32,9 @@
 
 | 组件 | 入口 | 复用与责任 |
 | --- | --- | --- |
-| 预测组件 | `platform_prediction.py` | 复用 `sample_data.py`、`split_model_data.py`、`train_sales_regression.py` 和 R13 的评估口径。按经核对的数据版本和训练设置加载或拟合一次，不因表单变化反复拟合。 [Streamlit 模型缓存](https://docs.streamlit.io/develop/api-reference/caching-and-state/st.cache_resource) |
-| 分析组件 | `platform_analysis.py` | 复用 `audit_sales_coverage.py`、`analyze_global_segments.py` 和 `analyze_regional_segments.py` 的筛选与聚合规则。函数输入统一为过滤条件，输出指标、样本数和图表底表。 |
-| 页面入口 | `dashboard.py` 与 `dashboard_exploration.py` | 接收表单、呈现四区结果，连接探索筛选、图表和底表。用独立的分析及预测组件保持页面与命令行可分别复核。 |
+| 预测组件 | `src/modeling/platform_prediction.py` | 复用 `src/data/sample_data.py`、`src/modeling/split_model_data.py`、`src/modeling/train_sales_regression.py` 和 R13 的评估口径。按经核对的数据版本和训练设置加载或拟合一次，不因表单变化反复拟合。 [Streamlit 模型缓存](https://docs.streamlit.io/develop/api-reference/caching-and-state/st.cache_resource) |
+| 分析组件 | `src/analysis/platform_analysis.py` | 复用 `src/analysis/audit_sales_coverage.py`、`src/analysis/analyze_global_segments.py` 和 `src/analysis/analyze_regional_segments.py` 的筛选与聚合规则。函数输入统一为过滤条件，输出指标、样本数和图表底表。 |
+| 页面入口 | `dashboard.py` 与 `src/app/dashboard_exploration.py` | 接收表单、呈现四区结果，连接探索筛选、图表和底表。用独立的分析及预测组件保持页面与命令行可分别复核。 |
 
 ## 开发批次与验收
 

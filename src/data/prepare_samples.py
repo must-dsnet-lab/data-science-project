@@ -9,9 +9,9 @@ from tempfile import TemporaryDirectory
 import numpy as np
 import pandas as pd
 
-from audit_dates_keys import DATE_COLUMNS, KEY_COLUMNS, build_record_keys, parse_dates
-from audit_missing_values import SALES_FIELDS, numeric_values
-from compare_sources import RAW_CSV, read_snapshot
+from src.data.audit_dates_keys import DATE_COLUMNS, KEY_COLUMNS, build_record_keys, parse_dates
+from src.data.audit_missing_values import SALES_FIELDS, numeric_values
+from src.data.compare_sources import RAW_CSV, read_snapshot
 
 RAW_SHA256 = "33780cc77d2395d82628c6f9120cc0905355a4804d5616dee06bdae414aff0d1"
 OUTPUT_DIR = RAW_CSV.parent.parent / "processed-rebuild"

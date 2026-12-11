@@ -4,7 +4,7 @@ import argparse
 from decimal import Decimal, InvalidOperation
 from pathlib import Path
 
-from sample_data import (
+from src.data.sample_data import (
     INPUT_DIR, ROOT, TRAIN_YEARS, GameRecord, load_main_records,
     observed_target_records, record_ids_sha256, write_json_report,
 )

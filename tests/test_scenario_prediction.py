@@ -4,9 +4,9 @@ import unittest
 from pathlib import Path
 from tempfile import TemporaryDirectory
 
-from platform_prediction import HistoricalPredictor, fit_window
-from scenario_prediction import load_scenario_predictor
-from split_model_data import REGION_TARGETS
+from src.modeling.platform_prediction import HistoricalPredictor, fit_window
+from src.modeling.scenario_prediction import load_scenario_predictor
+from src.modeling.split_model_data import REGION_TARGETS
 
 
 AUDITED_ROWS = """console_key,release_year,na_sales,jp_sales,pal_sales,other_sales

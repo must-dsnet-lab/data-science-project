@@ -33,7 +33,7 @@ MAE 的单位为百万份。样本数后括号内为独立标题组数。
 
 ```powershell
 .\.venv\Scripts\python.exe -m unittest discover -s tests -v
-.\.venv\Scripts\python.exe .\train_regional_models.py
+.\.venv\Scripts\python.exe -m src.modeling.train_regional_models
 ```
 
 报告保留各地区的五折成员指纹、有效特征数、PS4 子集指纹和示例输出。 [四区训练内验证汇总](../reports/r12_regional_models/regional_validation.json)
