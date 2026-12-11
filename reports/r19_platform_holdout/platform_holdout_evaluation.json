@@ -1,0 +1,1141 @@
+{
+  "dataset_version": "r06-rebuild",
+  "games_main_sha256": "c895ac8d9e5c9eeba37fac21849a46e883055414b8ec800ba296ad7eefd700c6",
+  "training_record_ids_sha256": "e77d519eac895ba4af8c8fb38eaff710b7abb94b1be6b5bf7f100365c30266cd",
+  "training_release_years_inclusive": [
+    2000,
+    2015
+  ],
+  "fit_scope": "all_platforms",
+  "feature_fields": [
+    "console_key",
+    "genre",
+    "publisher",
+    "developer",
+    "release_year"
+  ],
+  "min_category_count": 10,
+  "ridge_penalty": 10.0,
+  "target_log1p_scale_million": 0.01,
+  "holdout_record_ids_sha256": "d2b24d488b87f5988c2e5ec3b37bbea09875fcbc128e5129b36cedccfb20d2f6",
+  "holdout_release_years_inclusive": [
+    2016,
+    2018
+  ],
+  "sales_unit": "million copies",
+  "eligibility": {
+    "minimum_training_labels_per_target": 10,
+    "minimum_holdout_labels_per_target": 30
+  },
+  "platform_counts": {
+    "total": 28,
+    "eligible": 3,
+    "ineligible": 25,
+    "insufficient_training": 12,
+    "insufficient_holdout": 24
+  },
+  "supported_platforms": [
+    "3ds",
+    "ps4",
+    "psv"
+  ],
+  "platforms": {
+    "3ds": {
+      "eligible": true,
+      "train_records": 429,
+      "test_records": 122,
+      "insufficient_training_targets": [],
+      "insufficient_holdout_targets": [],
+      "regional_metrics": {
+        "na_sales": {
+          "train_records": 187,
+          "test_records": 50,
+          "test_record_ids_sha256": "8a74f935225f509b444126bbafd8f82e440c4d8e1be1e1b84ec9b7a10e8262c8",
+          "median_baseline": {
+            "mae_million": "0.057600",
+            "rmse_million": "0.066963",
+            "r2": "-0.026707"
+          },
+          "ridge": {
+            "mae_million": "0.057561",
+            "rmse_million": "0.070293",
+            "r2": "-0.131378"
+          }
+        },
+        "jp_sales": {
+          "train_records": 258,
+          "test_records": 112,
+          "test_record_ids_sha256": "c7a2ea01e21d68887d54d462c7405f9bc9a45dfea4ee4776ec1f62398572f22c",
+          "median_baseline": {
+            "mae_million": "0.098839",
+            "rmse_million": "0.228143",
+            "r2": "-0.160009"
+          },
+          "ridge": {
+            "mae_million": "0.086784",
+            "rmse_million": "0.208338",
+            "r2": "0.032648"
+          }
+        },
+        "pal_sales": {
+          "train_records": 201,
+          "test_records": 44,
+          "test_record_ids_sha256": "e8e81beeebb3fc2358437251afad3ef742fe0dc0bc223cadc012cb4c476d7e36",
+          "median_baseline": {
+            "mae_million": "0.079773",
+            "rmse_million": "0.112179",
+            "r2": "-0.555705"
+          },
+          "ridge": {
+            "mae_million": "0.062674",
+            "rmse_million": "0.089050",
+            "r2": "0.019662"
+          }
+        },
+        "other_sales": {
+          "train_records": 239,
+          "test_records": 56,
+          "test_record_ids_sha256": "f3260fd38fc0a893dfc5532dfb40585f4477c0976d81166923e6c530f00acc38",
+          "median_baseline": {
+            "mae_million": "0.010000",
+            "rmse_million": "0.014392",
+            "r2": "-0.285827"
+          },
+          "ridge": {
+            "mae_million": "0.010036",
+            "rmse_million": "0.012655",
+            "r2": "0.005869"
+          }
+        }
+      }
+    },
+    "dc": {
+      "eligible": false,
+      "train_records": 32,
+      "test_records": 0,
+      "insufficient_training_targets": [
+        "na_sales",
+        "pal_sales"
+      ],
+      "insufficient_holdout_targets": [
+        "na_sales",
+        "jp_sales",
+        "pal_sales",
+        "other_sales"
+      ],
+      "regional_metrics": {
+        "na_sales": {
+          "train_records": 2,
+          "test_records": 0,
+          "test_record_ids_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "jp_sales": {
+          "train_records": 31,
+          "test_records": 0,
+          "test_record_ids_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "pal_sales": {
+          "train_records": 2,
+          "test_records": 0,
+          "test_record_ids_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "other_sales": {
+          "train_records": 15,
+          "test_records": 0,
+          "test_record_ids_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      }
+    },
+    "ds": {
+      "eligible": false,
+      "train_records": 2370,
+      "test_records": 1,
+      "insufficient_training_targets": [],
+      "insufficient_holdout_targets": [
+        "na_sales",
+        "jp_sales",
+        "pal_sales",
+        "other_sales"
+      ],
+      "regional_metrics": {
+        "na_sales": {
+          "train_records": 1497,
+          "test_records": 0,
+          "test_record_ids_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "jp_sales": {
+          "train_records": 831,
+          "test_records": 1,
+          "test_record_ids_sha256": "29597450caee3263e5956f2dd064a9e37978661a604ac3505ec78010206e2b57"
+        },
+        "pal_sales": {
+          "train_records": 1225,
+          "test_records": 0,
+          "test_record_ids_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "other_sales": {
+          "train_records": 1684,
+          "test_records": 0,
+          "test_record_ids_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      }
+    },
+    "gb": {
+      "eligible": false,
+      "train_records": 19,
+      "test_records": 0,
+      "insufficient_training_targets": [
+        "na_sales",
+        "pal_sales",
+        "other_sales"
+      ],
+      "insufficient_holdout_targets": [
+        "na_sales",
+        "jp_sales",
+        "pal_sales",
+        "other_sales"
+      ],
+      "regional_metrics": {
+        "na_sales": {
+          "train_records": 2,
+          "test_records": 0,
+          "test_record_ids_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "jp_sales": {
+          "train_records": 19,
+          "test_records": 0,
+          "test_record_ids_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "pal_sales": {
+          "train_records": 2,
+          "test_records": 0,
+          "test_record_ids_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "other_sales": {
+          "train_records": 8,
+          "test_records": 0,
+          "test_record_ids_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      }
+    },
+    "gba": {
+      "eligible": false,
+      "train_records": 897,
+      "test_records": 0,
+      "insufficient_training_targets": [],
+      "insufficient_holdout_targets": [
+        "na_sales",
+        "jp_sales",
+        "pal_sales",
+        "other_sales"
+      ],
+      "regional_metrics": {
+        "na_sales": {
+          "train_records": 817,
+          "test_records": 0,
+          "test_record_ids_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "jp_sales": {
+          "train_records": 129,
+          "test_records": 0,
+          "test_record_ids_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "pal_sales": {
+          "train_records": 814,
+          "test_records": 0,
+          "test_record_ids_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "other_sales": {
+          "train_records": 868,
+          "test_records": 0,
+          "test_record_ids_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      }
+    },
+    "gbc": {
+      "eligible": false,
+      "train_records": 3,
+      "test_records": 0,
+      "insufficient_training_targets": [
+        "na_sales",
+        "jp_sales",
+        "pal_sales",
+        "other_sales"
+      ],
+      "insufficient_holdout_targets": [
+        "na_sales",
+        "jp_sales",
+        "pal_sales",
+        "other_sales"
+      ],
+      "regional_metrics": {
+        "na_sales": {
+          "train_records": 2,
+          "test_records": 0,
+          "test_record_ids_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "jp_sales": {
+          "train_records": 3,
+          "test_records": 0,
+          "test_record_ids_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "pal_sales": {
+          "train_records": 2,
+          "test_records": 0,
+          "test_record_ids_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "other_sales": {
+          "train_records": 3,
+          "test_records": 0,
+          "test_record_ids_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      }
+    },
+    "gc": {
+      "eligible": false,
+      "train_records": 526,
+      "test_records": 0,
+      "insufficient_training_targets": [],
+      "insufficient_holdout_targets": [
+        "na_sales",
+        "jp_sales",
+        "pal_sales",
+        "other_sales"
+      ],
+      "regional_metrics": {
+        "na_sales": {
+          "train_records": 506,
+          "test_records": 0,
+          "test_record_ids_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "jp_sales": {
+          "train_records": 52,
+          "test_records": 0,
+          "test_record_ids_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "pal_sales": {
+          "train_records": 506,
+          "test_records": 0,
+          "test_record_ids_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "other_sales": {
+          "train_records": 526,
+          "test_records": 0,
+          "test_record_ids_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      }
+    },
+    "mob": {
+      "eligible": false,
+      "train_records": 1,
+      "test_records": 0,
+      "insufficient_training_targets": [
+        "na_sales",
+        "jp_sales",
+        "pal_sales",
+        "other_sales"
+      ],
+      "insufficient_holdout_targets": [
+        "na_sales",
+        "jp_sales",
+        "pal_sales",
+        "other_sales"
+      ],
+      "regional_metrics": {
+        "na_sales": {
+          "train_records": 0,
+          "test_records": 0,
+          "test_record_ids_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "jp_sales": {
+          "train_records": 0,
+          "test_records": 0,
+          "test_record_ids_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "pal_sales": {
+          "train_records": 1,
+          "test_records": 0,
+          "test_record_ids_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "other_sales": {
+          "train_records": 1,
+          "test_records": 0,
+          "test_record_ids_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      }
+    },
+    "n64": {
+      "eligible": false,
+      "train_records": 74,
+      "test_records": 0,
+      "insufficient_training_targets": [],
+      "insufficient_holdout_targets": [
+        "na_sales",
+        "jp_sales",
+        "pal_sales",
+        "other_sales"
+      ],
+      "regional_metrics": {
+        "na_sales": {
+          "train_records": 63,
+          "test_records": 0,
+          "test_record_ids_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "jp_sales": {
+          "train_records": 19,
+          "test_records": 0,
+          "test_record_ids_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "pal_sales": {
+          "train_records": 59,
+          "test_records": 0,
+          "test_record_ids_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "other_sales": {
+          "train_records": 71,
+          "test_records": 0,
+          "test_record_ids_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      }
+    },
+    "ns": {
+      "eligible": false,
+      "train_records": 0,
+      "test_records": 231,
+      "insufficient_training_targets": [
+        "na_sales",
+        "jp_sales",
+        "pal_sales",
+        "other_sales"
+      ],
+      "insufficient_holdout_targets": [],
+      "regional_metrics": {
+        "na_sales": {
+          "train_records": 0,
+          "test_records": 165,
+          "test_record_ids_sha256": "785ea88170f6c4294465670239ecf3a75ee598eeda63fca5ff4572066efcaedc"
+        },
+        "jp_sales": {
+          "train_records": 0,
+          "test_records": 113,
+          "test_record_ids_sha256": "618a1279eace758658abbd01fd0df2ef18f040bb8b21432f0ebcc6fc1f83d10f"
+        },
+        "pal_sales": {
+          "train_records": 0,
+          "test_records": 102,
+          "test_record_ids_sha256": "050e025c93e0ee4646f48979b6090be7a88caaa38c4c0ae3aaa580acc41cf27e"
+        },
+        "other_sales": {
+          "train_records": 0,
+          "test_records": 182,
+          "test_record_ids_sha256": "3f106c177d5e6516ab6f57ab4d388549ebd09b4f5b4ed6d7b706dd311fe4b466"
+        }
+      }
+    },
+    "osx": {
+      "eligible": false,
+      "train_records": 1,
+      "test_records": 0,
+      "insufficient_training_targets": [
+        "na_sales",
+        "jp_sales",
+        "pal_sales",
+        "other_sales"
+      ],
+      "insufficient_holdout_targets": [
+        "na_sales",
+        "jp_sales",
+        "pal_sales",
+        "other_sales"
+      ],
+      "regional_metrics": {
+        "na_sales": {
+          "train_records": 1,
+          "test_records": 0,
+          "test_record_ids_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "jp_sales": {
+          "train_records": 0,
+          "test_records": 0,
+          "test_record_ids_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "pal_sales": {
+          "train_records": 0,
+          "test_records": 0,
+          "test_record_ids_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "other_sales": {
+          "train_records": 1,
+          "test_records": 0,
+          "test_record_ids_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      }
+    },
+    "pc": {
+      "eligible": false,
+      "train_records": 1379,
+      "test_records": 109,
+      "insufficient_training_targets": [
+        "jp_sales"
+      ],
+      "insufficient_holdout_targets": [
+        "jp_sales"
+      ],
+      "regional_metrics": {
+        "na_sales": {
+          "train_records": 333,
+          "test_records": 31,
+          "test_record_ids_sha256": "3fd69044c6061225d37d1cf07f68f3121f96bef7a866c55628ec2b53c299ca88"
+        },
+        "jp_sales": {
+          "train_records": 0,
+          "test_records": 0,
+          "test_record_ids_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "pal_sales": {
+          "train_records": 1313,
+          "test_records": 106,
+          "test_record_ids_sha256": "3dc192d131c4c84c4a805b3fe1e09e6068c8a72413a0e8de824943fd19ea034f"
+        },
+        "other_sales": {
+          "train_records": 1303,
+          "test_records": 109,
+          "test_record_ids_sha256": "09b4363957bb784868b4e1e6e263fa724e440343ac15500ee1edf93801de7526"
+        }
+      }
+    },
+    "ps": {
+      "eligible": false,
+      "train_records": 360,
+      "test_records": 0,
+      "insufficient_training_targets": [],
+      "insufficient_holdout_targets": [
+        "na_sales",
+        "jp_sales",
+        "pal_sales",
+        "other_sales"
+      ],
+      "regional_metrics": {
+        "na_sales": {
+          "train_records": 316,
+          "test_records": 0,
+          "test_record_ids_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "jp_sales": {
+          "train_records": 76,
+          "test_records": 0,
+          "test_record_ids_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "pal_sales": {
+          "train_records": 316,
+          "test_records": 0,
+          "test_record_ids_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "other_sales": {
+          "train_records": 358,
+          "test_records": 0,
+          "test_record_ids_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      }
+    },
+    "ps2": {
+      "eligible": false,
+      "train_records": 2118,
+      "test_records": 1,
+      "insufficient_training_targets": [],
+      "insufficient_holdout_targets": [
+        "na_sales",
+        "jp_sales",
+        "pal_sales",
+        "other_sales"
+      ],
+      "regional_metrics": {
+        "na_sales": {
+          "train_records": 1570,
+          "test_records": 0,
+          "test_record_ids_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "jp_sales": {
+          "train_records": 770,
+          "test_records": 1,
+          "test_record_ids_sha256": "ad040881030b89181f62173c23ef7cc067fc2219a1838e83983b120aeaf9225e"
+        },
+        "pal_sales": {
+          "train_records": 1589,
+          "test_records": 0,
+          "test_record_ids_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "other_sales": {
+          "train_records": 1587,
+          "test_records": 0,
+          "test_record_ids_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      }
+    },
+    "ps3": {
+      "eligible": false,
+      "train_records": 1283,
+      "test_records": 55,
+      "insufficient_training_targets": [],
+      "insufficient_holdout_targets": [
+        "na_sales",
+        "pal_sales",
+        "other_sales"
+      ],
+      "regional_metrics": {
+        "na_sales": {
+          "train_records": 942,
+          "test_records": 24,
+          "test_record_ids_sha256": "0b6025a4f686df6bd89a8adbe1bc50c871f4188ffa8df42c8b04a197155c484d"
+        },
+        "jp_sales": {
+          "train_records": 667,
+          "test_records": 38,
+          "test_record_ids_sha256": "23d44d502f8efaaacd52bf891d01ae4afd82de01a2fb363ce585086767dc6f3e"
+        },
+        "pal_sales": {
+          "train_records": 949,
+          "test_records": 27,
+          "test_record_ids_sha256": "68a3d5ce20958280b2747fe61a72bdcad953223dacea630c9f9e28bc8e69977c"
+        },
+        "other_sales": {
+          "train_records": 1058,
+          "test_records": 29,
+          "test_record_ids_sha256": "7cd5bedcd83915ebee5b4844614d3d875e8636e88bc7a6d777ab66cf98ee513c"
+        }
+      }
+    },
+    "ps4": {
+      "eligible": true,
+      "train_records": 196,
+      "test_records": 650,
+      "insufficient_training_targets": [],
+      "insufficient_holdout_targets": [],
+      "regional_metrics": {
+        "na_sales": {
+          "train_records": 151,
+          "test_records": 505,
+          "test_record_ids_sha256": "d2ed0831f92a530221294f0f35916c6586dd11bc05bebc96ea4b4f6c1724c078",
+          "median_baseline": {
+            "mae_million": "0.191960",
+            "rmse_million": "0.513743",
+            "r2": "-0.029753"
+          },
+          "ridge": {
+            "mae_million": "0.173285",
+            "rmse_million": "0.450623",
+            "r2": "0.207739"
+          }
+        },
+        "jp_sales": {
+          "train_records": 105,
+          "test_records": 332,
+          "test_record_ids_sha256": "a7d25cf5abc8a233e11f975d0f376859a98a67555b8343e38c505ea756c957be",
+          "median_baseline": {
+            "mae_million": "0.046807",
+            "rmse_million": "0.115881",
+            "r2": "-0.030702"
+          },
+          "ridge": {
+            "mae_million": "0.047346",
+            "rmse_million": "0.109516",
+            "r2": "0.079410"
+          }
+        },
+        "pal_sales": {
+          "train_records": 175,
+          "test_records": 288,
+          "test_record_ids_sha256": "6380015bc82799e1d23525084b7dea1f703840c74eb8f18fff7a2b36baf538f9",
+          "median_baseline": {
+            "mae_million": "0.403958",
+            "rmse_million": "1.125418",
+            "r2": "-0.139259"
+          },
+          "ridge": {
+            "mae_million": "0.360517",
+            "rmse_million": "1.010518",
+            "r2": "0.081492"
+          }
+        },
+        "other_sales": {
+          "train_records": 186,
+          "test_records": 538,
+          "test_record_ids_sha256": "23ae9bb133b0376db20c05938a0e1268a7a5ab05114112e8922b00d07bed709d",
+          "median_baseline": {
+            "mae_million": "0.076989",
+            "rmse_million": "0.241240",
+            "r2": "-0.103454"
+          },
+          "ridge": {
+            "mae_million": "0.078719",
+            "rmse_million": "0.211383",
+            "r2": "0.152781"
+          }
+        }
+      }
+    },
+    "psn": {
+      "eligible": false,
+      "train_records": 14,
+      "test_records": 0,
+      "insufficient_training_targets": [
+        "na_sales",
+        "jp_sales"
+      ],
+      "insufficient_holdout_targets": [
+        "na_sales",
+        "jp_sales",
+        "pal_sales",
+        "other_sales"
+      ],
+      "regional_metrics": {
+        "na_sales": {
+          "train_records": 6,
+          "test_records": 0,
+          "test_record_ids_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "jp_sales": {
+          "train_records": 5,
+          "test_records": 0,
+          "test_record_ids_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "pal_sales": {
+          "train_records": 10,
+          "test_records": 0,
+          "test_record_ids_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "other_sales": {
+          "train_records": 12,
+          "test_records": 0,
+          "test_record_ids_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      }
+    },
+    "psp": {
+      "eligible": false,
+      "train_records": 1325,
+      "test_records": 1,
+      "insufficient_training_targets": [],
+      "insufficient_holdout_targets": [
+        "na_sales",
+        "jp_sales",
+        "pal_sales",
+        "other_sales"
+      ],
+      "regional_metrics": {
+        "na_sales": {
+          "train_records": 571,
+          "test_records": 1,
+          "test_record_ids_sha256": "3ef2d7bc02aa3608d91dad55aab4926263568497475b077ab2e6ff043a550672"
+        },
+        "jp_sales": {
+          "train_records": 831,
+          "test_records": 0,
+          "test_record_ids_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "pal_sales": {
+          "train_records": 503,
+          "test_records": 1,
+          "test_record_ids_sha256": "3ef2d7bc02aa3608d91dad55aab4926263568497475b077ab2e6ff043a550672"
+        },
+        "other_sales": {
+          "train_records": 637,
+          "test_records": 1,
+          "test_record_ids_sha256": "3ef2d7bc02aa3608d91dad55aab4926263568497475b077ab2e6ff043a550672"
+        }
+      }
+    },
+    "psv": {
+      "eligible": true,
+      "train_records": 367,
+      "test_records": 298,
+      "insufficient_training_targets": [],
+      "insufficient_holdout_targets": [],
+      "regional_metrics": {
+        "na_sales": {
+          "train_records": 124,
+          "test_records": 37,
+          "test_record_ids_sha256": "1c763f8befc5f2be6e85cb7efc4b75d76d2c20ff825ec35b641253ac68b7f732",
+          "median_baseline": {
+            "mae_million": "0.096216",
+            "rmse_million": "0.097952",
+            "r2": "-27.467707"
+          },
+          "ridge": {
+            "mae_million": "0.018853",
+            "rmse_million": "0.024120",
+            "r2": "-0.726201"
+          }
+        },
+        "jp_sales": {
+          "train_records": 290,
+          "test_records": 288,
+          "test_record_ids_sha256": "626f3d196f15703a40a7bc27d51f261f4f37ff35a310f83b5c0066dfbc45f7ef",
+          "median_baseline": {
+            "mae_million": "0.029826",
+            "rmse_million": "0.043529",
+            "r2": "-0.018066"
+          },
+          "ridge": {
+            "mae_million": "0.019507",
+            "rmse_million": "0.034434",
+            "r2": "0.362911"
+          }
+        },
+        "pal_sales": {
+          "train_records": 144,
+          "test_records": 34,
+          "test_record_ids_sha256": "812f3418d4ab5c5c3765db709cfda5ecb4cd10e8c4eea1ebfbcd09c5886def90",
+          "median_baseline": {
+            "mae_million": "0.032353",
+            "rmse_million": "0.036542",
+            "r2": "-0.212378"
+          },
+          "ridge": {
+            "mae_million": "0.019576",
+            "rmse_million": "0.023614",
+            "r2": "0.493711"
+          }
+        },
+        "other_sales": {
+          "train_records": 159,
+          "test_records": 48,
+          "test_record_ids_sha256": "18227b851402a8d993a8cd7d404c66756d7eea20497f80a330fc03469bcca1cf",
+          "median_baseline": {
+            "mae_million": "0.006875",
+            "rmse_million": "0.011456",
+            "r2": "-0.016471"
+          },
+          "ridge": {
+            "mae_million": "0.009274",
+            "rmse_million": "0.010945",
+            "r2": "0.072300"
+          }
+        }
+      }
+    },
+    "vc": {
+      "eligible": false,
+      "train_records": 6,
+      "test_records": 0,
+      "insufficient_training_targets": [
+        "na_sales",
+        "jp_sales",
+        "pal_sales",
+        "other_sales"
+      ],
+      "insufficient_holdout_targets": [
+        "na_sales",
+        "jp_sales",
+        "pal_sales",
+        "other_sales"
+      ],
+      "regional_metrics": {
+        "na_sales": {
+          "train_records": 1,
+          "test_records": 0,
+          "test_record_ids_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "jp_sales": {
+          "train_records": 2,
+          "test_records": 0,
+          "test_record_ids_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "pal_sales": {
+          "train_records": 6,
+          "test_records": 0,
+          "test_record_ids_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "other_sales": {
+          "train_records": 4,
+          "test_records": 0,
+          "test_record_ids_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      }
+    },
+    "wii": {
+      "eligible": false,
+      "train_records": 1338,
+      "test_records": 4,
+      "insufficient_training_targets": [],
+      "insufficient_holdout_targets": [
+        "na_sales",
+        "jp_sales",
+        "pal_sales",
+        "other_sales"
+      ],
+      "regional_metrics": {
+        "na_sales": {
+          "train_records": 1108,
+          "test_records": 3,
+          "test_record_ids_sha256": "72e0ac55751d497cf57e9d129450b3684a3167316074699ab05ffa355159a03e"
+        },
+        "jp_sales": {
+          "train_records": 250,
+          "test_records": 0,
+          "test_record_ids_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "pal_sales": {
+          "train_records": 922,
+          "test_records": 4,
+          "test_record_ids_sha256": "e39ba14581638ff06cc728bcd64fa5d0f3dd06ea5809974b274efc52d9549096"
+        },
+        "other_sales": {
+          "train_records": 1224,
+          "test_records": 4,
+          "test_record_ids_sha256": "e39ba14581638ff06cc728bcd64fa5d0f3dd06ea5809974b274efc52d9549096"
+        }
+      }
+    },
+    "wiiu": {
+      "eligible": false,
+      "train_records": 125,
+      "test_records": 17,
+      "insufficient_training_targets": [],
+      "insufficient_holdout_targets": [
+        "na_sales",
+        "jp_sales",
+        "pal_sales",
+        "other_sales"
+      ],
+      "regional_metrics": {
+        "na_sales": {
+          "train_records": 94,
+          "test_records": 15,
+          "test_record_ids_sha256": "a2dc2437de4e051886c41fa1e758d9dadd74a1a0de4dd215869c16f6dcd58c4e"
+        },
+        "jp_sales": {
+          "train_records": 43,
+          "test_records": 7,
+          "test_record_ids_sha256": "8f1df8a4d80c445ef3913e713996ae8b6f14ae57e9836d9c2f5b0258a0cfe826"
+        },
+        "pal_sales": {
+          "train_records": 102,
+          "test_records": 14,
+          "test_record_ids_sha256": "53dafed5fd072eba82a56a33cd708ccf3e7657ef0ae77ef758f6b77fae97cfb8"
+        },
+        "other_sales": {
+          "train_records": 112,
+          "test_records": 16,
+          "test_record_ids_sha256": "fae309e76588815b2220d15c43483d058021c84d5837abbed286fee8173bdffb"
+        }
+      }
+    },
+    "ws": {
+      "eligible": false,
+      "train_records": 5,
+      "test_records": 0,
+      "insufficient_training_targets": [
+        "na_sales",
+        "jp_sales",
+        "pal_sales",
+        "other_sales"
+      ],
+      "insufficient_holdout_targets": [
+        "na_sales",
+        "jp_sales",
+        "pal_sales",
+        "other_sales"
+      ],
+      "regional_metrics": {
+        "na_sales": {
+          "train_records": 0,
+          "test_records": 0,
+          "test_record_ids_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "jp_sales": {
+          "train_records": 5,
+          "test_records": 0,
+          "test_record_ids_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "pal_sales": {
+          "train_records": 0,
+          "test_records": 0,
+          "test_record_ids_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "other_sales": {
+          "train_records": 2,
+          "test_records": 0,
+          "test_record_ids_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      }
+    },
+    "ww": {
+      "eligible": false,
+      "train_records": 2,
+      "test_records": 0,
+      "insufficient_training_targets": [
+        "na_sales",
+        "jp_sales",
+        "pal_sales",
+        "other_sales"
+      ],
+      "insufficient_holdout_targets": [
+        "na_sales",
+        "jp_sales",
+        "pal_sales",
+        "other_sales"
+      ],
+      "regional_metrics": {
+        "na_sales": {
+          "train_records": 2,
+          "test_records": 0,
+          "test_record_ids_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "jp_sales": {
+          "train_records": 1,
+          "test_records": 0,
+          "test_record_ids_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "pal_sales": {
+          "train_records": 0,
+          "test_records": 0,
+          "test_record_ids_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "other_sales": {
+          "train_records": 1,
+          "test_records": 0,
+          "test_record_ids_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      }
+    },
+    "x360": {
+      "eligible": false,
+      "train_records": 1270,
+      "test_records": 24,
+      "insufficient_training_targets": [],
+      "insufficient_holdout_targets": [
+        "na_sales",
+        "jp_sales",
+        "pal_sales",
+        "other_sales"
+      ],
+      "regional_metrics": {
+        "na_sales": {
+          "train_records": 1098,
+          "test_records": 20,
+          "test_record_ids_sha256": "e9e00a609a6e2a45a47f1c3f6c9d0b3b083ab5862e80f8aa6a913c5790125e70"
+        },
+        "jp_sales": {
+          "train_records": 443,
+          "test_records": 1,
+          "test_record_ids_sha256": "89f5b2c0b70b2598c9fb030681f504d020f4b4ef753868ef5494353c91866a57"
+        },
+        "pal_sales": {
+          "train_records": 1043,
+          "test_records": 21,
+          "test_record_ids_sha256": "56f044743b9a428456c51b4b0455cde3ece3172e4ac98f9bc9082a248b061619"
+        },
+        "other_sales": {
+          "train_records": 1175,
+          "test_records": 23,
+          "test_record_ids_sha256": "8648454e5bc8b291123a71bb20cadf2925656ef08a94db2cbaea30b79c8ed437"
+        }
+      }
+    },
+    "xb": {
+      "eligible": false,
+      "train_records": 836,
+      "test_records": 0,
+      "insufficient_training_targets": [],
+      "insufficient_holdout_targets": [
+        "na_sales",
+        "jp_sales",
+        "pal_sales",
+        "other_sales"
+      ],
+      "regional_metrics": {
+        "na_sales": {
+          "train_records": 833,
+          "test_records": 0,
+          "test_record_ids_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "jp_sales": {
+          "train_records": 25,
+          "test_records": 0,
+          "test_record_ids_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "pal_sales": {
+          "train_records": 833,
+          "test_records": 0,
+          "test_record_ids_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "other_sales": {
+          "train_records": 832,
+          "test_records": 0,
+          "test_record_ids_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      }
+    },
+    "xbl": {
+      "eligible": false,
+      "train_records": 8,
+      "test_records": 0,
+      "insufficient_training_targets": [
+        "na_sales",
+        "jp_sales",
+        "pal_sales",
+        "other_sales"
+      ],
+      "insufficient_holdout_targets": [
+        "na_sales",
+        "jp_sales",
+        "pal_sales",
+        "other_sales"
+      ],
+      "regional_metrics": {
+        "na_sales": {
+          "train_records": 3,
+          "test_records": 0,
+          "test_record_ids_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "jp_sales": {
+          "train_records": 0,
+          "test_records": 0,
+          "test_record_ids_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "pal_sales": {
+          "train_records": 8,
+          "test_records": 0,
+          "test_record_ids_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "other_sales": {
+          "train_records": 8,
+          "test_records": 0,
+          "test_record_ids_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      }
+    },
+    "xone": {
+      "eligible": false,
+      "train_records": 157,
+      "test_records": 346,
+      "insufficient_training_targets": [],
+      "insufficient_holdout_targets": [
+        "jp_sales"
+      ],
+      "regional_metrics": {
+        "na_sales": {
+          "train_records": 137,
+          "test_records": 335,
+          "test_record_ids_sha256": "330a2aa8c62215e7ad8265ee723df3749aa2b4f81b327a7d0650953d76185691"
+        },
+        "jp_sales": {
+          "train_records": 22,
+          "test_records": 6,
+          "test_record_ids_sha256": "069ec6c73e036f3fc2242d163752ddebe0a9e834b8d5c74d5eadb20a1ec1e4b3"
+        },
+        "pal_sales": {
+          "train_records": 151,
+          "test_records": 177,
+          "test_record_ids_sha256": "576f71cea8089cbad475ffcbb18dc0a961cd3ecef9b9c5b60b12dc96d53fe639"
+        },
+        "other_sales": {
+          "train_records": 156,
+          "test_records": 346,
+          "test_record_ids_sha256": "4104c13f2331663b4c8cd277441f539b22f91815902e0adc165fc8c72bbb6261"
+        }
+      }
+    }
+  }
+}

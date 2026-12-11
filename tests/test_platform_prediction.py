@@ -1,4 +1,5 @@
 import unittest
+from dataclasses import replace
 
 import numpy as np
 
@@ -49,3 +50,55 @@ class PlatformPredictionTests(unittest.TestCase):
             self.predictor.predict(2017, "Action", platform="X360")
         with self.assertRaisesRegex(ValueError, "genre"):
             self.predictor.predict(2017, "Unknown genre")
+
+    def test_additional_platform_uses_its_own_evidence_without_relabelling_ps4(self):
+        vita_evidence = {target: {"records": 37} for target in REGION_TARGETS}
+        predictor = replace(self.predictor, additional_evidence={"psv": vita_evidence})
+
+        vita = predictor.predict(2017, "Action", platform="PS Vita")
+        ps4 = predictor.predict(2017, "Action", platform="PS4")
+
+        self.assertEqual(vita["input"]["console_key"], "psv")
+        self.assertEqual(vita["platform_holdout_evidence"], vita_evidence)
+        self.assertNotIn("ps4_holdout_evidence", vita)
+        self.assertEqual(ps4["ps4_holdout_evidence"], self.predictor.evidence)
+        self.assertEqual(predictor.platforms, ("ps4", "psv"))
+
+    def test_uses_the_selected_platform_and_year_to_route_to_the_right_fit(self):
+        from platform_prediction import HistoricalPredictor
+
+        xbox_evidence = {target: {"records": 43} for target in REGION_TARGETS}
+        old_window = replace(
+            self.predictor,
+            medians=dict.fromkeys(REGION_TARGETS, 0.35),
+            evidence={},
+            additional_evidence={"x360": xbox_evidence},
+            training_years=(2000, 2009),
+            evaluation_years=(2010, 2012),
+        )
+        historical = HistoricalPredictor((old_window, self.predictor), (), ())
+
+        self.assertEqual(historical.platforms, ("ps4", "x360"))
+        self.assertEqual(historical.years_for("Xbox 360"), (2010, 2011, 2012))
+        xbox = historical.predict(2011, "Action", platform="Xbox 360")
+        self.assertEqual(xbox["training_release_years_inclusive"], [2000, 2009])
+        self.assertEqual(xbox["evaluated_release_years_inclusive"], [2010, 2012])
+        self.assertEqual(xbox["median_baseline"]["sales_million"]["jp_sales"], "0.350000")
+        self.assertEqual(xbox["platform_holdout_evidence"], xbox_evidence)
+        self.assertEqual(historical.predict(2017, "Action"), self.predictor.predict(2017, "Action"))
+        with self.assertRaisesRegex(ValueError, "Xbox 360"):
+            historical.predict(2017, "Action", platform="Xbox 360")
+
+    def test_rejects_a_report_that_omits_an_eligible_platform(self):
+        from evaluate_platform_holdouts import evaluate_platforms
+        from platform_prediction import read_platform_evidence
+
+        release = {"console_key": "ps4", "genre": "Action", "publisher": "", "developer": "",
+                   **dict.fromkeys(REGION_TARGETS, "0.1")}
+        training = [{**release, "release_year": "2009", "record_id": f"train-{i}"} for i in range(10)]
+        holdout = [{**release, "release_year": "2010", "record_id": f"test-{i}"} for i in range(30)]
+        evidence = evaluate_platforms(training, holdout)
+        evidence["supported_platforms"].clear()
+
+        with self.assertRaisesRegex(ValueError, "eligible platforms"):
+            read_platform_evidence({"train": training, "test": holdout}, evidence, report_name="fixture")

@@ -14,8 +14,17 @@ class DashboardExplorationTests(unittest.TestCase):
 
         app = AppTest.from_file(str(ROOT / "dashboard.py"), default_timeout=25).run()
         self.assertFalse(app.exception)
-        app.text_input(key="prediction_publisher").set_value("Example Studio (unseen)")
+        custom = "Example Studio (unseen)"
+        publisher = app.selectbox(key="prediction_publisher")
+        developer = app.selectbox(key="prediction_developer")
+        # AppTest needs custom display strings to serialize the browser's widget state.
+        publisher.options.append(custom)
+        publisher.set_value(custom)
+        developer.set_value("Nintendo")
         app.button[0].click().run()
+        publisher = app.selectbox(key="prediction_publisher")
+        publisher.options.append(custom)
+        submitted = app.dataframe[0].value.copy()
         app.radio(key="dashboard_page").set_value("多维销量探索").run()
 
         metrics = {metric.label: metric.value for metric in app.metric}
@@ -37,9 +46,9 @@ class DashboardExplorationTests(unittest.TestCase):
 
         app.radio(key="dashboard_page").set_value("四区销量预测").run()
         self.assertFalse(app.exception)
-        self.assertEqual(app.text_input(key="prediction_publisher").value, "Example Studio (unseen)")
-        prediction = app.dataframe[0].value.set_index("地区")
-        self.assertAlmostEqual(prediction.loc["日本", "岭回归"], 3.6645)
+        self.assertEqual(app.selectbox(key="prediction_publisher").value, custom)
+        self.assertEqual(app.selectbox(key="prediction_developer").value, "Nintendo")
+        self.assertTrue(app.dataframe[0].value.equals(submitted))
 
     def test_coverage_uses_raw_and_unmatched_training_filters_stay_empty(self):
         from streamlit.testing.v1 import AppTest
