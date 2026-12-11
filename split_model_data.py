@@ -1,13 +1,13 @@
 """Fix a chronological holdout of game titles unseen in the training period."""
 
 import argparse
-import hashlib
-import json
 from decimal import Decimal, InvalidOperation
 from pathlib import Path
-from tempfile import TemporaryDirectory
 
-from sample_data import INPUT_DIR, ROOT, TRAIN_YEARS, GameRecord, load_main_records
+from sample_data import (
+    INPUT_DIR, ROOT, TRAIN_YEARS, GameRecord, load_main_records,
+    observed_target_records, record_ids_sha256, write_json_report,
+)
 
 TEST_YEARS = (2016, 2018)
 REGION_TARGETS = ("na_sales", "jp_sales", "pal_sales", "other_sales")
@@ -55,8 +55,7 @@ def count_records_and_titles(records: list[GameRecord]) -> dict[str, int]:
 def summarize_coverage(records: list[GameRecord]) -> dict:
     regions = {}
     for target in REGION_TARGETS:
-        # R06 represents missing or invalid values as blanks. Observed zeros are valid labels.
-        observed = [row for row in records if row[target] != ""]
+        observed = observed_target_records(records, target)
         regions[target] = {
             "observed_records": len(observed),
             "observed_title_groups": len({row["title_group"] for row in observed}),
@@ -81,10 +80,9 @@ def summarize_split(splits: dict[str, list[GameRecord]], manifest: dict) -> dict
 
     summary = {}
     for name, records in splits.items():
-        record_ids = "".join(f"{record_id}\n" for record_id in sorted(row["record_id"] for row in records))
         ps4 = [row for row in records if row["console_key"] == "ps4"]
         summary[name] = {
-            "record_ids_sha256": hashlib.sha256(record_ids.encode("utf-8")).hexdigest(),
+            "record_ids_sha256": record_ids_sha256(records),
             "all_platforms": summarize_coverage(records),
             "ps4": summarize_coverage(ps4),
         }
@@ -109,11 +107,7 @@ def main() -> None:
     try:
         rows, manifest = load_main_records(args.input_dir)
         report = summarize_split(split_model_records(rows), manifest)
-        args.output.parent.mkdir(parents=True, exist_ok=True)
-        with TemporaryDirectory(dir=args.output.parent) as directory:
-            staged = Path(directory) / args.output.name
-            staged.write_text(json.dumps(report, indent=2) + "\n", encoding="utf-8", newline="\n")
-            staged.replace(args.output)
+        write_json_report(args.output, report)
     except (OSError, ValueError, KeyError, InvalidOperation) as error:
         parser.exit(1, f"Model split failed: {error}\n")
 

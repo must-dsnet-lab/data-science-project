@@ -1,0 +1,68 @@
+{
+  "dataset_version": "r06-rebuild",
+  "games_main_sha256": "c895ac8d9e5c9eeba37fac21849a46e883055414b8ec800ba296ad7eefd700c6",
+  "training_record_ids_sha256": "e77d519eac895ba4af8c8fb38eaff710b7abb94b1be6b5bf7f100365c30266cd",
+  "training_release_years_inclusive": [
+    2000,
+    2015
+  ],
+  "target": "na_sales",
+  "scope": "all_platforms",
+  "sales_unit": "million copies",
+  "validation_group": "title_group",
+  "fold_assignment": "Big-endian SHA-256 of UTF-8 title_group modulo 5, with report folds numbered 1\u20135.",
+  "training_records": 15141,
+  "observed_target_records": 10366,
+  "observed_title_groups": 6428,
+  "missing_target_records": 4775,
+  "zero_target_records": 262,
+  "full_training_median_million": "0.120000",
+  "validation_mae_million": "0.209255",
+  "folds": [
+    {
+      "fold": 1,
+      "fit_records": 8369,
+      "validation_records": 1997,
+      "validation_title_groups": 1262,
+      "validation_record_ids_sha256": "d60b1e0fd1b242bdc27b7e7baae1b3359c8e5df761a4de767e5d0f09afe1ea1b",
+      "median_million": "0.120000",
+      "mae_million": "0.213055"
+    },
+    {
+      "fold": 2,
+      "fit_records": 8286,
+      "validation_records": 2080,
+      "validation_title_groups": 1315,
+      "validation_record_ids_sha256": "6a01ab60c3d863d971de6523d0702338206c86468ea4304589eff6c735c2c8a2",
+      "median_million": "0.120000",
+      "mae_million": "0.205058"
+    },
+    {
+      "fold": 3,
+      "fit_records": 8339,
+      "validation_records": 2027,
+      "validation_title_groups": 1225,
+      "validation_record_ids_sha256": "6530024495d6fbdd0953fe48d4ab79ce85bf0ed3dbfa568f7aeb970d7fd28cb6",
+      "median_million": "0.120000",
+      "mae_million": "0.228929"
+    },
+    {
+      "fold": 4,
+      "fit_records": 8268,
+      "validation_records": 2098,
+      "validation_title_groups": 1279,
+      "validation_record_ids_sha256": "b2e0cabf2bd00eafe335b2b71e4d19769f6a12bfd4c66a3b1be8e353397ba2f9",
+      "median_million": "0.120000",
+      "mae_million": "0.215276"
+    },
+    {
+      "fold": 5,
+      "fit_records": 8202,
+      "validation_records": 2164,
+      "validation_title_groups": 1347,
+      "validation_record_ids_sha256": "d631b570bc53b41e109f313a27c86685de483df4fec0095268ab9262d8673709",
+      "median_million": "0.120000",
+      "mae_million": "0.185518"
+    }
+  ]
+}

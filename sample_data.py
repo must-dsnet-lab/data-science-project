@@ -1,10 +1,11 @@
-"""Read the R06 main sample after verifying its recorded fingerprint."""
+"""Read the R06 main sample and share conventions for its modeling reports."""
 
 import csv
 import hashlib
 import io
 import json
 from pathlib import Path
+from tempfile import TemporaryDirectory
 
 ROOT = Path(__file__).resolve().parent
 INPUT_DIR = ROOT / "data" / "processed-rebuild"
@@ -20,3 +21,22 @@ def load_main_records(input_dir: Path) -> tuple[list[GameRecord], dict]:
 
     rows = csv.DictReader(io.StringIO(main_csv.decode("utf-8"), newline=""))
     return list(rows), manifest
+
+
+def observed_target_records(records: list[GameRecord], target: str) -> list[GameRecord]:
+    # R06 leaves missing or invalid values blank and preserves observed zeros.
+    return [row for row in records if row[target] != ""]
+
+
+def record_ids_sha256(records: list[GameRecord]) -> str:
+    ids = sorted(row["record_id"] for row in records)
+    encoded = "".join(f"{record_id}\n" for record_id in ids).encode("utf-8")
+    return hashlib.sha256(encoded).hexdigest()
+
+
+def write_json_report(output: Path, report: dict) -> None:
+    output.parent.mkdir(parents=True, exist_ok=True)
+    with TemporaryDirectory(dir=output.parent) as directory:
+        staged = Path(directory) / output.name
+        staged.write_text(json.dumps(report, indent=2) + "\n", encoding="utf-8", newline="\n")
+        staged.replace(output)
