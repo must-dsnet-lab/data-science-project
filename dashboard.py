@@ -66,9 +66,7 @@ def show_results(result: dict) -> pd.DataFrame:
     return table
 
 
-def main() -> None:
-    st.set_page_config(page_title="游戏销量分析平台", layout="wide")
-    st.title("游戏销量分析平台")
+def show_prediction() -> None:
     st.caption(f"PS4 历史累计销量 · 训练 {TRAIN_YEARS[0]}–{TRAIN_YEARS[1]} 年 · 留出评估 {TEST_YEARS[0]}–{TEST_YEARS[1]} 年")
 
     try:
@@ -81,19 +79,22 @@ def main() -> None:
         st.error(f"模型载入失败。{error}")
         return
 
+    same_data = st.session_state.get("prediction_signature") == signature
+    previous = st.session_state["prediction_result"]["input"] if same_data else {}
     form_column, results_column = st.columns([1, 2], gap="large")
     with form_column, st.form("prediction"):
         st.subheader("发行条件")
         st.selectbox("平台", ["PS4"], disabled=True)
         years = list(range(TEST_YEARS[0], TEST_YEARS[1] + 1))
-        year = st.selectbox("发行年份", years, index=1, key="prediction_year")
-        default_genre = predictor.genres.index("Action") if "Action" in predictor.genres else 0
-        genre = st.selectbox("游戏类型", predictor.genres, index=default_genre, key="prediction_genre")
-        publisher = st.text_input("发行商（选填）", key="prediction_publisher")
-        developer = st.text_input("开发商（选填）", key="prediction_developer")
+        year = st.selectbox("发行年份", years, index=years.index(int(previous.get("release_year", years[1]))), key="prediction_year")
+        default_genre = previous.get("genre", "Action")
+        genre_index = predictor.genres.index(default_genre) if default_genre in predictor.genres else 0
+        genre = st.selectbox("游戏类型", predictor.genres, index=genre_index, key="prediction_genre")
+        publisher = st.text_input("发行商（选填）", value=previous.get("publisher", ""), key="prediction_publisher")
+        developer = st.text_input("开发商（选填）", value=previous.get("developer", ""), key="prediction_developer")
         submitted = st.form_submit_button("估计四区销量", type="primary", width="stretch")
 
-    if submitted or st.session_state.get("prediction_signature") != signature:
+    if submitted or not same_data:
         st.session_state["prediction_result"] = predictor.predict(year, genre, publisher=publisher, developer=developer)
         st.session_state["prediction_signature"] = signature
     with results_column:
@@ -105,6 +106,19 @@ def main() -> None:
         name: st.column_config.NumberColumn(format="%.2f")
         for name in ("岭回归", "中位数基线", "岭回归 MAE", "中位数基线 MAE")
     })
+
+
+def main() -> None:
+    st.set_page_config(page_title="游戏销量分析平台", layout="wide")
+    st.title("游戏销量分析平台")
+    page = st.radio("功能", ["四区销量预测", "多维销量探索"], horizontal=True,
+                    key="dashboard_page", label_visibility="collapsed")
+    if page == "四区销量预测":
+        show_prediction()
+    else:
+        from dashboard_exploration import show_exploration
+
+        show_exploration()
 
 
 if __name__ == "__main__":
