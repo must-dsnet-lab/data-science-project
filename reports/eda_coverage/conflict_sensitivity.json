@@ -1,0 +1,35 @@
+{
+  "dataset_version": "r06-rebuild",
+  "games_audited_sha256": "72cc1709b9d4bd5094310fd8ebf3eb59f965e0b1894671a17929658ef5446e3b",
+  "training_years_inclusive": [
+    2000,
+    2015
+  ],
+  "excluded_flagged_records": 171,
+  "scenario_results": {
+    "all_training_main_records": {
+      "records": 15141,
+      "title_groups": 10242,
+      "top_decile_global_sales_share_pct": "56.32",
+      "comparable_records": 1763,
+      "pooled_regional_share_pct": {
+        "North America": "46.184138",
+        "Japan": "7.689229",
+        "PAL": "33.969885",
+        "Other": "12.156747"
+      }
+    },
+    "exclude_flagged_title_platform_records": {
+      "records": 14970,
+      "title_groups": 10148,
+      "top_decile_global_sales_share_pct": "56.33",
+      "comparable_records": 1729,
+      "pooled_regional_share_pct": {
+        "North America": "46.134162",
+        "Japan": "7.647464",
+        "PAL": "34.022072",
+        "Other": "12.196302"
+      }
+    }
+  }
+}

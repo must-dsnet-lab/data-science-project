@@ -14,12 +14,16 @@ GameRecord = dict[str, str]
 
 
 def load_main_records(input_dir: Path) -> tuple[list[GameRecord], dict]:
-    manifest = json.loads((input_dir / "dataset_manifest.json").read_text(encoding="utf-8"))
-    main_csv = (input_dir / "games_main.csv").read_bytes()
-    if hashlib.sha256(main_csv).hexdigest() != manifest["artifacts_sha256"]["games_main.csv"]:
-        raise ValueError("games_main.csv does not match the SHA-256 in the dataset manifest.")
+    return load_sample_records(input_dir, "games_main.csv")
 
-    rows = csv.DictReader(io.StringIO(main_csv.decode("utf-8"), newline=""))
+
+def load_sample_records(input_dir: Path, filename: str) -> tuple[list[GameRecord], dict]:
+    manifest = json.loads((input_dir / "dataset_manifest.json").read_text(encoding="utf-8"))
+    data = (input_dir / filename).read_bytes()
+    if hashlib.sha256(data).hexdigest() != manifest["artifacts_sha256"][filename]:
+        raise ValueError(f"{filename} does not match the SHA-256 in the dataset manifest.")
+
+    rows = csv.DictReader(io.StringIO(data.decode("utf-8"), newline=""))
     return list(rows), manifest
 
 

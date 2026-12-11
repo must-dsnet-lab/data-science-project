@@ -1,0 +1,5 @@
+total_sales_band_million,main_records,comparable_records,comparable_pct_of_main,main_global_sales_million,comparable_global_sales_million
+Zero,1212,0,0.000000,0.00,0.00
+Above 0 to below 0.1,5533,64,1.156696,226.09,4.31
+0.1 to below 1,7211,1116,15.476356,2385.21,502.42
+1 or more,1185,583,49.198312,2682.77,1666.85
