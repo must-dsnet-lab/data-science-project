@@ -1,0 +1,200 @@
+{
+  "dataset_version": "r06-rebuild",
+  "games_main_sha256": "c895ac8d9e5c9eeba37fac21849a46e883055414b8ec800ba296ad7eefd700c6",
+  "training_record_ids_sha256": "e77d519eac895ba4af8c8fb38eaff710b7abb94b1be6b5bf7f100365c30266cd",
+  "training_release_years_inclusive": [
+    2000,
+    2015
+  ],
+  "fit_scope": "all_platforms",
+  "feature_fields": [
+    "console_key",
+    "genre",
+    "publisher",
+    "developer",
+    "release_year"
+  ],
+  "min_category_count": 10,
+  "ridge_penalty": 10.0,
+  "target_log1p_scale_million": 0.01,
+  "holdout_record_ids_sha256": "d2b24d488b87f5988c2e5ec3b37bbea09875fcbc128e5129b36cedccfb20d2f6",
+  "holdout_release_years_inclusive": [
+    2016,
+    2018
+  ],
+  "sales_unit": "million copies",
+  "ps4_holdout": {
+    "records": 650,
+    "title_groups": 647
+  },
+  "ps4_holdout_record_ids_sha256": "7008ca309134c03822d0fc60e3f645f1556e97218dad9cc2bf97085e5ffb1ac8",
+  "regional_metrics": {
+    "na_sales": {
+      "train": {
+        "records": 10366,
+        "title_groups": 6428
+      },
+      "test": {
+        "records": 505,
+        "title_groups": 505
+      },
+      "test_record_ids_sha256": "d2ed0831f92a530221294f0f35916c6586dd11bc05bebc96ea4b4f6c1724c078",
+      "fit_median_million": "0.120000",
+      "median_baseline": {
+        "mae_million": "0.191960",
+        "rmse_million": "0.513743",
+        "r2": "-0.029753"
+      },
+      "ridge": {
+        "mae_million": "0.173285",
+        "rmse_million": "0.450623",
+        "r2": "0.207739"
+      }
+    },
+    "jp_sales": {
+      "train": {
+        "records": 4877,
+        "title_groups": 4117
+      },
+      "test": {
+        "records": 332,
+        "title_groups": 332
+      },
+      "test_record_ids_sha256": "a7d25cf5abc8a233e11f975d0f376859a98a67555b8343e38c505ea756c957be",
+      "fit_median_million": "0.040000",
+      "median_baseline": {
+        "mae_million": "0.046807",
+        "rmse_million": "0.115881",
+        "r2": "-0.030702"
+      },
+      "ridge": {
+        "mae_million": "0.047346",
+        "rmse_million": "0.109516",
+        "r2": "0.079410"
+      }
+    },
+    "pal_sales": {
+      "train": {
+        "records": 10876,
+        "title_groups": 6727
+      },
+      "test": {
+        "records": 288,
+        "title_groups": 287
+      },
+      "test_record_ids_sha256": "6380015bc82799e1d23525084b7dea1f703840c74eb8f18fff7a2b36baf538f9",
+      "fit_median_million": "0.040000",
+      "median_baseline": {
+        "mae_million": "0.403958",
+        "rmse_million": "1.125418",
+        "r2": "-0.139259"
+      },
+      "ridge": {
+        "mae_million": "0.360517",
+        "rmse_million": "1.010518",
+        "r2": "0.081492"
+      }
+    },
+    "other_sales": {
+      "train": {
+        "records": 12230,
+        "title_groups": 7662
+      },
+      "test": {
+        "records": 538,
+        "title_groups": 536
+      },
+      "test_record_ids_sha256": "23ae9bb133b0376db20c05938a0e1268a7a5ab05114112e8922b00d07bed709d",
+      "fit_median_million": "0.010000",
+      "median_baseline": {
+        "mae_million": "0.076989",
+        "rmse_million": "0.241240",
+        "r2": "-0.103454"
+      },
+      "ridge": {
+        "mae_million": "0.078719",
+        "rmse_million": "0.211383",
+        "r2": "0.152781"
+      }
+    }
+  },
+  "leading_region": {
+    "four_region_comparable": {
+      "records": 151,
+      "title_groups": 151
+    },
+    "comparable_record_ids_sha256": "758a772a53ede5c2289aa7c990a06e23ff4bf240aeceb598359b740db76ef7bd",
+    "sales_resolution_million": "0.01",
+    "unique_actual": 146,
+    "actual_ties": 5,
+    "actual_unique_leaders": {
+      "na_sales": 54,
+      "jp_sales": 15,
+      "pal_sales": 77,
+      "other_sales": 0
+    },
+    "median_baseline": {
+      "correct_on_unique_actual": 54,
+      "predicted_ties": 0,
+      "predicted_ties_on_unique_actual": 0,
+      "predicted_unique_leaders": {
+        "na_sales": 151,
+        "jp_sales": 0,
+        "pal_sales": 0,
+        "other_sales": 0
+      },
+      "correct_by_actual_region": {
+        "na_sales": 54,
+        "jp_sales": 0,
+        "pal_sales": 0,
+        "other_sales": 0
+      },
+      "accuracy_pct": "36.986301"
+    },
+    "ridge": {
+      "correct_on_unique_actual": 83,
+      "predicted_ties": 7,
+      "predicted_ties_on_unique_actual": 6,
+      "predicted_unique_leaders": {
+        "na_sales": 28,
+        "jp_sales": 4,
+        "pal_sales": 112,
+        "other_sales": 0
+      },
+      "correct_by_actual_region": {
+        "na_sales": 16,
+        "jp_sales": 2,
+        "pal_sales": 65,
+        "other_sales": 0
+      },
+      "accuracy_pct": "56.849315"
+    }
+  },
+  "illustrative_ps4_prediction": {
+    "input": {
+      "console_key": "ps4",
+      "genre": "Action",
+      "publisher": "Example Studio (unseen)",
+      "developer": "",
+      "release_year": "2017"
+    },
+    "median_baseline": {
+      "sales_million": {
+        "na_sales": "0.120000",
+        "jp_sales": "0.040000",
+        "pal_sales": "0.040000",
+        "other_sales": "0.010000"
+      },
+      "leading_region_at_reported_resolution": "na_sales"
+    },
+    "ridge": {
+      "sales_million": {
+        "na_sales": "0.113379",
+        "jp_sales": "0.036645",
+        "pal_sales": "0.113091",
+        "other_sales": "0.045891"
+      },
+      "leading_region_at_reported_resolution": null
+    }
+  }
+}
