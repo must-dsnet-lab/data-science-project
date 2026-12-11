@@ -1,0 +1,96 @@
+{
+  "dataset_version": "r06-rebuild",
+  "games_main_sha256": "c895ac8d9e5c9eeba37fac21849a46e883055414b8ec800ba296ad7eefd700c6",
+  "training_record_ids_sha256": "e77d519eac895ba4af8c8fb38eaff710b7abb94b1be6b5bf7f100365c30266cd",
+  "training_release_years_inclusive": [
+    2000,
+    2015
+  ],
+  "target": "na_sales",
+  "scope": "all_platforms",
+  "validation_group": "title_group",
+  "feature_fields": [
+    "console_key",
+    "genre",
+    "publisher",
+    "developer",
+    "release_year"
+  ],
+  "min_category_count": 10,
+  "ridge_penalty": 10.0,
+  "target_log1p_scale_million": 0.01,
+  "observed_target_records": 10366,
+  "observed_title_groups": 6428,
+  "median_validation_mae_million": "0.209255",
+  "ridge_validation_mae_million": "0.182598",
+  "folds": [
+    {
+      "fold": 1,
+      "fit_records": 8369,
+      "validation_records": 1997,
+      "validation_record_ids_sha256": "d60b1e0fd1b242bdc27b7e7baae1b3359c8e5df761a4de767e5d0f09afe1ea1b",
+      "encoded_features": 333,
+      "nonconstant_features": 330,
+      "median_mae_million": "0.213055",
+      "ridge_mae_million": "0.187765"
+    },
+    {
+      "fold": 2,
+      "fit_records": 8286,
+      "validation_records": 2080,
+      "validation_record_ids_sha256": "6a01ab60c3d863d971de6523d0702338206c86468ea4304589eff6c735c2c8a2",
+      "encoded_features": 334,
+      "nonconstant_features": 331,
+      "median_mae_million": "0.205058",
+      "ridge_mae_million": "0.179278"
+    },
+    {
+      "fold": 3,
+      "fit_records": 8339,
+      "validation_records": 2027,
+      "validation_record_ids_sha256": "6530024495d6fbdd0953fe48d4ab79ce85bf0ed3dbfa568f7aeb970d7fd28cb6",
+      "encoded_features": 338,
+      "nonconstant_features": 335,
+      "median_mae_million": "0.228929",
+      "ridge_mae_million": "0.202577"
+    },
+    {
+      "fold": 4,
+      "fit_records": 8268,
+      "validation_records": 2098,
+      "validation_record_ids_sha256": "b2e0cabf2bd00eafe335b2b71e4d19769f6a12bfd4c66a3b1be8e353397ba2f9",
+      "encoded_features": 341,
+      "nonconstant_features": 338,
+      "median_mae_million": "0.215276",
+      "ridge_mae_million": "0.189655"
+    },
+    {
+      "fold": 5,
+      "fit_records": 8202,
+      "validation_records": 2164,
+      "validation_record_ids_sha256": "d631b570bc53b41e109f313a27c86685de483df4fec0095268ab9262d8673709",
+      "encoded_features": 331,
+      "nonconstant_features": 328,
+      "median_mae_million": "0.185518",
+      "ridge_mae_million": "0.155467"
+    }
+  ],
+  "illustrative_training_window_prediction": {
+    "input": {
+      "console_key": "ps4",
+      "genre": "Action",
+      "publisher": "Example Studio (unseen)",
+      "developer": "",
+      "release_year": "2015"
+    },
+    "active_features": {
+      "intercept": 1.0,
+      "release_year_standardized": 2.043813,
+      "console_key=ps4": 1.0,
+      "genre=Action": 1.0,
+      "publisher [rare or unseen]": 1.0,
+      "developer [missing]": 1.0
+    },
+    "predicted_sales_million": "0.123001"
+  }
+}
