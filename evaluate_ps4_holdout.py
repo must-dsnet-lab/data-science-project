@@ -36,10 +36,14 @@ def error_metrics(actual: np.ndarray, predicted: np.ndarray) -> dict:
     }
 
 
-def leading_region(sales) -> str | None:
+def leading_regions(sales) -> list[str]:
     rounded = [Decimal(str(value)).quantize(RANK_RESOLUTION, rounding=ROUND_HALF_UP) for value in sales]
     largest = max(rounded)
-    leaders = [region for region, value in zip(REGION_TARGETS, rounded, strict=True) if value == largest]
+    return [region for region, value in zip(REGION_TARGETS, rounded, strict=True) if value == largest]
+
+
+def leading_region(sales) -> str | None:
+    leaders = leading_regions(sales)
     return leaders[0] if len(leaders) == 1 else None
 
 
