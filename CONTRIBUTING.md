@@ -2,7 +2,7 @@
 
 ## 本地环境与变更范围
 
-使用 Python 3.12 和仓库的 `requirements.txt`，按 [README](README.md) 创建独立环境。在仓库根目录执行命令。新增依赖时记录依赖用途和实际验证过的版本。
+使用 Python 3.12，按 [README](README.md) 创建独立环境。运行平台和完整测试时安装 `requirements-dashboard.txt`。在仓库根目录执行命令。新增依赖时记录依赖用途和实际验证过的版本。
 
 - 数据读写与统计逻辑放在可重复运行的脚本中。Notebook 用于解释分析步骤、图表和结果，可调用脚本中的公共逻辑。
 - 使用清楚的函数与字段命名。复用已有字段口径，尤其是 `record_id`、`title_group`、`release_year` 和销量单位。规则修改须同步更新相关说明和验收记录。
@@ -20,13 +20,15 @@
 
 ## 按改动验收
 
-数据准备的常用检查命令如下。将路径替换为本机已下载的 Raw CSV。若要和现有交接版本并排比较，生成到单独的输出目录。
+数据准备的常用检查命令如下。把 Raw 放到 README 指定的路径。若要和现有交接版本并排比较，可用 `prepare_samples.py --output-dir` 生成到单独的目录。
 
 ```text
+python prepare_samples.py
 python -m unittest discover -s tests -v
-python -m src.prepare_data --raw "path/to/Video Games Sales (1980-2024) - Raw.csv" --output-dir data/processed
 git diff --check
 ```
+
+用 `python -m src.prepare_data --raw "data/raw/Video Games Sales (1980-2024) - Raw.csv"` 可以复核早期审查流程，产物默认写入 `data/processed/`。
 
 | 改动 | 交接证据 |
 | --- | --- |

@@ -1,0 +1,230 @@
+{
+  "dataset_version": "r06-rebuild",
+  "games_main_sha256": "c895ac8d9e5c9eeba37fac21849a46e883055414b8ec800ba296ad7eefd700c6",
+  "train_release_years_inclusive": [
+    2000,
+    2015
+  ],
+  "test_candidate_release_years_inclusive": [
+    2016,
+    2018
+  ],
+  "title_policy": "Preserve the training window and exclude later rows whose title_group occurs in training.",
+  "train_test_title_overlap": 0,
+  "main_records": 17102,
+  "splits": {
+    "train": {
+      "record_ids_sha256": "e77d519eac895ba4af8c8fb38eaff710b7abb94b1be6b5bf7f100365c30266cd",
+      "all_platforms": {
+        "records": 15141,
+        "title_groups": 10242,
+        "regions": {
+          "na_sales": {
+            "observed_records": 10366,
+            "observed_title_groups": 6428,
+            "missing_records": 4775,
+            "zero_records": 262
+          },
+          "jp_sales": {
+            "observed_records": 4877,
+            "observed_title_groups": 4117,
+            "missing_records": 10264,
+            "zero_records": 359
+          },
+          "pal_sales": {
+            "observed_records": 10876,
+            "observed_title_groups": 6727,
+            "missing_records": 4265,
+            "zero_records": 2125
+          },
+          "other_sales": {
+            "observed_records": 12230,
+            "observed_title_groups": 7662,
+            "missing_records": 2911,
+            "zero_records": 4088
+          }
+        },
+        "four_region_comparable": {
+          "records": 1763,
+          "title_groups": 1306
+        }
+      },
+      "ps4": {
+        "records": 196,
+        "title_groups": 194,
+        "regions": {
+          "na_sales": {
+            "observed_records": 151,
+            "observed_title_groups": 151,
+            "missing_records": 45,
+            "zero_records": 1
+          },
+          "jp_sales": {
+            "observed_records": 105,
+            "observed_title_groups": 105,
+            "missing_records": 91,
+            "zero_records": 1
+          },
+          "pal_sales": {
+            "observed_records": 175,
+            "observed_title_groups": 174,
+            "missing_records": 21,
+            "zero_records": 3
+          },
+          "other_sales": {
+            "observed_records": 186,
+            "observed_title_groups": 185,
+            "missing_records": 10,
+            "zero_records": 14
+          }
+        },
+        "four_region_comparable": {
+          "records": 82,
+          "title_groups": 82
+        }
+      }
+    },
+    "test": {
+      "record_ids_sha256": "d2b24d488b87f5988c2e5ec3b37bbea09875fcbc128e5129b36cedccfb20d2f6",
+      "all_platforms": {
+        "records": 1859,
+        "title_groups": 1133,
+        "regions": {
+          "na_sales": {
+            "observed_records": 1186,
+            "observed_title_groups": 648,
+            "missing_records": 673,
+            "zero_records": 6
+          },
+          "jp_sales": {
+            "observed_records": 899,
+            "observed_title_groups": 715,
+            "missing_records": 960,
+            "zero_records": 50
+          },
+          "pal_sales": {
+            "observed_records": 818,
+            "observed_title_groups": 476,
+            "missing_records": 1041,
+            "zero_records": 53
+          },
+          "other_sales": {
+            "observed_records": 1352,
+            "observed_title_groups": 741,
+            "missing_records": 507,
+            "zero_records": 397
+          }
+        },
+        "four_region_comparable": {
+          "records": 273,
+          "title_groups": 228
+        }
+      },
+      "ps4": {
+        "records": 650,
+        "title_groups": 647,
+        "regions": {
+          "na_sales": {
+            "observed_records": 505,
+            "observed_title_groups": 505,
+            "missing_records": 145,
+            "zero_records": 0
+          },
+          "jp_sales": {
+            "observed_records": 332,
+            "observed_title_groups": 332,
+            "missing_records": 318,
+            "zero_records": 14
+          },
+          "pal_sales": {
+            "observed_records": 288,
+            "observed_title_groups": 287,
+            "missing_records": 362,
+            "zero_records": 7
+          },
+          "other_sales": {
+            "observed_records": 538,
+            "observed_title_groups": 536,
+            "missing_records": 112,
+            "zero_records": 84
+          }
+        },
+        "four_region_comparable": {
+          "records": 151,
+          "title_groups": 151
+        }
+      }
+    },
+    "excluded_seen_titles": {
+      "record_ids_sha256": "d3de73168e794920c4b0543eb465633c68aecfb210c355fcefa2c98703098895",
+      "all_platforms": {
+        "records": 102,
+        "title_groups": 68,
+        "regions": {
+          "na_sales": {
+            "observed_records": 72,
+            "observed_title_groups": 45,
+            "missing_records": 30,
+            "zero_records": 0
+          },
+          "jp_sales": {
+            "observed_records": 43,
+            "observed_title_groups": 35,
+            "missing_records": 59,
+            "zero_records": 2
+          },
+          "pal_sales": {
+            "observed_records": 52,
+            "observed_title_groups": 41,
+            "missing_records": 50,
+            "zero_records": 1
+          },
+          "other_sales": {
+            "observed_records": 85,
+            "observed_title_groups": 57,
+            "missing_records": 17,
+            "zero_records": 25
+          }
+        },
+        "four_region_comparable": {
+          "records": 13,
+          "title_groups": 12
+        }
+      },
+      "ps4": {
+        "records": 38,
+        "title_groups": 38,
+        "regions": {
+          "na_sales": {
+            "observed_records": 31,
+            "observed_title_groups": 31,
+            "missing_records": 7,
+            "zero_records": 0
+          },
+          "jp_sales": {
+            "observed_records": 20,
+            "observed_title_groups": 20,
+            "missing_records": 18,
+            "zero_records": 1
+          },
+          "pal_sales": {
+            "observed_records": 17,
+            "observed_title_groups": 17,
+            "missing_records": 21,
+            "zero_records": 0
+          },
+          "other_sales": {
+            "observed_records": 32,
+            "observed_title_groups": 32,
+            "missing_records": 6,
+            "zero_records": 5
+          }
+        },
+        "four_region_comparable": {
+          "records": 7,
+          "title_groups": 7
+        }
+      }
+    }
+  }
+}

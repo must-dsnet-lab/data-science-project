@@ -1,0 +1,303 @@
+{
+  "dataset_version": "r06-rebuild",
+  "games_main_sha256": "c895ac8d9e5c9eeba37fac21849a46e883055414b8ec800ba296ad7eefd700c6",
+  "training_record_ids_sha256": "e77d519eac895ba4af8c8fb38eaff710b7abb94b1be6b5bf7f100365c30266cd",
+  "training_release_years_inclusive": [
+    2000,
+    2015
+  ],
+  "fit_scope": "all_platforms",
+  "validation_group": "title_group",
+  "sales_unit": "million copies",
+  "feature_fields": [
+    "console_key",
+    "genre",
+    "publisher",
+    "developer",
+    "release_year"
+  ],
+  "min_category_count": 10,
+  "ridge_penalty": 10.0,
+  "target_log1p_scale_million": 0.01,
+  "regions": {
+    "na_sales": {
+      "observed_target_records": 10366,
+      "observed_title_groups": 6428,
+      "median_validation_mae_million": "0.209255",
+      "ridge_validation_mae_million": "0.182598",
+      "folds": [
+        {
+          "fold": 1,
+          "fit_records": 8369,
+          "validation_records": 1997,
+          "validation_record_ids_sha256": "d60b1e0fd1b242bdc27b7e7baae1b3359c8e5df761a4de767e5d0f09afe1ea1b",
+          "encoded_features": 333,
+          "nonconstant_features": 330,
+          "median_mae_million": "0.213055",
+          "ridge_mae_million": "0.187765"
+        },
+        {
+          "fold": 2,
+          "fit_records": 8286,
+          "validation_records": 2080,
+          "validation_record_ids_sha256": "6a01ab60c3d863d971de6523d0702338206c86468ea4304589eff6c735c2c8a2",
+          "encoded_features": 334,
+          "nonconstant_features": 331,
+          "median_mae_million": "0.205058",
+          "ridge_mae_million": "0.179278"
+        },
+        {
+          "fold": 3,
+          "fit_records": 8339,
+          "validation_records": 2027,
+          "validation_record_ids_sha256": "6530024495d6fbdd0953fe48d4ab79ce85bf0ed3dbfa568f7aeb970d7fd28cb6",
+          "encoded_features": 338,
+          "nonconstant_features": 335,
+          "median_mae_million": "0.228929",
+          "ridge_mae_million": "0.202577"
+        },
+        {
+          "fold": 4,
+          "fit_records": 8268,
+          "validation_records": 2098,
+          "validation_record_ids_sha256": "b2e0cabf2bd00eafe335b2b71e4d19769f6a12bfd4c66a3b1be8e353397ba2f9",
+          "encoded_features": 341,
+          "nonconstant_features": 338,
+          "median_mae_million": "0.215276",
+          "ridge_mae_million": "0.189655"
+        },
+        {
+          "fold": 5,
+          "fit_records": 8202,
+          "validation_records": 2164,
+          "validation_record_ids_sha256": "d631b570bc53b41e109f313a27c86685de483df4fec0095268ab9262d8673709",
+          "encoded_features": 331,
+          "nonconstant_features": 328,
+          "median_mae_million": "0.185518",
+          "ridge_mae_million": "0.155467"
+        }
+      ],
+      "full_training_median_million": "0.120000",
+      "ps4_validation": {
+        "records": 151,
+        "title_groups": 151,
+        "record_ids_sha256": "57186713fe512f0d7df68c984cd38ded3985ed4dc975f910c342121892192bdf",
+        "median_mae_million": "0.462980",
+        "ridge_mae_million": "0.392329"
+      }
+    },
+    "jp_sales": {
+      "observed_target_records": 4877,
+      "observed_title_groups": 4117,
+      "median_validation_mae_million": "0.068433",
+      "ridge_validation_mae_million": "0.057784",
+      "folds": [
+        {
+          "fold": 1,
+          "fit_records": 3890,
+          "validation_records": 987,
+          "validation_record_ids_sha256": "c9cd05010401f9fbaf48511813b03a465d344754c9e154373ed8609ba8ffaf4b",
+          "encoded_features": 189,
+          "nonconstant_features": 185,
+          "median_mae_million": "0.067882",
+          "ridge_mae_million": "0.056600"
+        },
+        {
+          "fold": 2,
+          "fit_records": 3869,
+          "validation_records": 1008,
+          "validation_record_ids_sha256": "b2e56cefdf589d4385ca2fbd633dd8ebad92c695b734249f4aed58f074daa213",
+          "encoded_features": 192,
+          "nonconstant_features": 188,
+          "median_mae_million": "0.069663",
+          "ridge_mae_million": "0.060055"
+        },
+        {
+          "fold": 3,
+          "fit_records": 3910,
+          "validation_records": 967,
+          "validation_record_ids_sha256": "552068616e882bc6f6860c95cad4cdb2cb0efa71ddfb3a5e1280f7efccb80680",
+          "encoded_features": 194,
+          "nonconstant_features": 190,
+          "median_mae_million": "0.071386",
+          "ridge_mae_million": "0.061005"
+        },
+        {
+          "fold": 4,
+          "fit_records": 3955,
+          "validation_records": 922,
+          "validation_record_ids_sha256": "99c010eb07d1f10be1e31d0ad593f3cc5f0268b4d1d905cfe50e26eed047fe85",
+          "encoded_features": 189,
+          "nonconstant_features": 185,
+          "median_mae_million": "0.065553",
+          "ridge_mae_million": "0.055399"
+        },
+        {
+          "fold": 5,
+          "fit_records": 3884,
+          "validation_records": 993,
+          "validation_record_ids_sha256": "83b2d071843442dae9177335b6293df6071ea852e4b55bf3ea957badcf929989",
+          "encoded_features": 189,
+          "nonconstant_features": 185,
+          "median_mae_million": "0.067533",
+          "ridge_mae_million": "0.055734"
+        }
+      ],
+      "full_training_median_million": "0.040000",
+      "ps4_validation": {
+        "records": 105,
+        "title_groups": 105,
+        "record_ids_sha256": "68b108ae4772cfade4f767597766f06d68bf9d936ddd93ed85a521758ea8209f",
+        "median_mae_million": "0.056095",
+        "ridge_mae_million": "0.058102"
+      }
+    },
+    "pal_sales": {
+      "observed_target_records": 10876,
+      "observed_title_groups": 6727,
+      "median_validation_mae_million": "0.133050",
+      "ridge_validation_mae_million": "0.119064",
+      "folds": [
+        {
+          "fold": 1,
+          "fit_records": 8742,
+          "validation_records": 2134,
+          "validation_record_ids_sha256": "c42e2d239f589e557a9bd109509f0f708ff5f7b5b483ec9f7d400358dc7841c5",
+          "encoded_features": 351,
+          "nonconstant_features": 348,
+          "median_mae_million": "0.123243",
+          "ridge_mae_million": "0.112113"
+        },
+        {
+          "fold": 2,
+          "fit_records": 8679,
+          "validation_records": 2197,
+          "validation_record_ids_sha256": "e800e8c45ea8e971c9f9a1a8d6c823c78a5a0c35e9e8e0ad6b2d5e4ef332b2ba",
+          "encoded_features": 350,
+          "nonconstant_features": 347,
+          "median_mae_million": "0.142235",
+          "ridge_mae_million": "0.126973"
+        },
+        {
+          "fold": 3,
+          "fit_records": 8723,
+          "validation_records": 2153,
+          "validation_record_ids_sha256": "04bc9340761e4036b54255c4e189adabcd1fe3ac8395ccb1136503ece8198fa4",
+          "encoded_features": 356,
+          "nonconstant_features": 353,
+          "median_mae_million": "0.145903",
+          "ridge_mae_million": "0.130725"
+        },
+        {
+          "fold": 4,
+          "fit_records": 8707,
+          "validation_records": 2169,
+          "validation_record_ids_sha256": "c822619a141b941ced164384d8d5add91e238f85d2c8cd87c02dc5630bfd5533",
+          "encoded_features": 362,
+          "nonconstant_features": 358,
+          "median_mae_million": "0.125556",
+          "ridge_mae_million": "0.112338"
+        },
+        {
+          "fold": 5,
+          "fit_records": 8653,
+          "validation_records": 2223,
+          "validation_record_ids_sha256": "2f6f88c595950b6408dc79348257be43e2acaff071f1b1b7bea6af1f853ebeba",
+          "encoded_features": 353,
+          "nonconstant_features": 350,
+          "median_mae_million": "0.128250",
+          "ridge_mae_million": "0.113190"
+        }
+      ],
+      "full_training_median_million": "0.040000",
+      "ps4_validation": {
+        "records": 175,
+        "title_groups": 174,
+        "record_ids_sha256": "30dc7ad1e08d96f956ec279a8c99bfd5a41884ff8e864fd734cd4dcb213470b9",
+        "median_mae_million": "0.557600",
+        "ridge_mae_million": "0.471328"
+      }
+    },
+    "other_sales": {
+      "observed_target_records": 12230,
+      "observed_title_groups": 7662,
+      "median_validation_mae_million": "0.042283",
+      "ridge_validation_mae_million": "0.035897",
+      "folds": [
+        {
+          "fold": 1,
+          "fit_records": 9837,
+          "validation_records": 2393,
+          "validation_record_ids_sha256": "b6faa4a472269e5224ef6a7772ac70f94a150fff0c78ab4f3cb41dfa6181e0ed",
+          "encoded_features": 384,
+          "nonconstant_features": 381,
+          "median_mae_million": "0.038709",
+          "ridge_mae_million": "0.033439"
+        },
+        {
+          "fold": 2,
+          "fit_records": 9757,
+          "validation_records": 2473,
+          "validation_record_ids_sha256": "320ff49c455e6d7512ca90237d90a044cc1ee2d45fffaeda83de9f127e973760",
+          "encoded_features": 387,
+          "nonconstant_features": 384,
+          "median_mae_million": "0.044112",
+          "ridge_mae_million": "0.037297"
+        },
+        {
+          "fold": 3,
+          "fit_records": 9823,
+          "validation_records": 2407,
+          "validation_record_ids_sha256": "dd03d43f42fe21e3c1fbcc355cb5360db48120240272cca69995af9ba5a6191e",
+          "encoded_features": 389,
+          "nonconstant_features": 386,
+          "median_mae_million": "0.047869",
+          "ridge_mae_million": "0.040978"
+        },
+        {
+          "fold": 4,
+          "fit_records": 9777,
+          "validation_records": 2453,
+          "validation_record_ids_sha256": "0a5067cd2040b00f30688e28a53eccbfa8ab34343a3739a5daca9b383d82eb09",
+          "encoded_features": 397,
+          "nonconstant_features": 394,
+          "median_mae_million": "0.041203",
+          "ridge_mae_million": "0.035274"
+        },
+        {
+          "fold": 5,
+          "fit_records": 9726,
+          "validation_records": 2504,
+          "validation_record_ids_sha256": "1fd5c692c06b6ef9bd8f0f6d0c4777579e1031766522cf615bbb60353a44c256",
+          "encoded_features": 389,
+          "nonconstant_features": 386,
+          "median_mae_million": "0.039581",
+          "ridge_mae_million": "0.032587"
+        }
+      ],
+      "full_training_median_million": "0.010000",
+      "ps4_validation": {
+        "records": 186,
+        "title_groups": 185,
+        "record_ids_sha256": "624741e2da514f3e6a9a98d085b8f584fd19ecaf93b56c26685ca3652a63c2c8",
+        "median_mae_million": "0.188548",
+        "ridge_mae_million": "0.155110"
+      }
+    }
+  },
+  "illustrative_ps4_prediction": {
+    "input": {
+      "console_key": "ps4",
+      "genre": "Action",
+      "publisher": "Example Studio (unseen)",
+      "developer": "",
+      "release_year": "2015"
+    },
+    "ridge_sales_million": {
+      "na_sales": "0.123001",
+      "jp_sales": "0.040319",
+      "pal_sales": "0.101381",
+      "other_sales": "0.043657"
+    }
+  }
+}

@@ -1,0 +1,1181 @@
+console_key,genre,region,training_records,comparable_records,coverage_pct,enough_comparable_records,region_sales_million,four_region_sales_million,equal_record_share_pct,pooled_sales_share_pct
+3ds,Action,North America,87,9,10.344828,False,1.95,4.45,46.027151,43.820225
+3ds,Action,Japan,87,9,10.344828,False,0.67,4.45,17.120859,15.056180
+3ds,Action,PAL,87,9,10.344828,False,1.51,4.45,30.694034,33.932584
+3ds,Action,Other,87,9,10.344828,False,0.32,4.45,6.157955,7.191011
+3ds,Action-Adventure,North America,28,7,25.000000,False,0.80,2.36,35.025862,33.898305
+3ds,Action-Adventure,Japan,28,7,25.000000,False,0.61,2.36,27.146264,25.847458
+3ds,Action-Adventure,PAL,28,7,25.000000,False,0.81,2.36,31.813182,34.322034
+3ds,Action-Adventure,Other,28,7,25.000000,False,0.14,2.36,6.014692,5.932203
+3ds,Adventure,North America,31,2,6.451613,False,0.27,0.97,34.220679,27.835052
+3ds,Adventure,Japan,31,2,6.451613,False,0.33,0.97,27.893519,34.020619
+3ds,Adventure,PAL,31,2,6.451613,False,0.32,0.97,32.291667,32.989691
+3ds,Adventure,Other,31,2,6.451613,False,0.05,0.97,5.594136,5.154639
+3ds,Education,North America,1,0,0.000000,False,0.00,0.00,,
+3ds,Education,Japan,1,0,0.000000,False,0.00,0.00,,
+3ds,Education,PAL,1,0,0.000000,False,0.00,0.00,,
+3ds,Education,Other,1,0,0.000000,False,0.00,0.00,,
+3ds,Fighting,North America,11,3,27.272727,False,0.24,0.67,36.269841,35.820896
+3ds,Fighting,Japan,11,3,27.272727,False,0.26,0.67,35.634921,38.805970
+3ds,Fighting,PAL,11,3,27.272727,False,0.13,0.67,21.746032,19.402985
+3ds,Fighting,Other,11,3,27.272727,False,0.04,0.67,6.349206,5.970149
+3ds,MMO,North America,1,0,0.000000,False,0.00,0.00,,
+3ds,MMO,Japan,1,0,0.000000,False,0.00,0.00,,
+3ds,MMO,PAL,1,0,0.000000,False,0.00,0.00,,
+3ds,MMO,Other,1,0,0.000000,False,0.00,0.00,,
+3ds,Misc,North America,50,3,6.000000,False,0.45,1.15,38.185835,39.130435
+3ds,Misc,Japan,50,3,6.000000,False,0.40,1.15,35.797271,34.782609
+3ds,Misc,PAL,50,3,6.000000,False,0.23,1.15,20.150747,20.000000
+3ds,Misc,Other,50,3,6.000000,False,0.07,1.15,5.866147,6.086957
+3ds,Music,North America,8,1,12.500000,False,0.16,0.41,39.024390,39.024390
+3ds,Music,Japan,8,1,12.500000,False,0.15,0.41,36.585366,36.585366
+3ds,Music,PAL,8,1,12.500000,False,0.08,0.41,19.512195,19.512195
+3ds,Music,Other,8,1,12.500000,False,0.02,0.41,4.878049,4.878049
+3ds,Party,North America,4,0,0.000000,False,0.00,0.00,,
+3ds,Party,Japan,4,0,0.000000,False,0.00,0.00,,
+3ds,Party,PAL,4,0,0.000000,False,0.00,0.00,,
+3ds,Party,Other,4,0,0.000000,False,0.00,0.00,,
+3ds,Platform,North America,28,5,17.857143,False,1.25,2.48,53.848639,50.403226
+3ds,Platform,Japan,28,5,17.857143,False,0.20,2.48,10.543367,8.064516
+3ds,Platform,PAL,28,5,17.857143,False,0.84,2.48,28.106293,33.870968
+3ds,Platform,Other,28,5,17.857143,False,0.19,2.48,7.501701,7.661290
+3ds,Puzzle,North America,25,2,8.000000,False,0.28,0.74,36.159040,37.837838
+3ds,Puzzle,Japan,25,2,8.000000,False,0.12,0.74,16.654164,16.216216
+3ds,Puzzle,PAL,25,2,8.000000,False,0.29,0.74,40.472618,39.189189
+3ds,Puzzle,Other,25,2,8.000000,False,0.05,0.74,6.714179,6.756757
+3ds,Racing,North America,12,1,8.333333,False,0.27,0.49,55.102041,55.102041
+3ds,Racing,Japan,12,1,8.333333,False,0.02,0.49,4.081633,4.081633
+3ds,Racing,PAL,12,1,8.333333,False,0.16,0.49,32.653061,32.653061
+3ds,Racing,Other,12,1,8.333333,False,0.04,0.49,8.163265,8.163265
+3ds,Role-Playing,North America,45,8,17.777778,False,1.63,3.19,50.131421,51.097179
+3ds,Role-Playing,Japan,45,8,17.777778,False,1.09,3.19,36.296054,34.169279
+3ds,Role-Playing,PAL,45,8,17.777778,False,0.26,3.19,7.286862,8.150470
+3ds,Role-Playing,Other,45,8,17.777778,False,0.21,3.19,6.285664,6.583072
+3ds,Shooter,North America,7,1,14.285714,False,0.16,0.49,32.653061,32.653061
+3ds,Shooter,Japan,7,1,14.285714,False,0.13,0.49,26.530612,26.530612
+3ds,Shooter,PAL,7,1,14.285714,False,0.17,0.49,34.693878,34.693878
+3ds,Shooter,Other,7,1,14.285714,False,0.03,0.49,6.122449,6.122449
+3ds,Simulation,North America,42,7,16.666667,False,1.89,4.06,49.020604,46.551724
+3ds,Simulation,Japan,42,7,16.666667,False,0.67,4.06,16.500523,16.502463
+3ds,Simulation,PAL,42,7,16.666667,False,1.21,4.06,27.632784,29.802956
+3ds,Simulation,Other,42,7,16.666667,False,0.29,4.06,6.846088,7.142857
+3ds,Sports,North America,28,5,17.857143,False,0.56,2.36,33.460045,23.728814
+3ds,Sports,Japan,28,5,17.857143,False,0.69,2.36,33.794872,29.237288
+3ds,Sports,PAL,28,5,17.857143,False,0.96,2.36,26.341686,40.677966
+3ds,Sports,Other,28,5,17.857143,False,0.15,2.36,6.403397,6.355932
+3ds,Strategy,North America,16,2,12.500000,False,0.39,0.63,61.684783,61.904762
+3ds,Strategy,Japan,16,2,12.500000,False,0.07,0.63,10.597826,11.111111
+3ds,Strategy,PAL,16,2,12.500000,False,0.12,0.63,19.619565,19.047619
+3ds,Strategy,Other,16,2,12.500000,False,0.05,0.63,8.097826,7.936508
+3ds,Visual Novel,North America,5,0,0.000000,False,0.00,0.00,,
+3ds,Visual Novel,Japan,5,0,0.000000,False,0.00,0.00,,
+3ds,Visual Novel,PAL,5,0,0.000000,False,0.00,0.00,,
+3ds,Visual Novel,Other,5,0,0.000000,False,0.00,0.00,,
+dc,Action,North America,1,0,0.000000,False,0.00,0.00,,
+dc,Action,Japan,1,0,0.000000,False,0.00,0.00,,
+dc,Action,PAL,1,0,0.000000,False,0.00,0.00,,
+dc,Action,Other,1,0,0.000000,False,0.00,0.00,,
+dc,Adventure,North America,8,0,0.000000,False,0.00,0.00,,
+dc,Adventure,Japan,8,0,0.000000,False,0.00,0.00,,
+dc,Adventure,PAL,8,0,0.000000,False,0.00,0.00,,
+dc,Adventure,Other,8,0,0.000000,False,0.00,0.00,,
+dc,Fighting,North America,7,0,0.000000,False,0.00,0.00,,
+dc,Fighting,Japan,7,0,0.000000,False,0.00,0.00,,
+dc,Fighting,PAL,7,0,0.000000,False,0.00,0.00,,
+dc,Fighting,Other,7,0,0.000000,False,0.00,0.00,,
+dc,Platform,North America,1,0,0.000000,False,0.00,0.00,,
+dc,Platform,Japan,1,0,0.000000,False,0.00,0.00,,
+dc,Platform,PAL,1,0,0.000000,False,0.00,0.00,,
+dc,Platform,Other,1,0,0.000000,False,0.00,0.00,,
+dc,Racing,North America,3,1,33.333333,False,1.10,1.81,60.773481,60.773481
+dc,Racing,Japan,3,1,33.333333,False,0.12,1.81,6.629834,6.629834
+dc,Racing,PAL,3,1,33.333333,False,0.51,1.81,28.176796,28.176796
+dc,Racing,Other,3,1,33.333333,False,0.08,1.81,4.419890,4.419890
+dc,Role-Playing,North America,4,0,0.000000,False,0.00,0.00,,
+dc,Role-Playing,Japan,4,0,0.000000,False,0.00,0.00,,
+dc,Role-Playing,PAL,4,0,0.000000,False,0.00,0.00,,
+dc,Role-Playing,Other,4,0,0.000000,False,0.00,0.00,,
+dc,Shooter,North America,2,0,0.000000,False,0.00,0.00,,
+dc,Shooter,Japan,2,0,0.000000,False,0.00,0.00,,
+dc,Shooter,PAL,2,0,0.000000,False,0.00,0.00,,
+dc,Shooter,Other,2,0,0.000000,False,0.00,0.00,,
+dc,Simulation,North America,1,0,0.000000,False,0.00,0.00,,
+dc,Simulation,Japan,1,0,0.000000,False,0.00,0.00,,
+dc,Simulation,PAL,1,0,0.000000,False,0.00,0.00,,
+dc,Simulation,Other,1,0,0.000000,False,0.00,0.00,,
+dc,Sports,North America,5,0,0.000000,False,0.00,0.00,,
+dc,Sports,Japan,5,0,0.000000,False,0.00,0.00,,
+dc,Sports,PAL,5,0,0.000000,False,0.00,0.00,,
+dc,Sports,Other,5,0,0.000000,False,0.00,0.00,,
+ds,Action,North America,306,13,4.248366,False,3.38,6.01,63.746721,56.239601
+ds,Action,Japan,306,13,4.248366,False,0.41,6.01,16.013882,6.821963
+ds,Action,PAL,306,13,4.248366,False,1.68,6.01,12.957163,27.953411
+ds,Action,Other,306,13,4.248366,False,0.54,6.01,7.282234,8.985025
+ds,Action-Adventure,North America,5,0,0.000000,False,0.00,0.00,,
+ds,Action-Adventure,Japan,5,0,0.000000,False,0.00,0.00,,
+ds,Action-Adventure,PAL,5,0,0.000000,False,0.00,0.00,,
+ds,Action-Adventure,Other,5,0,0.000000,False,0.00,0.00,,
+ds,Adventure,North America,323,20,6.191950,False,5.22,11.63,44.813832,44.883921
+ds,Adventure,Japan,323,20,6.191950,False,2.81,11.63,31.410973,24.161651
+ds,Adventure,PAL,323,20,6.191950,False,2.76,11.63,17.792734,23.731728
+ds,Adventure,Other,323,20,6.191950,False,0.84,11.63,5.982462,7.222700
+ds,Fighting,North America,37,5,13.513514,False,0.64,1.65,31.903878,38.787879
+ds,Fighting,Japan,37,5,13.513514,False,0.85,1.65,58.263690,51.515152
+ds,Fighting,PAL,37,5,13.513514,False,0.09,1.65,6.601691,5.454545
+ds,Fighting,Other,37,5,13.513514,False,0.07,1.65,3.230741,4.242424
+ds,Misc,North America,448,5,1.116071,False,2.51,4.38,48.122869,57.305936
+ds,Misc,Japan,448,5,1.116071,False,0.27,4.38,35.042426,6.164384
+ds,Misc,PAL,448,5,1.116071,False,1.19,4.38,11.923021,27.168950
+ds,Misc,Other,448,5,1.116071,False,0.41,4.38,4.911685,9.360731
+ds,Platform,North America,99,11,11.111111,False,2.91,5.61,59.408920,51.871658
+ds,Platform,Japan,99,11,11.111111,False,1.32,5.61,25.602899,23.529412
+ds,Platform,PAL,99,11,11.111111,False,0.96,5.61,8.031566,17.112299
+ds,Platform,Other,99,11,11.111111,False,0.42,5.61,6.956614,7.486631
+ds,Puzzle,North America,267,20,7.490637,False,3.61,6.85,56.462101,52.700730
+ds,Puzzle,Japan,267,20,7.490637,False,1.98,6.85,32.545173,28.905109
+ds,Puzzle,PAL,267,20,7.490637,False,0.84,6.85,5.724760,12.262774
+ds,Puzzle,Other,267,20,7.490637,False,0.42,6.85,5.267966,6.131387
+ds,Racing,North America,72,3,4.166667,False,1.14,2.63,40.885445,43.346008
+ds,Racing,Japan,72,3,4.166667,False,0.42,2.63,17.516883,15.969582
+ds,Racing,PAL,72,3,4.166667,False,0.84,2.63,32.840934,31.939163
+ds,Racing,Other,72,3,4.166667,False,0.23,2.63,8.756738,8.745247
+ds,Role-Playing,North America,189,31,16.402116,True,6.30,13.14,49.583732,47.945205
+ds,Role-Playing,Japan,189,31,16.402116,True,5.18,13.14,38.638555,39.421613
+ds,Role-Playing,PAL,189,31,16.402116,True,1.05,13.14,7.276208,7.990868
+ds,Role-Playing,Other,189,31,16.402116,True,0.61,13.14,4.501505,4.642314
+ds,Shooter,North America,46,5,10.869565,False,1.74,2.07,83.301745,84.057971
+ds,Shooter,Japan,46,5,10.869565,False,0.13,2.07,6.724169,6.280193
+ds,Shooter,PAL,46,5,10.869565,False,0.05,2.07,3.140682,2.415459
+ds,Shooter,Other,46,5,10.869565,False,0.15,2.07,6.833404,7.246377
+ds,Simulation,North America,333,16,4.804805,False,11.12,22.09,48.975972,50.339520
+ds,Simulation,Japan,333,16,4.804805,False,1.69,22.09,19.901936,7.650521
+ds,Simulation,PAL,333,16,4.804805,False,7.19,22.09,23.888625,32.548665
+ds,Simulation,Other,333,16,4.804805,False,2.09,22.09,7.233467,9.461295
+ds,Sports,North America,163,5,3.067485,False,3.24,9.60,50.237205,33.750000
+ds,Sports,Japan,163,5,3.067485,False,0.92,9.60,12.636189,9.583333
+ds,Sports,PAL,163,5,3.067485,False,4.41,9.60,27.220003,45.937500
+ds,Sports,Other,163,5,3.067485,False,1.03,9.60,9.906603,10.729167
+ds,Strategy,North America,80,8,10.000000,False,2.09,2.81,69.610380,74.377224
+ds,Strategy,Japan,80,8,10.000000,False,0.37,2.81,17.587263,13.167260
+ds,Strategy,PAL,80,8,10.000000,False,0.16,2.81,5.642454,5.693950
+ds,Strategy,Other,80,8,10.000000,False,0.19,2.81,7.159902,6.761566
+ds,Visual Novel,North America,2,0,0.000000,False,0.00,0.00,,
+ds,Visual Novel,Japan,2,0,0.000000,False,0.00,0.00,,
+ds,Visual Novel,PAL,2,0,0.000000,False,0.00,0.00,,
+ds,Visual Novel,Other,2,0,0.000000,False,0.00,0.00,,
+gb,Action,North America,2,1,50.000000,False,0.94,1.73,54.335260,54.335260
+gb,Action,Japan,2,1,50.000000,False,0.10,1.73,5.780347,5.780347
+gb,Action,PAL,2,1,50.000000,False,0.62,1.73,35.838150,35.838150
+gb,Action,Other,2,1,50.000000,False,0.07,1.73,4.046243,4.046243
+gb,Adventure,North America,1,0,0.000000,False,0.00,0.00,,
+gb,Adventure,Japan,1,0,0.000000,False,0.00,0.00,,
+gb,Adventure,PAL,1,0,0.000000,False,0.00,0.00,,
+gb,Adventure,Other,1,0,0.000000,False,0.00,0.00,,
+gb,Misc,North America,1,0,0.000000,False,0.00,0.00,,
+gb,Misc,Japan,1,0,0.000000,False,0.00,0.00,,
+gb,Misc,PAL,1,0,0.000000,False,0.00,0.00,,
+gb,Misc,Other,1,0,0.000000,False,0.00,0.00,,
+gb,Platform,North America,3,0,0.000000,False,0.00,0.00,,
+gb,Platform,Japan,3,0,0.000000,False,0.00,0.00,,
+gb,Platform,PAL,3,0,0.000000,False,0.00,0.00,,
+gb,Platform,Other,3,0,0.000000,False,0.00,0.00,,
+gb,Role-Playing,North America,7,0,0.000000,False,0.00,0.00,,
+gb,Role-Playing,Japan,7,0,0.000000,False,0.00,0.00,,
+gb,Role-Playing,PAL,7,0,0.000000,False,0.00,0.00,,
+gb,Role-Playing,Other,7,0,0.000000,False,0.00,0.00,,
+gb,Simulation,North America,1,0,0.000000,False,0.00,0.00,,
+gb,Simulation,Japan,1,0,0.000000,False,0.00,0.00,,
+gb,Simulation,PAL,1,0,0.000000,False,0.00,0.00,,
+gb,Simulation,Other,1,0,0.000000,False,0.00,0.00,,
+gb,Sports,North America,2,1,50.000000,False,0.90,1.34,67.164179,67.164179
+gb,Sports,Japan,2,1,50.000000,False,0.01,1.34,0.746269,0.746269
+gb,Sports,PAL,2,1,50.000000,False,0.38,1.34,28.358209,28.358209
+gb,Sports,Other,2,1,50.000000,False,0.05,1.34,3.731343,3.731343
+gb,Strategy,North America,2,0,0.000000,False,0.00,0.00,,
+gb,Strategy,Japan,2,0,0.000000,False,0.00,0.00,,
+gb,Strategy,PAL,2,0,0.000000,False,0.00,0.00,,
+gb,Strategy,Other,2,0,0.000000,False,0.00,0.00,,
+gba,Action,North America,173,3,1.734104,False,2.12,4.01,48.588690,52.867830
+gba,Action,Japan,173,3,1.734104,False,0.23,4.01,16.327723,5.735661
+gba,Action,PAL,173,3,1.734104,False,1.47,4.01,30.605504,36.658354
+gba,Action,Other,173,3,1.734104,False,0.19,4.01,4.478084,4.738155
+gba,Adventure,North America,54,5,9.259259,False,2.89,5.68,52.106570,50.880282
+gba,Adventure,Japan,54,5,9.259259,False,0.56,5.68,14.364407,9.859155
+gba,Adventure,PAL,54,5,9.259259,False,2.00,5.68,30.233057,35.211268
+gba,Adventure,Other,54,5,9.259259,False,0.23,5.68,3.295966,4.049296
+gba,Fighting,North America,26,2,7.692308,False,0.14,0.30,47.500000,46.666667
+gba,Fighting,Japan,26,2,7.692308,False,0.11,0.30,35.000000,36.666667
+gba,Fighting,PAL,26,2,7.692308,False,0.05,0.30,17.500000,16.666667
+gba,Fighting,Other,26,2,7.692308,False,0.00,0.30,0.000000,0.000000
+gba,Misc,North America,117,4,3.418803,False,4.06,6.23,57.508911,65.168539
+gba,Misc,Japan,117,4,3.418803,False,0.55,6.23,18.915264,8.828250
+gba,Misc,PAL,117,4,3.418803,False,1.51,6.23,21.393299,24.237560
+gba,Misc,Other,117,4,3.418803,False,0.11,6.23,2.182526,1.765650
+gba,Music,North America,1,0,0.000000,False,0.00,0.00,,
+gba,Music,Japan,1,0,0.000000,False,0.00,0.00,,
+gba,Music,PAL,1,0,0.000000,False,0.00,0.00,,
+gba,Music,Other,1,0,0.000000,False,0.00,0.00,,
+gba,Platform,North America,150,14,9.333333,False,8.09,14.89,51.636131,54.331766
+gba,Platform,Japan,150,14,9.333333,False,2.03,14.89,22.125707,13.633311
+gba,Platform,PAL,150,14,9.333333,False,4.21,14.89,23.367216,28.274009
+gba,Platform,Other,150,14,9.333333,False,0.56,14.89,2.870946,3.760913
+gba,Puzzle,North America,49,7,14.285714,False,3.01,5.44,39.563150,55.330882
+gba,Puzzle,Japan,49,7,14.285714,False,1.21,5.44,43.785614,22.242647
+gba,Puzzle,PAL,49,7,14.285714,False,1.11,5.44,14.458799,20.404412
+gba,Puzzle,Other,49,7,14.285714,False,0.11,5.44,2.192437,2.022059
+gba,Racing,North America,75,2,2.666667,False,0.20,0.42,49.278846,47.619048
+gba,Racing,Japan,75,2,2.666667,False,0.14,0.42,31.730769,33.333333
+gba,Racing,PAL,75,2,2.666667,False,0.07,0.42,17.067308,16.666667
+gba,Racing,Other,75,2,2.666667,False,0.01,0.42,1.923077,2.380952
+gba,Role-Playing,North America,61,7,11.475410,False,1.16,3.91,31.695125,29.667519
+gba,Role-Playing,Japan,61,7,11.475410,False,2.37,3.91,56.617177,60.613811
+gba,Role-Playing,PAL,61,7,11.475410,False,0.30,3.91,10.115587,7.672634
+gba,Role-Playing,Other,61,7,11.475410,False,0.08,3.91,1.572111,2.046036
+gba,Shooter,North America,47,1,2.127660,False,0.08,0.24,33.333333,33.333333
+gba,Shooter,Japan,47,1,2.127660,False,0.12,0.24,50.000000,50.000000
+gba,Shooter,PAL,47,1,2.127660,False,0.03,0.24,12.500000,12.500000
+gba,Shooter,Other,47,1,2.127660,False,0.01,0.24,4.166667,4.166667
+gba,Simulation,North America,22,1,4.545455,False,0.34,0.59,57.627119,57.627119
+gba,Simulation,Japan,22,1,4.545455,False,0.11,0.59,18.644068,18.644068
+gba,Simulation,PAL,22,1,4.545455,False,0.13,0.59,22.033898,22.033898
+gba,Simulation,Other,22,1,4.545455,False,0.01,0.59,1.694915,1.694915
+gba,Sports,North America,103,1,0.970874,False,0.24,0.53,45.283019,45.283019
+gba,Sports,Japan,103,1,0.970874,False,0.19,0.53,35.849057,35.849057
+gba,Sports,PAL,103,1,0.970874,False,0.09,0.53,16.981132,16.981132
+gba,Sports,Other,103,1,0.970874,False,0.01,0.53,1.886792,1.886792
+gba,Strategy,North America,19,2,10.526316,False,0.91,1.87,48.591065,48.663102
+gba,Strategy,Japan,19,2,10.526316,False,0.59,1.87,31.615120,31.550802
+gba,Strategy,PAL,19,2,10.526316,False,0.34,1.87,18.167239,18.181818
+gba,Strategy,Other,19,2,10.526316,False,0.03,1.87,1.626575,1.604278
+gbc,Adventure,North America,2,2,100.000000,False,1.79,3.78,47.345430,47.354497
+gbc,Adventure,Japan,2,2,100.000000,False,0.82,3.78,21.698589,21.693122
+gbc,Adventure,PAL,2,2,100.000000,False,1.05,3.78,27.780578,27.777778
+gbc,Adventure,Other,2,2,100.000000,False,0.12,3.78,3.175403,3.174603
+gbc,Role-Playing,North America,1,0,0.000000,False,0.00,0.00,,
+gbc,Role-Playing,Japan,1,0,0.000000,False,0.00,0.00,,
+gbc,Role-Playing,PAL,1,0,0.000000,False,0.00,0.00,,
+gbc,Role-Playing,Other,1,0,0.000000,False,0.00,0.00,,
+gc,Action,North America,81,4,4.938272,False,1.61,2.34,61.396180,68.803419
+gc,Action,Japan,81,4,4.938272,False,0.19,2.34,18.637531,8.119658
+gc,Action,PAL,81,4,4.938272,False,0.47,2.34,17.768901,20.085470
+gc,Action,Other,81,4,4.938272,False,0.07,2.34,2.197388,2.991453
+gc,Adventure,North America,31,4,12.903226,False,0.63,1.19,46.518640,52.941176
+gc,Adventure,Japan,31,4,12.903226,False,0.37,1.19,39.581225,31.092437
+gc,Adventure,PAL,31,4,12.903226,False,0.16,1.19,11.639676,13.445378
+gc,Adventure,Other,31,4,12.903226,False,0.03,1.19,2.260459,2.521008
+gc,Education,North America,1,0,0.000000,False,0.00,0.00,,
+gc,Education,Japan,1,0,0.000000,False,0.00,0.00,,
+gc,Education,PAL,1,0,0.000000,False,0.00,0.00,,
+gc,Education,Other,1,0,0.000000,False,0.00,0.00,,
+gc,Fighting,North America,40,3,7.500000,False,1.47,2.67,46.358974,55.056180
+gc,Fighting,Japan,40,3,7.500000,False,0.64,2.67,37.380342,23.970037
+gc,Fighting,PAL,40,3,7.500000,False,0.45,2.67,13.521368,16.853933
+gc,Fighting,Other,40,3,7.500000,False,0.11,2.67,2.739316,4.119850
+gc,Misc,North America,29,1,3.448276,False,0.07,0.11,63.636364,63.636364
+gc,Misc,Japan,29,1,3.448276,False,0.02,0.11,18.181818,18.181818
+gc,Misc,PAL,29,1,3.448276,False,0.02,0.11,18.181818,18.181818
+gc,Misc,Other,29,1,3.448276,False,0.00,0.11,0.000000,0.000000
+gc,Platform,North America,69,2,2.898551,False,1.57,2.37,66.780177,66.244726
+gc,Platform,Japan,69,2,2.898551,False,0.25,2.37,9.440661,10.548523
+gc,Platform,PAL,69,2,2.898551,False,0.48,2.37,20.830314,20.253165
+gc,Platform,Other,69,2,2.898551,False,0.07,2.37,2.948848,2.953586
+gc,Puzzle,North America,11,3,27.272727,False,2.26,3.69,55.421274,61.246612
+gc,Puzzle,Japan,11,3,27.272727,False,0.60,3.69,24.256171,16.260163
+gc,Puzzle,PAL,11,3,27.272727,False,0.73,3.69,17.593152,19.783198
+gc,Puzzle,Other,11,3,27.272727,False,0.10,3.69,2.729402,2.710027
+gc,Racing,North America,62,5,8.064516,False,2.56,4.09,64.333336,62.591687
+gc,Racing,Japan,62,5,8.064516,False,0.25,4.09,7.762797,6.112469
+gc,Racing,PAL,62,5,8.064516,False,1.17,4.09,25.198561,28.606357
+gc,Racing,Other,62,5,8.064516,False,0.11,4.09,2.705306,2.689487
+gc,Role-Playing,North America,21,4,19.047619,False,0.68,1.26,56.550926,53.968254
+gc,Role-Playing,Japan,21,4,19.047619,False,0.38,1.26,27.353060,30.158730
+gc,Role-Playing,PAL,21,4,19.047619,False,0.18,1.26,15.089573,14.285714
+gc,Role-Playing,Other,21,4,19.047619,False,0.02,1.26,1.006441,1.587302
+gc,Shooter,North America,49,2,4.081633,False,0.69,1.10,56.481481,62.727273
+gc,Shooter,Japan,49,2,4.081633,False,0.20,1.10,33.796296,18.181818
+gc,Shooter,PAL,49,2,4.081633,False,0.18,1.10,8.333333,16.363636
+gc,Shooter,Other,49,2,4.081633,False,0.03,1.10,1.388889,2.727273
+gc,Simulation,North America,13,1,7.692308,False,1.03,1.90,54.210526,54.210526
+gc,Simulation,Japan,13,1,7.692308,False,0.03,1.90,1.578947,1.578947
+gc,Simulation,PAL,13,1,7.692308,False,0.75,1.90,39.473684,39.473684
+gc,Simulation,Other,13,1,7.692308,False,0.09,1.90,4.736842,4.736842
+gc,Sports,North America,110,1,0.909091,False,0.01,0.04,25.000000,25.000000
+gc,Sports,Japan,110,1,0.909091,False,0.03,0.04,75.000000,75.000000
+gc,Sports,PAL,110,1,0.909091,False,0.00,0.04,0.000000,0.000000
+gc,Sports,Other,110,1,0.909091,False,0.00,0.04,0.000000,0.000000
+gc,Strategy,North America,9,2,22.222222,False,0.74,1.11,65.757042,66.666667
+gc,Strategy,Japan,9,2,22.222222,False,0.14,1.11,13.679577,12.612613
+gc,Strategy,PAL,9,2,22.222222,False,0.20,1.11,17.904930,18.018018
+gc,Strategy,Other,9,2,22.222222,False,0.03,1.11,2.658451,2.702703
+mob,Misc,North America,1,0,0.000000,False,0.00,0.00,,
+mob,Misc,Japan,1,0,0.000000,False,0.00,0.00,,
+mob,Misc,PAL,1,0,0.000000,False,0.00,0.00,,
+mob,Misc,Other,1,0,0.000000,False,0.00,0.00,,
+n64,Action,North America,11,1,9.090909,False,0.14,0.22,63.636364,63.636364
+n64,Action,Japan,11,1,9.090909,False,0.05,0.22,22.727273,22.727273
+n64,Action,PAL,11,1,9.090909,False,0.03,0.22,13.636364,13.636364
+n64,Action,Other,11,1,9.090909,False,0.00,0.22,0.000000,0.000000
+n64,Adventure,North America,1,1,100.000000,False,0.05,0.17,29.411765,29.411765
+n64,Adventure,Japan,1,1,100.000000,False,0.11,0.17,64.705882,64.705882
+n64,Adventure,PAL,1,1,100.000000,False,0.01,0.17,5.882353,5.882353
+n64,Adventure,Other,1,1,100.000000,False,0.00,0.17,0.000000,0.000000
+n64,Fighting,North America,6,1,16.666667,False,1.20,1.51,79.470199,79.470199
+n64,Fighting,Japan,6,1,16.666667,False,0.02,1.51,1.324503,1.324503
+n64,Fighting,PAL,6,1,16.666667,False,0.27,1.51,17.880795,17.880795
+n64,Fighting,Other,6,1,16.666667,False,0.02,1.51,1.324503,1.324503
+n64,Misc,North America,1,0,0.000000,False,0.00,0.00,,
+n64,Misc,Japan,1,0,0.000000,False,0.00,0.00,,
+n64,Misc,PAL,1,0,0.000000,False,0.00,0.00,,
+n64,Misc,Other,1,0,0.000000,False,0.00,0.00,,
+n64,Platform,North America,7,0,0.000000,False,0.00,0.00,,
+n64,Platform,Japan,7,0,0.000000,False,0.00,0.00,,
+n64,Platform,PAL,7,0,0.000000,False,0.00,0.00,,
+n64,Platform,Other,7,0,0.000000,False,0.00,0.00,,
+n64,Puzzle,North America,4,0,0.000000,False,0.00,0.00,,
+n64,Puzzle,Japan,4,0,0.000000,False,0.00,0.00,,
+n64,Puzzle,PAL,4,0,0.000000,False,0.00,0.00,,
+n64,Puzzle,Other,4,0,0.000000,False,0.00,0.00,,
+n64,Racing,North America,12,2,16.666667,False,1.02,1.60,63.333333,63.750000
+n64,Racing,Japan,12,2,16.666667,False,0.33,1.60,21.166667,20.625000
+n64,Racing,PAL,12,2,16.666667,False,0.23,1.60,14.166667,14.375000
+n64,Racing,Other,12,2,16.666667,False,0.02,1.60,1.333333,1.250000
+n64,Role-Playing,North America,3,1,33.333333,False,0.10,0.41,24.390244,24.390244
+n64,Role-Playing,Japan,3,1,33.333333,False,0.25,0.41,60.975610,60.975610
+n64,Role-Playing,PAL,3,1,33.333333,False,0.02,0.41,4.878049,4.878049
+n64,Role-Playing,Other,3,1,33.333333,False,0.04,0.41,9.756098,9.756098
+n64,Shooter,North America,4,1,25.000000,False,1.13,1.56,72.435897,72.435897
+n64,Shooter,Japan,4,1,25.000000,False,0.02,1.56,1.282051,1.282051
+n64,Shooter,PAL,4,1,25.000000,False,0.38,1.56,24.358974,24.358974
+n64,Shooter,Other,4,1,25.000000,False,0.03,1.56,1.923077,1.923077
+n64,Simulation,North America,2,0,0.000000,False,0.00,0.00,,
+n64,Simulation,Japan,2,0,0.000000,False,0.00,0.00,,
+n64,Simulation,PAL,2,0,0.000000,False,0.00,0.00,,
+n64,Simulation,Other,2,0,0.000000,False,0.00,0.00,,
+n64,Sports,North America,20,1,5.000000,False,0.01,0.51,1.960784,1.960784
+n64,Sports,Japan,20,1,5.000000,False,0.22,0.51,43.137255,43.137255
+n64,Sports,PAL,20,1,5.000000,False,0.26,0.51,50.980392,50.980392
+n64,Sports,Other,20,1,5.000000,False,0.02,0.51,3.921569,3.921569
+n64,Strategy,North America,3,0,0.000000,False,0.00,0.00,,
+n64,Strategy,Japan,3,0,0.000000,False,0.00,0.00,,
+n64,Strategy,PAL,3,0,0.000000,False,0.00,0.00,,
+n64,Strategy,Other,3,0,0.000000,False,0.00,0.00,,
+osx,Strategy,North America,1,0,0.000000,False,0.00,0.00,,
+osx,Strategy,Japan,1,0,0.000000,False,0.00,0.00,,
+osx,Strategy,PAL,1,0,0.000000,False,0.00,0.00,,
+osx,Strategy,Other,1,0,0.000000,False,0.00,0.00,,
+pc,Action,North America,126,0,0.000000,False,0.00,0.00,,
+pc,Action,Japan,126,0,0.000000,False,0.00,0.00,,
+pc,Action,PAL,126,0,0.000000,False,0.00,0.00,,
+pc,Action,Other,126,0,0.000000,False,0.00,0.00,,
+pc,Action-Adventure,North America,10,0,0.000000,False,0.00,0.00,,
+pc,Action-Adventure,Japan,10,0,0.000000,False,0.00,0.00,,
+pc,Action-Adventure,PAL,10,0,0.000000,False,0.00,0.00,,
+pc,Action-Adventure,Other,10,0,0.000000,False,0.00,0.00,,
+pc,Adventure,North America,170,0,0.000000,False,0.00,0.00,,
+pc,Adventure,Japan,170,0,0.000000,False,0.00,0.00,,
+pc,Adventure,PAL,170,0,0.000000,False,0.00,0.00,,
+pc,Adventure,Other,170,0,0.000000,False,0.00,0.00,,
+pc,Fighting,North America,6,0,0.000000,False,0.00,0.00,,
+pc,Fighting,Japan,6,0,0.000000,False,0.00,0.00,,
+pc,Fighting,PAL,6,0,0.000000,False,0.00,0.00,,
+pc,Fighting,Other,6,0,0.000000,False,0.00,0.00,,
+pc,MMO,North America,4,0,0.000000,False,0.00,0.00,,
+pc,MMO,Japan,4,0,0.000000,False,0.00,0.00,,
+pc,MMO,PAL,4,0,0.000000,False,0.00,0.00,,
+pc,MMO,Other,4,0,0.000000,False,0.00,0.00,,
+pc,Misc,North America,54,0,0.000000,False,0.00,0.00,,
+pc,Misc,Japan,54,0,0.000000,False,0.00,0.00,,
+pc,Misc,PAL,54,0,0.000000,False,0.00,0.00,,
+pc,Misc,Other,54,0,0.000000,False,0.00,0.00,,
+pc,Platform,North America,27,0,0.000000,False,0.00,0.00,,
+pc,Platform,Japan,27,0,0.000000,False,0.00,0.00,,
+pc,Platform,PAL,27,0,0.000000,False,0.00,0.00,,
+pc,Platform,Other,27,0,0.000000,False,0.00,0.00,,
+pc,Puzzle,North America,72,0,0.000000,False,0.00,0.00,,
+pc,Puzzle,Japan,72,0,0.000000,False,0.00,0.00,,
+pc,Puzzle,PAL,72,0,0.000000,False,0.00,0.00,,
+pc,Puzzle,Other,72,0,0.000000,False,0.00,0.00,,
+pc,Racing,North America,91,0,0.000000,False,0.00,0.00,,
+pc,Racing,Japan,91,0,0.000000,False,0.00,0.00,,
+pc,Racing,PAL,91,0,0.000000,False,0.00,0.00,,
+pc,Racing,Other,91,0,0.000000,False,0.00,0.00,,
+pc,Role-Playing,North America,109,0,0.000000,False,0.00,0.00,,
+pc,Role-Playing,Japan,109,0,0.000000,False,0.00,0.00,,
+pc,Role-Playing,PAL,109,0,0.000000,False,0.00,0.00,,
+pc,Role-Playing,Other,109,0,0.000000,False,0.00,0.00,,
+pc,Shooter,North America,184,0,0.000000,False,0.00,0.00,,
+pc,Shooter,Japan,184,0,0.000000,False,0.00,0.00,,
+pc,Shooter,PAL,184,0,0.000000,False,0.00,0.00,,
+pc,Shooter,Other,184,0,0.000000,False,0.00,0.00,,
+pc,Simulation,North America,174,0,0.000000,False,0.00,0.00,,
+pc,Simulation,Japan,174,0,0.000000,False,0.00,0.00,,
+pc,Simulation,PAL,174,0,0.000000,False,0.00,0.00,,
+pc,Simulation,Other,174,0,0.000000,False,0.00,0.00,,
+pc,Sports,North America,94,0,0.000000,False,0.00,0.00,,
+pc,Sports,Japan,94,0,0.000000,False,0.00,0.00,,
+pc,Sports,PAL,94,0,0.000000,False,0.00,0.00,,
+pc,Sports,Other,94,0,0.000000,False,0.00,0.00,,
+pc,Strategy,North America,258,0,0.000000,False,0.00,0.00,,
+pc,Strategy,Japan,258,0,0.000000,False,0.00,0.00,,
+pc,Strategy,PAL,258,0,0.000000,False,0.00,0.00,,
+pc,Strategy,Other,258,0,0.000000,False,0.00,0.00,,
+ps,Action,North America,57,4,7.017544,False,5.29,10.62,48.881760,49.811676
+ps,Action,Japan,57,4,7.017544,False,0.07,10.62,0.794645,0.659134
+ps,Action,PAL,57,4,7.017544,False,4.70,10.62,45.033005,44.256121
+ps,Action,Other,57,4,7.017544,False,0.56,10.62,5.290591,5.273070
+ps,Adventure,North America,26,2,7.692308,False,0.92,2.40,39.177489,38.333333
+ps,Adventure,Japan,26,2,7.692308,False,0.12,2.40,12.409812,5.000000
+ps,Adventure,PAL,26,2,7.692308,False,1.21,2.40,41.810967,50.416667
+ps,Adventure,Other,26,2,7.692308,False,0.15,2.40,6.601732,6.250000
+ps,Fighting,North America,27,2,7.407407,False,3.77,6.78,55.572626,55.604720
+ps,Fighting,Japan,27,2,7.407407,False,0.13,6.78,1.931739,1.917404
+ps,Fighting,PAL,27,2,7.407407,False,2.56,6.78,37.760999,37.758112
+ps,Fighting,Other,27,2,7.407407,False,0.32,6.78,4.734637,4.719764
+ps,Misc,North America,21,1,4.761905,False,1.56,3.39,46.017699,46.017699
+ps,Misc,Japan,21,1,4.761905,False,0.19,3.39,5.604720,5.604720
+ps,Misc,PAL,21,1,4.761905,False,1.47,3.39,43.362832,43.362832
+ps,Misc,Other,21,1,4.761905,False,0.17,3.39,5.014749,5.014749
+ps,Platform,North America,19,2,10.526316,False,0.44,1.19,36.015912,36.974790
+ps,Platform,Japan,19,2,10.526316,False,0.36,1.19,31.762546,30.252101
+ps,Platform,PAL,19,2,10.526316,False,0.31,1.19,25.443696,26.050420
+ps,Platform,Other,19,2,10.526316,False,0.08,1.19,6.777846,6.722689
+ps,Puzzle,North America,9,0,0.000000,False,0.00,0.00,,
+ps,Puzzle,Japan,9,0,0.000000,False,0.00,0.00,,
+ps,Puzzle,PAL,9,0,0.000000,False,0.00,0.00,,
+ps,Puzzle,Other,9,0,0.000000,False,0.00,0.00,,
+ps,Racing,North America,47,2,4.255319,False,0.11,3.77,2.672328,2.917772
+ps,Racing,Japan,47,2,4.255319,False,0.14,3.77,3.196803,3.713528
+ps,Racing,PAL,47,2,4.255319,False,3.23,3.77,86.438561,85.676393
+ps,Racing,Other,47,2,4.255319,False,0.29,3.77,7.692308,7.692308
+ps,Role-Playing,North America,32,11,34.375000,False,2.65,9.11,24.232871,29.088913
+ps,Role-Playing,Japan,32,11,34.375000,False,4.30,9.11,54.050762,47.200878
+ps,Role-Playing,PAL,32,11,34.375000,False,1.60,9.11,15.473685,17.563117
+ps,Role-Playing,Other,32,11,34.375000,False,0.56,9.11,6.242681,6.147091
+ps,Shooter,North America,23,2,8.695652,False,1.73,2.87,50.855943,60.278746
+ps,Shooter,Japan,23,2,8.695652,False,0.31,2.87,20.604005,10.801394
+ps,Shooter,PAL,23,2,8.695652,False,0.70,2.87,23.207364,24.390244
+ps,Shooter,Other,23,2,8.695652,False,0.13,2.87,5.332687,4.529617
+ps,Simulation,North America,10,2,20.000000,False,0.18,0.59,30.150463,30.508475
+ps,Simulation,Japan,10,2,20.000000,False,0.25,0.59,42.824074,42.372881
+ps,Simulation,PAL,10,2,20.000000,False,0.12,0.59,20.196759,20.338983
+ps,Simulation,Other,10,2,20.000000,False,0.04,0.59,6.828704,6.779661
+ps,Sports,North America,72,4,5.555556,False,4.60,8.85,44.402310,51.977401
+ps,Sports,Japan,72,4,5.555556,False,1.75,8.85,29.361283,19.774011
+ps,Sports,PAL,72,4,5.555556,False,2.16,8.85,22.108287,24.406780
+ps,Sports,Other,72,4,5.555556,False,0.34,8.85,4.128120,3.841808
+ps,Strategy,North America,17,0,0.000000,False,0.00,0.00,,
+ps,Strategy,Japan,17,0,0.000000,False,0.00,0.00,,
+ps,Strategy,PAL,17,0,0.000000,False,0.00,0.00,,
+ps,Strategy,Other,17,0,0.000000,False,0.00,0.00,,
+ps2,Action,North America,282,48,17.021277,True,46.48,97.26,39.404946,47.789430
+ps2,Action,Japan,282,48,17.021277,True,8.20,97.26,25.452653,8.431010
+ps2,Action,PAL,282,48,17.021277,True,31.66,97.26,24.966429,32.551923
+ps2,Action,Other,282,48,17.021277,True,10.92,97.26,10.175972,11.227637
+ps2,Adventure,North America,272,7,2.573529,False,2.61,6.38,36.236787,40.909091
+ps2,Adventure,Japan,272,7,2.573529,False,0.66,6.38,22.226624,10.344828
+ps2,Adventure,PAL,272,7,2.573529,False,2.10,6.38,27.014535,32.915361
+ps2,Adventure,Other,272,7,2.573529,False,1.01,6.38,14.522055,15.830721
+ps2,Education,North America,1,0,0.000000,False,0.00,0.00,,
+ps2,Education,Japan,1,0,0.000000,False,0.00,0.00,,
+ps2,Education,PAL,1,0,0.000000,False,0.00,0.00,,
+ps2,Education,Other,1,0,0.000000,False,0.00,0.00,,
+ps2,Fighting,North America,135,23,17.037037,False,11.55,27.35,35.692955,42.230347
+ps2,Fighting,Japan,135,23,17.037037,False,3.24,27.35,26.296068,11.846435
+ps2,Fighting,PAL,135,23,17.037037,False,8.59,27.35,26.862789,31.407678
+ps2,Fighting,Other,135,23,17.037037,False,3.97,27.35,11.148188,14.515539
+ps2,MMO,North America,1,1,100.000000,False,0.08,0.31,25.806452,25.806452
+ps2,MMO,Japan,1,1,100.000000,False,0.15,0.31,48.387097,48.387097
+ps2,MMO,PAL,1,1,100.000000,False,0.06,0.31,19.354839,19.354839
+ps2,MMO,Other,1,1,100.000000,False,0.02,0.31,6.451613,6.451613
+ps2,Misc,North America,220,3,1.363636,False,3.82,5.75,52.082524,66.434783
+ps2,Misc,Japan,220,3,1.363636,False,0.09,5.75,7.246287,1.565217
+ps2,Misc,PAL,220,3,1.363636,False,0.27,5.75,22.938595,4.695652
+ps2,Misc,Other,220,3,1.363636,False,1.57,5.75,17.732593,27.304348
+ps2,Party,North America,1,0,0.000000,False,0.00,0.00,,
+ps2,Party,Japan,1,0,0.000000,False,0.00,0.00,,
+ps2,Party,PAL,1,0,0.000000,False,0.00,0.00,,
+ps2,Party,Other,1,0,0.000000,False,0.00,0.00,,
+ps2,Platform,North America,100,8,8.000000,False,6.60,13.66,46.931207,48.316252
+ps2,Platform,Japan,100,8,8.000000,False,1.06,13.66,16.358504,7.759883
+ps2,Platform,PAL,100,8,8.000000,False,4.56,13.66,27.582440,33.382138
+ps2,Platform,Other,100,8,8.000000,False,1.44,13.66,9.127848,10.541728
+ps2,Puzzle,North America,17,2,11.764706,False,0.61,1.22,46.340090,50.000000
+ps2,Puzzle,Japan,17,2,11.764706,False,0.36,1.22,31.278153,29.508197
+ps2,Puzzle,PAL,17,2,11.764706,False,0.13,1.22,12.809685,10.655738
+ps2,Puzzle,Other,17,2,11.764706,False,0.12,1.22,9.572072,9.836066
+ps2,Racing,North America,212,24,11.320755,False,18.26,40.58,41.788578,44.997536
+ps2,Racing,Japan,212,24,11.320755,False,2.09,40.58,13.408938,5.150320
+ps2,Racing,PAL,212,24,11.320755,False,13.34,40.58,30.008853,32.873337
+ps2,Racing,Other,212,24,11.320755,False,6.89,40.58,14.793631,16.978807
+ps2,Role-Playing,North America,150,32,21.333333,True,5.19,15.14,32.003750,34.280053
+ps2,Role-Playing,Japan,150,32,21.333333,True,4.85,15.14,35.227654,32.034346
+ps2,Role-Playing,PAL,150,32,21.333333,True,3.79,15.14,24.482234,25.033025
+ps2,Role-Playing,Other,150,32,21.333333,True,1.31,15.14,8.286362,8.652576
+ps2,Shooter,North America,158,18,11.392405,False,24.35,47.01,50.611598,51.797490
+ps2,Shooter,Japan,158,18,11.392405,False,1.21,47.01,7.121169,2.573920
+ps2,Shooter,PAL,158,18,11.392405,False,15.77,47.01,27.235622,33.546054
+ps2,Shooter,Other,158,18,11.392405,False,5.68,47.01,15.031611,12.082536
+ps2,Simulation,North America,91,17,18.681319,False,3.95,11.79,30.668629,33.502969
+ps2,Simulation,Japan,91,17,18.681319,False,3.75,11.79,39.459960,31.806616
+ps2,Simulation,PAL,91,17,18.681319,False,3.03,11.79,22.053513,25.699746
+ps2,Simulation,Other,91,17,18.681319,False,1.06,11.79,7.817898,8.990670
+ps2,Sports,North America,405,47,11.604938,True,40.60,102.63,37.838099,39.559583
+ps2,Sports,Japan,405,47,11.604938,True,9.42,102.63,15.993296,9.178603
+ps2,Sports,PAL,405,47,11.604938,True,30.98,102.63,27.046338,30.186105
+ps2,Sports,Other,405,47,11.604938,True,21.63,102.63,19.122267,21.075709
+ps2,Strategy,North America,71,8,11.267606,False,0.67,2.61,24.289613,25.670498
+ps2,Strategy,Japan,71,8,11.267606,False,1.25,2.61,53.359531,47.892720
+ps2,Strategy,PAL,71,8,11.267606,False,0.52,2.61,17.299827,19.923372
+ps2,Strategy,Other,71,8,11.267606,False,0.17,2.61,5.051029,6.513410
+ps2,Visual Novel,North America,2,0,0.000000,False,0.00,0.00,,
+ps2,Visual Novel,Japan,2,0,0.000000,False,0.00,0.00,,
+ps2,Visual Novel,PAL,2,0,0.000000,False,0.00,0.00,,
+ps2,Visual Novel,Other,2,0,0.000000,False,0.00,0.00,,
+ps3,Action,North America,252,82,32.539683,True,54.29,136.37,38.978191,39.810809
+ps3,Action,Japan,252,82,32.539683,True,12.59,136.37,18.154387,9.232236
+ps3,Action,PAL,252,82,32.539683,True,49.89,136.37,30.024717,36.584293
+ps3,Action,Other,252,82,32.539683,True,19.60,136.37,12.842705,14.372663
+ps3,Action-Adventure,North America,29,14,48.275862,False,7.41,20.49,31.065086,36.163982
+ps3,Action-Adventure,Japan,29,14,48.275862,False,1.07,20.49,10.545786,5.222060
+ps3,Action-Adventure,PAL,29,14,48.275862,False,8.78,20.49,43.619833,42.850171
+ps3,Action-Adventure,Other,29,14,48.275862,False,3.23,20.49,14.769294,15.763787
+ps3,Adventure,North America,68,11,16.176471,False,4.95,12.07,43.178319,41.010771
+ps3,Adventure,Japan,68,11,16.176471,False,0.67,12.07,8.037722,5.550953
+ps3,Adventure,PAL,68,11,16.176471,False,4.62,12.07,34.530746,38.276719
+ps3,Adventure,Other,68,11,16.176471,False,1.83,12.07,14.253213,15.161558
+ps3,Fighting,North America,70,36,51.428571,True,15.20,32.21,46.230939,47.190314
+ps3,Fighting,Japan,70,36,51.428571,True,2.98,32.21,13.242739,9.251785
+ps3,Fighting,PAL,70,36,51.428571,True,9.69,32.21,27.689421,30.083825
+ps3,Fighting,Other,70,36,51.428571,True,4.34,32.21,12.836900,13.474076
+ps3,MMO,North America,3,1,33.333333,False,0.39,0.87,44.827586,44.827586
+ps3,MMO,Japan,3,1,33.333333,False,0.28,0.87,32.183908,32.183908
+ps3,MMO,PAL,3,1,33.333333,False,0.09,0.87,10.344828,10.344828
+ps3,MMO,Other,3,1,33.333333,False,0.11,0.87,12.643678,12.643678
+ps3,Misc,North America,163,14,8.588957,False,4.66,10.19,39.895084,45.731109
+ps3,Misc,Japan,163,14,8.588957,False,1.66,10.19,24.041789,16.290481
+ps3,Misc,PAL,163,14,8.588957,False,2.61,10.19,24.139241,25.613346
+ps3,Misc,Other,163,14,8.588957,False,1.26,10.19,11.923885,12.365064
+ps3,Music,North America,13,2,15.384615,False,0.66,1.30,46.153846,50.769231
+ps3,Music,Japan,13,2,15.384615,False,0.15,1.30,21.634615,11.538462
+ps3,Music,PAL,13,2,15.384615,False,0.29,1.30,18.269231,22.307692
+ps3,Music,Other,13,2,15.384615,False,0.20,1.30,13.942308,15.384615
+ps3,Party,North America,1,0,0.000000,False,0.00,0.00,,
+ps3,Party,Japan,1,0,0.000000,False,0.00,0.00,,
+ps3,Party,PAL,1,0,0.000000,False,0.00,0.00,,
+ps3,Party,Other,1,0,0.000000,False,0.00,0.00,,
+ps3,Platform,North America,38,10,26.315789,False,5.19,11.20,45.571315,46.339286
+ps3,Platform,Japan,38,10,26.315789,False,0.20,11.20,2.305984,1.785714
+ps3,Platform,PAL,38,10,26.315789,False,4.13,11.20,36.884452,36.875000
+ps3,Platform,Other,38,10,26.315789,False,1.68,11.20,15.238249,15.000000
+ps3,Puzzle,North America,7,2,28.571429,False,0.56,1.12,52.834078,50.000000
+ps3,Puzzle,Japan,7,2,28.571429,False,0.26,1.12,21.401580,23.214286
+ps3,Puzzle,PAL,7,2,28.571429,False,0.20,1.12,16.660941,17.857143
+ps3,Puzzle,Other,7,2,28.571429,False,0.10,1.12,9.103401,8.928571
+ps3,Racing,North America,95,30,31.578947,True,12.13,37.43,31.175302,32.407160
+ps3,Racing,Japan,95,30,31.578947,True,1.05,37.43,3.063837,2.805236
+ps3,Racing,PAL,95,30,31.578947,True,17.94,37.43,49.344345,47.929468
+ps3,Racing,Other,95,30,31.578947,True,6.31,37.43,16.416515,16.858135
+ps3,Role-Playing,North America,93,53,56.989247,True,21.02,50.84,41.262941,41.345397
+ps3,Role-Playing,Japan,93,53,56.989247,True,9.31,50.84,24.407332,18.312352
+ps3,Role-Playing,PAL,93,53,56.989247,True,14.42,50.84,23.538604,28.363493
+ps3,Role-Playing,Other,93,53,56.989247,True,6.09,50.84,10.791123,11.978757
+ps3,Shooter,North America,157,91,57.961783,True,66.64,160.10,40.988889,41.623985
+ps3,Shooter,Japan,157,91,57.961783,True,7.45,160.10,6.939413,4.653342
+ps3,Shooter,PAL,157,91,57.961783,True,62.11,160.10,37.181351,38.794503
+ps3,Shooter,Other,157,91,57.961783,True,23.90,160.10,14.890347,14.928170
+ps3,Simulation,North America,34,8,23.529412,False,1.50,4.40,30.584439,34.090909
+ps3,Simulation,Japan,34,8,23.529412,False,0.67,4.40,31.966980,15.227273
+ps3,Simulation,PAL,34,8,23.529412,False,1.73,4.40,28.527055,39.318182
+ps3,Simulation,Other,34,8,23.529412,False,0.50,4.40,8.921526,11.363636
+ps3,Sports,North America,215,46,21.395349,True,24.65,85.57,38.705342,28.806825
+ps3,Sports,Japan,215,46,21.395349,True,5.66,85.57,9.341154,6.614468
+ps3,Sports,PAL,215,46,21.395349,True,42.07,85.57,38.179436,49.164427
+ps3,Sports,Other,215,46,21.395349,True,13.19,85.57,13.774068,15.414281
+ps3,Strategy,North America,23,4,17.391304,False,1.28,2.28,58.230682,56.140351
+ps3,Strategy,Japan,23,4,17.391304,False,0.06,2.28,3.208799,2.631579
+ps3,Strategy,PAL,23,4,17.391304,False,0.63,2.28,25.298699,27.631579
+ps3,Strategy,Other,23,4,17.391304,False,0.31,2.28,13.261820,13.596491
+ps3,Visual Novel,North America,22,3,13.636364,False,0.11,0.28,36.805556,39.285714
+ps3,Visual Novel,Japan,22,3,13.636364,False,0.10,0.28,34.722222,35.714286
+ps3,Visual Novel,PAL,22,3,13.636364,False,0.03,0.28,13.194444,10.714286
+ps3,Visual Novel,Other,22,3,13.636364,False,0.04,0.28,15.277778,14.285714
+ps4,Action,North America,46,21,45.652174,False,15.37,47.09,34.951617,32.639626
+ps4,Action,Japan,46,21,45.652174,False,2.53,47.09,12.705857,5.372691
+ps4,Action,PAL,46,21,45.652174,False,21.98,47.09,38.032981,46.676577
+ps4,Action,Other,46,21,45.652174,False,7.21,47.09,14.309545,15.311106
+ps4,Action-Adventure,North America,13,8,61.538462,False,4.38,13.80,31.677441,31.739130
+ps4,Action-Adventure,Japan,13,8,61.538462,False,0.54,13.80,4.764300,3.913043
+ps4,Action-Adventure,PAL,13,8,61.538462,False,6.74,13.80,48.188402,48.840580
+ps4,Action-Adventure,Other,13,8,61.538462,False,2.14,13.80,15.369857,15.507246
+ps4,Adventure,North America,10,2,20.000000,False,0.41,1.57,25.802752,26.114650
+ps4,Adventure,Japan,10,2,20.000000,False,0.08,1.57,5.418578,5.095541
+ps4,Adventure,PAL,10,2,20.000000,False,0.85,1.57,54.147554,54.140127
+ps4,Adventure,Other,10,2,20.000000,False,0.23,1.57,14.631116,14.649682
+ps4,Fighting,North America,11,4,36.363636,False,0.74,1.86,38.297941,39.784946
+ps4,Fighting,Japan,11,4,36.363636,False,0.18,1.86,16.028797,9.677419
+ps4,Fighting,PAL,11,4,36.363636,False,0.67,1.86,32.512066,36.021505
+ps4,Fighting,Other,11,4,36.363636,False,0.27,1.86,13.161197,14.516129
+ps4,MMO,North America,3,1,33.333333,False,0.35,0.78,44.871795,44.871795
+ps4,MMO,Japan,3,1,33.333333,False,0.08,0.78,10.256410,10.256410
+ps4,MMO,PAL,3,1,33.333333,False,0.23,0.78,29.487179,29.487179
+ps4,MMO,Other,3,1,33.333333,False,0.12,0.78,15.384615,15.384615
+ps4,Misc,North America,8,5,62.500000,False,2.31,7.59,33.020440,30.434783
+ps4,Misc,Japan,8,5,62.500000,False,0.49,7.59,11.240882,6.455863
+ps4,Misc,PAL,8,5,62.500000,False,3.64,7.59,40.752563,47.957839
+ps4,Misc,Other,8,5,62.500000,False,1.15,7.59,14.986115,15.151515
+ps4,Music,North America,7,0,0.000000,False,0.00,0.00,,
+ps4,Music,Japan,7,0,0.000000,False,0.00,0.00,,
+ps4,Music,PAL,7,0,0.000000,False,0.00,0.00,,
+ps4,Music,Other,7,0,0.000000,False,0.00,0.00,,
+ps4,Platform,North America,6,0,0.000000,False,0.00,0.00,,
+ps4,Platform,Japan,6,0,0.000000,False,0.00,0.00,,
+ps4,Platform,PAL,6,0,0.000000,False,0.00,0.00,,
+ps4,Platform,Other,6,0,0.000000,False,0.00,0.00,,
+ps4,Puzzle,North America,2,0,0.000000,False,0.00,0.00,,
+ps4,Puzzle,Japan,2,0,0.000000,False,0.00,0.00,,
+ps4,Puzzle,PAL,2,0,0.000000,False,0.00,0.00,,
+ps4,Puzzle,Other,2,0,0.000000,False,0.00,0.00,,
+ps4,Racing,North America,10,6,60.000000,False,2.21,8.87,22.585466,24.915445
+ps4,Racing,Japan,10,6,60.000000,False,0.23,8.87,4.539891,2.593010
+ps4,Racing,PAL,10,6,60.000000,False,5.08,8.87,58.082796,57.271702
+ps4,Racing,Other,10,6,60.000000,False,1.35,8.87,14.791847,15.219842
+ps4,Role-Playing,North America,19,8,42.105263,False,5.71,16.01,38.799515,35.665209
+ps4,Role-Playing,Japan,19,8,42.105263,False,0.62,16.01,7.635834,3.872580
+ps4,Role-Playing,PAL,19,8,42.105263,False,7.16,16.01,38.660962,44.722049
+ps4,Role-Playing,Other,19,8,42.105263,False,2.52,16.01,14.903689,15.740162
+ps4,Shooter,North America,24,18,75.000000,False,24.87,64.83,36.526896,38.361870
+ps4,Shooter,Japan,24,18,75.000000,False,2.11,64.83,3.712050,3.254666
+ps4,Shooter,PAL,24,18,75.000000,False,27.48,64.83,43.854871,42.387783
+ps4,Shooter,Other,24,18,75.000000,False,10.37,64.83,15.906183,15.995681
+ps4,Simulation,North America,3,1,33.333333,False,0.07,0.38,18.421053,18.421053
+ps4,Simulation,Japan,3,1,33.333333,False,0.08,0.38,21.052632,21.052632
+ps4,Simulation,PAL,3,1,33.333333,False,0.18,0.38,47.368421,47.368421
+ps4,Simulation,Other,3,1,33.333333,False,0.05,0.38,13.157895,13.157895
+ps4,Sports,North America,31,8,25.806452,False,7.79,27.54,32.199716,28.286129
+ps4,Sports,Japan,31,8,25.806452,False,0.57,27.54,5.065397,2.069717
+ps4,Sports,PAL,31,8,25.806452,False,14.88,27.54,47.325485,54.030501
+ps4,Sports,Other,31,8,25.806452,False,4.30,27.54,15.409402,15.613653
+ps4,Strategy,North America,3,0,0.000000,False,0.00,0.00,,
+ps4,Strategy,Japan,3,0,0.000000,False,0.00,0.00,,
+ps4,Strategy,PAL,3,0,0.000000,False,0.00,0.00,,
+ps4,Strategy,Other,3,0,0.000000,False,0.00,0.00,,
+psn,Action,North America,5,0,0.000000,False,0.00,0.00,,
+psn,Action,Japan,5,0,0.000000,False,0.00,0.00,,
+psn,Action,PAL,5,0,0.000000,False,0.00,0.00,,
+psn,Action,Other,5,0,0.000000,False,0.00,0.00,,
+psn,Adventure,North America,1,0,0.000000,False,0.00,0.00,,
+psn,Adventure,Japan,1,0,0.000000,False,0.00,0.00,,
+psn,Adventure,PAL,1,0,0.000000,False,0.00,0.00,,
+psn,Adventure,Other,1,0,0.000000,False,0.00,0.00,,
+psn,Misc,North America,2,0,0.000000,False,0.00,0.00,,
+psn,Misc,Japan,2,0,0.000000,False,0.00,0.00,,
+psn,Misc,PAL,2,0,0.000000,False,0.00,0.00,,
+psn,Misc,Other,2,0,0.000000,False,0.00,0.00,,
+psn,Platform,North America,1,0,0.000000,False,0.00,0.00,,
+psn,Platform,Japan,1,0,0.000000,False,0.00,0.00,,
+psn,Platform,PAL,1,0,0.000000,False,0.00,0.00,,
+psn,Platform,Other,1,0,0.000000,False,0.00,0.00,,
+psn,Racing,North America,2,1,50.000000,False,0.43,2.81,15.302491,15.302491
+psn,Racing,Japan,2,1,50.000000,False,0.31,2.81,11.032028,11.032028
+psn,Racing,PAL,2,1,50.000000,False,0.91,2.81,32.384342,32.384342
+psn,Racing,Other,2,1,50.000000,False,1.16,2.81,41.281139,41.281139
+psn,Shooter,North America,1,1,100.000000,False,0.23,0.59,38.983051,38.983051
+psn,Shooter,Japan,1,1,100.000000,False,0.23,0.59,38.983051,38.983051
+psn,Shooter,PAL,1,1,100.000000,False,0.10,0.59,16.949153,16.949153
+psn,Shooter,Other,1,1,100.000000,False,0.03,0.59,5.084746,5.084746
+psn,Sports,North America,1,0,0.000000,False,0.00,0.00,,
+psn,Sports,Japan,1,0,0.000000,False,0.00,0.00,,
+psn,Sports,PAL,1,0,0.000000,False,0.00,0.00,,
+psn,Sports,Other,1,0,0.000000,False,0.00,0.00,,
+psn,Strategy,North America,1,0,0.000000,False,0.00,0.00,,
+psn,Strategy,Japan,1,0,0.000000,False,0.00,0.00,,
+psn,Strategy,PAL,1,0,0.000000,False,0.00,0.00,,
+psn,Strategy,Other,1,0,0.000000,False,0.00,0.00,,
+psp,Action,North America,156,18,11.538462,False,7.09,21.27,31.615111,33.333333
+psp,Action,Japan,156,18,11.538462,False,3.51,21.27,37.442389,16.502116
+psp,Action,PAL,156,18,11.538462,False,6.62,21.27,18.507145,31.123648
+psp,Action,Other,156,18,11.538462,False,4.05,21.27,12.435355,19.040903
+psp,Action-Adventure,North America,2,0,0.000000,False,0.00,0.00,,
+psp,Action-Adventure,Japan,2,0,0.000000,False,0.00,0.00,,
+psp,Action-Adventure,PAL,2,0,0.000000,False,0.00,0.00,,
+psp,Action-Adventure,Other,2,0,0.000000,False,0.00,0.00,,
+psp,Adventure,North America,244,2,0.819672,False,0.37,1.38,27.962963,26.811594
+psp,Adventure,Japan,244,2,0.819672,False,0.04,1.38,3.055556,2.898551
+psp,Adventure,PAL,244,2,0.819672,False,0.63,1.38,44.814815,45.652174
+psp,Adventure,Other,244,2,0.819672,False,0.34,1.38,24.166667,24.637681
+psp,Fighting,North America,67,10,14.925373,False,1.19,3.24,42.472505,36.728395
+psp,Fighting,Japan,67,10,14.925373,False,1.14,3.24,33.217051,35.185185
+psp,Fighting,PAL,67,10,14.925373,False,0.53,3.24,13.675302,16.358025
+psp,Fighting,Other,67,10,14.925373,False,0.38,3.24,10.635142,11.728395
+psp,Misc,North America,139,4,2.877698,False,0.47,0.70,61.672149,67.142857
+psp,Misc,Japan,139,4,2.877698,False,0.14,0.70,27.387610,20.000000
+psp,Misc,PAL,139,4,2.877698,False,0.02,0.70,2.631579,2.857143
+psp,Misc,Other,139,4,2.877698,False,0.07,0.70,8.308662,10.000000
+psp,Music,North America,4,0,0.000000,False,0.00,0.00,,
+psp,Music,Japan,4,0,0.000000,False,0.00,0.00,,
+psp,Music,PAL,4,0,0.000000,False,0.00,0.00,,
+psp,Music,Other,4,0,0.000000,False,0.00,0.00,,
+psp,Party,North America,2,0,0.000000,False,0.00,0.00,,
+psp,Party,Japan,2,0,0.000000,False,0.00,0.00,,
+psp,Party,PAL,2,0,0.000000,False,0.00,0.00,,
+psp,Party,Other,2,0,0.000000,False,0.00,0.00,,
+psp,Platform,North America,39,11,28.205128,False,3.78,10.20,39.640794,37.058824
+psp,Platform,Japan,39,11,28.205128,False,0.77,10.20,19.806297,7.549020
+psp,Platform,PAL,39,11,28.205128,False,3.53,10.20,24.955021,34.607843
+psp,Platform,Other,39,11,28.205128,False,2.12,10.20,15.597888,20.784314
+psp,Puzzle,North America,54,0,0.000000,False,0.00,0.00,,
+psp,Puzzle,Japan,54,0,0.000000,False,0.00,0.00,,
+psp,Puzzle,PAL,54,0,0.000000,False,0.00,0.00,,
+psp,Puzzle,Other,54,0,0.000000,False,0.00,0.00,,
+psp,Racing,North America,71,10,14.084507,False,3.99,11.51,29.519276,34.665508
+psp,Racing,Japan,71,10,14.084507,False,0.45,11.51,2.849570,3.909644
+psp,Racing,PAL,71,10,14.084507,False,4.59,11.51,45.412555,39.878367
+psp,Racing,Other,71,10,14.084507,False,2.48,11.51,22.218598,21.546481
+psp,Role-Playing,North America,179,20,11.173184,False,2.66,6.98,42.441743,38.108883
+psp,Role-Playing,Japan,179,20,11.173184,False,2.46,6.98,38.346560,35.243553
+psp,Role-Playing,PAL,179,20,11.173184,False,1.04,6.98,9.274464,14.899713
+psp,Role-Playing,Other,179,20,11.173184,False,0.82,6.98,9.937233,11.747851
+psp,Shooter,North America,43,9,20.930233,False,4.00,7.71,54.225620,51.880674
+psp,Shooter,Japan,43,9,20.930233,False,0.21,7.71,11.781805,2.723735
+psp,Shooter,PAL,43,9,20.930233,False,2.07,7.71,18.812712,26.848249
+psp,Shooter,Other,43,9,20.930233,False,1.43,7.71,15.179863,18.547341
+psp,Simulation,North America,39,3,7.692308,False,0.21,0.61,38.146552,34.426230
+psp,Simulation,Japan,39,3,7.692308,False,0.23,0.61,33.908046,37.704918
+psp,Simulation,PAL,39,3,7.692308,False,0.10,0.61,16.163793,16.393443
+psp,Simulation,Other,39,3,7.692308,False,0.07,0.61,11.781609,11.475410
+psp,Sports,North America,153,20,13.071895,False,2.93,14.10,29.523120,20.780142
+psp,Sports,Japan,153,20,13.071895,False,2.55,14.10,18.067230,18.085106
+psp,Sports,PAL,153,20,13.071895,False,5.84,14.10,34.457313,41.418440
+psp,Sports,Other,153,20,13.071895,False,2.78,14.10,17.952337,19.716312
+psp,Strategy,North America,61,6,9.836066,False,0.85,2.35,42.727414,36.170213
+psp,Strategy,Japan,61,6,9.836066,False,0.54,2.35,23.881230,22.978723
+psp,Strategy,PAL,61,6,9.836066,False,0.58,2.35,18.540582,24.680851
+psp,Strategy,Other,61,6,9.836066,False,0.38,2.35,14.850774,16.170213
+psp,Visual Novel,North America,72,0,0.000000,False,0.00,0.00,,
+psp,Visual Novel,Japan,72,0,0.000000,False,0.00,0.00,,
+psp,Visual Novel,PAL,72,0,0.000000,False,0.00,0.00,,
+psp,Visual Novel,Other,72,0,0.000000,False,0.00,0.00,,
+psv,Action,North America,86,14,16.279070,False,1.29,4.48,27.499586,28.794643
+psv,Action,Japan,86,14,16.279070,False,1.13,4.48,34.954697,25.223214
+psv,Action,PAL,86,14,16.279070,False,1.40,4.48,23.293902,31.250000
+psv,Action,Other,86,14,16.279070,False,0.66,4.48,14.251815,14.732143
+psv,Action-Adventure,North America,14,2,14.285714,False,0.25,0.75,30.833333,33.333333
+psv,Action-Adventure,Japan,14,2,14.285714,False,0.13,0.75,20.833333,17.333333
+psv,Action-Adventure,PAL,14,2,14.285714,False,0.24,0.75,30.000000,32.000000
+psv,Action-Adventure,Other,14,2,14.285714,False,0.13,0.75,18.333333,17.333333
+psv,Adventure,North America,45,3,6.666667,False,0.73,2.05,37.175032,35.609756
+psv,Adventure,Japan,45,3,6.666667,False,0.27,2.05,24.727975,13.170732
+psv,Adventure,PAL,45,3,6.666667,False,0.64,2.05,20.067275,31.219512
+psv,Adventure,Other,45,3,6.666667,False,0.41,2.05,18.029718,20.000000
+psv,Fighting,North America,15,5,33.333333,False,0.41,1.02,38.066667,40.196078
+psv,Fighting,Japan,15,5,33.333333,False,0.14,1.02,23.400000,13.725490
+psv,Fighting,PAL,15,5,33.333333,False,0.26,1.02,19.733333,25.490196
+psv,Fighting,Other,15,5,33.333333,False,0.21,1.02,18.800000,20.588235
+psv,Misc,North America,49,10,20.408163,False,1.13,6.00,27.004863,18.833333
+psv,Misc,Japan,49,10,20.408163,False,2.19,6.00,35.265033,36.500000
+psv,Misc,PAL,49,10,20.408163,False,1.85,6.00,23.149836,30.833333
+psv,Misc,Other,49,10,20.408163,False,0.83,6.00,14.580268,13.833333
+psv,Music,North America,10,2,20.000000,False,0.20,0.70,28.337428,28.571429
+psv,Music,Japan,10,2,20.000000,False,0.32,0.70,45.864046,45.714286
+psv,Music,PAL,10,2,20.000000,False,0.09,0.70,12.981163,12.857143
+psv,Music,Other,10,2,20.000000,False,0.09,0.70,12.817363,12.857143
+psv,Platform,North America,9,2,22.222222,False,0.48,1.97,23.212970,24.365482
+psv,Platform,Japan,9,2,22.222222,False,0.02,1.97,0.724638,1.015228
+psv,Platform,PAL,9,2,22.222222,False,1.06,1.97,56.355932,53.807107
+psv,Platform,Other,9,2,22.222222,False,0.41,1.97,19.706460,20.812183
+psv,Puzzle,North America,6,1,16.666667,False,0.09,0.25,36.000000,36.000000
+psv,Puzzle,Japan,6,1,16.666667,False,0.01,0.25,4.000000,4.000000
+psv,Puzzle,PAL,6,1,16.666667,False,0.10,0.25,40.000000,40.000000
+psv,Puzzle,Other,6,1,16.666667,False,0.05,0.25,20.000000,20.000000
+psv,Racing,North America,12,3,25.000000,False,0.39,1.44,22.519841,27.083333
+psv,Racing,Japan,12,3,25.000000,False,0.07,1.44,11.937831,4.861111
+psv,Racing,PAL,12,3,25.000000,False,0.69,1.44,49.636243,47.916667
+psv,Racing,Other,12,3,25.000000,False,0.29,1.44,15.906085,20.138889
+psv,Role-Playing,North America,43,14,32.558140,False,1.09,3.94,27.914461,27.664975
+psv,Role-Playing,Japan,43,14,32.558140,False,1.52,3.94,40.836547,38.578680
+psv,Role-Playing,PAL,43,14,32.558140,False,0.77,3.94,17.115669,19.543147
+psv,Role-Playing,Other,43,14,32.558140,False,0.56,3.94,14.133323,14.213198
+psv,Shooter,North America,8,5,62.500000,False,1.56,3.57,41.690919,43.697479
+psv,Shooter,Japan,8,5,62.500000,False,0.26,3.57,14.959927,7.282913
+psv,Shooter,PAL,8,5,62.500000,False,1.02,3.57,25.261475,28.571429
+psv,Shooter,Other,8,5,62.500000,False,0.73,3.57,18.087679,20.448179
+psv,Simulation,North America,10,1,10.000000,False,0.02,0.09,22.222222,22.222222
+psv,Simulation,Japan,10,1,10.000000,False,0.04,0.09,44.444444,44.444444
+psv,Simulation,PAL,10,1,10.000000,False,0.02,0.09,22.222222,22.222222
+psv,Simulation,Other,10,1,10.000000,False,0.01,0.09,11.111111,11.111111
+psv,Sports,North America,25,4,16.000000,False,0.36,2.23,15.848356,16.143498
+psv,Sports,Japan,25,4,16.000000,False,0.34,2.23,14.310510,15.246637
+psv,Sports,PAL,25,4,16.000000,False,1.14,2.23,52.187018,51.121076
+psv,Sports,Other,25,4,16.000000,False,0.39,2.23,17.654115,17.488789
+psv,Strategy,North America,6,0,0.000000,False,0.00,0.00,,
+psv,Strategy,Japan,6,0,0.000000,False,0.00,0.00,,
+psv,Strategy,PAL,6,0,0.000000,False,0.00,0.00,,
+psv,Strategy,Other,6,0,0.000000,False,0.00,0.00,,
+psv,Visual Novel,North America,29,1,3.448276,False,0.04,0.08,50.000000,50.000000
+psv,Visual Novel,Japan,29,1,3.448276,False,0.02,0.08,25.000000,25.000000
+psv,Visual Novel,PAL,29,1,3.448276,False,0.01,0.08,12.500000,12.500000
+psv,Visual Novel,Other,29,1,3.448276,False,0.01,0.08,12.500000,12.500000
+vc,Fighting,North America,1,0,0.000000,False,0.00,0.00,,
+vc,Fighting,Japan,1,0,0.000000,False,0.00,0.00,,
+vc,Fighting,PAL,1,0,0.000000,False,0.00,0.00,,
+vc,Fighting,Other,1,0,0.000000,False,0.00,0.00,,
+vc,Platform,North America,2,0,0.000000,False,0.00,0.00,,
+vc,Platform,Japan,2,0,0.000000,False,0.00,0.00,,
+vc,Platform,PAL,2,0,0.000000,False,0.00,0.00,,
+vc,Platform,Other,2,0,0.000000,False,0.00,0.00,,
+vc,Role-Playing,North America,1,0,0.000000,False,0.00,0.00,,
+vc,Role-Playing,Japan,1,0,0.000000,False,0.00,0.00,,
+vc,Role-Playing,PAL,1,0,0.000000,False,0.00,0.00,,
+vc,Role-Playing,Other,1,0,0.000000,False,0.00,0.00,,
+vc,Sports,North America,2,0,0.000000,False,0.00,0.00,,
+vc,Sports,Japan,2,0,0.000000,False,0.00,0.00,,
+vc,Sports,PAL,2,0,0.000000,False,0.00,0.00,,
+vc,Sports,Other,2,0,0.000000,False,0.00,0.00,,
+wii,Action,North America,176,19,10.795455,False,5.17,8.74,59.922392,59.153318
+wii,Action,Japan,176,19,10.795455,False,1.26,8.74,19.990275,14.416476
+wii,Action,PAL,176,19,10.795455,False,1.66,8.74,13.873693,18.993135
+wii,Action,Other,176,19,10.795455,False,0.65,8.74,6.213641,7.437071
+wii,Action-Adventure,North America,8,1,12.500000,False,0.26,0.76,34.210526,34.210526
+wii,Action-Adventure,Japan,8,1,12.500000,False,0.27,0.76,35.526316,35.526316
+wii,Action-Adventure,PAL,8,1,12.500000,False,0.19,0.76,25.000000,25.000000
+wii,Action-Adventure,Other,8,1,12.500000,False,0.04,0.76,5.263158,5.263158
+wii,Adventure,North America,121,7,5.785124,False,1.80,3.61,52.563331,49.861496
+wii,Adventure,Japan,121,7,5.785124,False,0.22,3.61,6.836564,6.094183
+wii,Adventure,PAL,121,7,5.785124,False,1.26,3.61,31.325772,34.903047
+wii,Adventure,Other,121,7,5.785124,False,0.33,3.61,9.274333,9.141274
+wii,Fighting,North America,46,6,13.043478,False,1.05,2.21,62.925517,47.511312
+wii,Fighting,Japan,46,6,13.043478,False,0.44,2.21,17.525482,19.909502
+wii,Fighting,PAL,46,6,13.043478,False,0.55,2.21,13.424791,24.886878
+wii,Fighting,Other,46,6,13.043478,False,0.17,2.21,6.124209,7.692308
+wii,Misc,North America,286,14,4.895105,False,12.78,22.27,57.261225,57.386619
+wii,Misc,Japan,286,14,4.895105,False,0.71,22.27,8.518913,3.188145
+wii,Misc,PAL,286,14,4.895105,False,6.69,22.27,25.415126,30.040413
+wii,Misc,Other,286,14,4.895105,False,2.09,22.27,8.804736,9.384823
+wii,Music,North America,19,0,0.000000,False,0.00,0.00,,
+wii,Music,Japan,19,0,0.000000,False,0.00,0.00,,
+wii,Music,PAL,19,0,0.000000,False,0.00,0.00,,
+wii,Music,Other,19,0,0.000000,False,0.00,0.00,,
+wii,Party,North America,1,0,0.000000,False,0.00,0.00,,
+wii,Party,Japan,1,0,0.000000,False,0.00,0.00,,
+wii,Party,PAL,1,0,0.000000,False,0.00,0.00,,
+wii,Party,Other,1,0,0.000000,False,0.00,0.00,,
+wii,Platform,North America,47,5,10.638298,False,0.88,1.43,69.770003,61.538462
+wii,Platform,Japan,47,5,10.638298,False,0.23,1.43,13.515164,16.083916
+wii,Platform,PAL,47,5,10.638298,False,0.21,1.43,9.238322,14.685315
+wii,Platform,Other,47,5,10.638298,False,0.11,1.43,7.476512,7.692308
+wii,Puzzle,North America,59,3,5.084746,False,0.50,0.85,58.690476,58.823529
+wii,Puzzle,Japan,59,3,5.084746,False,0.05,0.85,8.333333,5.882353
+wii,Puzzle,PAL,59,3,5.084746,False,0.23,0.85,25.396825,27.058824
+wii,Puzzle,Other,59,3,5.084746,False,0.07,0.85,7.579365,8.235294
+wii,Racing,North America,107,9,8.411215,False,3.32,6.15,54.028125,53.983740
+wii,Racing,Japan,107,9,8.411215,False,0.27,6.15,4.977603,4.390244
+wii,Racing,PAL,107,9,8.411215,False,1.96,6.15,31.377773,31.869919
+wii,Racing,Other,107,9,8.411215,False,0.60,6.15,9.616498,9.756098
+wii,Role-Playing,North America,26,8,30.769231,False,1.45,3.07,54.135511,47.231270
+wii,Role-Playing,Japan,26,8,30.769231,False,0.58,3.07,15.750773,18.892508
+wii,Role-Playing,PAL,26,8,30.769231,False,0.79,3.07,21.218247,25.732899
+wii,Role-Playing,Other,26,8,30.769231,False,0.25,3.07,8.895468,8.143322
+wii,Shooter,North America,64,9,14.062500,False,3.34,6.23,58.472357,53.611557
+wii,Shooter,Japan,64,9,14.062500,False,0.42,6.23,5.993011,6.741573
+wii,Shooter,PAL,64,9,14.062500,False,1.89,6.23,26.725671,30.337079
+wii,Shooter,Other,64,9,14.062500,False,0.58,6.23,8.808960,9.309791
+wii,Simulation,North America,88,14,15.909091,False,7.61,12.68,66.779542,60.015773
+wii,Simulation,Japan,88,14,15.909091,False,0.42,12.68,5.683517,3.312303
+wii,Simulation,PAL,88,14,15.909091,False,3.49,12.68,19.668457,27.523659
+wii,Simulation,Other,88,14,15.909091,False,1.16,12.68,7.868485,9.148265
+wii,Sports,North America,268,19,7.089552,False,6.70,14.83,50.164657,45.178692
+wii,Sports,Japan,268,19,7.089552,False,0.83,14.83,8.598511,5.596763
+wii,Sports,PAL,268,19,7.089552,False,5.83,14.83,32.035794,39.312205
+wii,Sports,Other,268,19,7.089552,False,1.47,14.83,9.201039,9.912340
+wii,Strategy,North America,22,5,22.727273,False,0.99,2.24,49.907843,44.196429
+wii,Strategy,Japan,22,5,22.727273,False,0.80,2.24,31.276716,35.714286
+wii,Strategy,PAL,22,5,22.727273,False,0.33,2.24,13.272304,14.732143
+wii,Strategy,Other,22,5,22.727273,False,0.12,2.24,5.543137,5.357143
+wiiu,Action,North America,23,5,21.739130,False,1.14,2.63,43.000000,43.346008
+wiiu,Action,Japan,23,5,21.739130,False,0.21,2.63,11.477026,7.984791
+wiiu,Action,PAL,23,5,21.739130,False,1.07,2.63,37.411863,40.684411
+wiiu,Action,Other,23,5,21.739130,False,0.21,2.63,8.111111,7.984791
+wiiu,Action-Adventure,North America,22,3,13.636364,False,0.62,1.11,60.524267,55.855856
+wiiu,Action-Adventure,Japan,22,3,13.636364,False,0.04,1.11,3.919414,3.603604
+wiiu,Action-Adventure,PAL,22,3,13.636364,False,0.36,1.11,27.486264,32.432432
+wiiu,Action-Adventure,Other,22,3,13.636364,False,0.09,1.11,8.070055,8.108108
+wiiu,Adventure,North America,1,0,0.000000,False,0.00,0.00,,
+wiiu,Adventure,Japan,1,0,0.000000,False,0.00,0.00,,
+wiiu,Adventure,PAL,1,0,0.000000,False,0.00,0.00,,
+wiiu,Adventure,Other,1,0,0.000000,False,0.00,0.00,,
+wiiu,Fighting,North America,4,2,50.000000,False,0.18,0.38,47.500000,47.368421
+wiiu,Fighting,Japan,4,2,50.000000,False,0.01,0.38,2.777778,2.631579
+wiiu,Fighting,PAL,4,2,50.000000,False,0.16,0.38,41.944444,42.105263
+wiiu,Fighting,Other,4,2,50.000000,False,0.03,0.38,7.777778,7.894737
+wiiu,MMO,North America,2,0,0.000000,False,0.00,0.00,,
+wiiu,MMO,Japan,2,0,0.000000,False,0.00,0.00,,
+wiiu,MMO,PAL,2,0,0.000000,False,0.00,0.00,,
+wiiu,MMO,Other,2,0,0.000000,False,0.00,0.00,,
+wiiu,Misc,North America,13,2,15.384615,False,0.37,0.94,32.848837,39.361702
+wiiu,Misc,Japan,13,2,15.384615,False,0.26,0.94,43.459302,27.659574
+wiiu,Misc,PAL,13,2,15.384615,False,0.25,0.94,20.203488,26.595745
+wiiu,Misc,Other,13,2,15.384615,False,0.06,0.94,3.488372,6.382979
+wiiu,Music,North America,10,0,0.000000,False,0.00,0.00,,
+wiiu,Music,Japan,10,0,0.000000,False,0.00,0.00,,
+wiiu,Music,PAL,10,0,0.000000,False,0.00,0.00,,
+wiiu,Music,Other,10,0,0.000000,False,0.00,0.00,,
+wiiu,Party,North America,6,2,33.333333,False,0.29,0.74,35.469388,39.189189
+wiiu,Party,Japan,6,2,33.333333,False,0.22,0.74,34.204082,29.729730
+wiiu,Party,PAL,6,2,33.333333,False,0.18,0.74,24.244898,24.324324
+wiiu,Party,Other,6,2,33.333333,False,0.05,0.74,6.081633,6.756757
+wiiu,Platform,North America,13,4,30.769231,False,0.84,1.86,47.649865,45.161290
+wiiu,Platform,Japan,13,4,30.769231,False,0.18,1.86,8.522038,9.677419
+wiiu,Platform,PAL,13,4,30.769231,False,0.70,1.86,36.125115,37.634409
+wiiu,Platform,Other,13,4,30.769231,False,0.14,1.86,7.702982,7.526882
+wiiu,Puzzle,North America,6,0,0.000000,False,0.00,0.00,,
+wiiu,Puzzle,Japan,6,0,0.000000,False,0.00,0.00,,
+wiiu,Puzzle,PAL,6,0,0.000000,False,0.00,0.00,,
+wiiu,Puzzle,Other,6,0,0.000000,False,0.00,0.00,,
+wiiu,Racing,North America,4,1,25.000000,False,0.19,0.53,35.849057,35.849057
+wiiu,Racing,Japan,4,1,25.000000,False,0.02,0.53,3.773585,3.773585
+wiiu,Racing,PAL,4,1,25.000000,False,0.28,0.53,52.830189,52.830189
+wiiu,Racing,Other,4,1,25.000000,False,0.04,0.53,7.547170,7.547170
+wiiu,Role-Playing,North America,3,2,66.666667,False,0.58,1.54,37.380952,37.662338
+wiiu,Role-Playing,Japan,3,2,66.666667,False,0.37,1.54,24.642857,24.025974
+wiiu,Role-Playing,PAL,3,2,66.666667,False,0.49,1.54,31.547619,31.818182
+wiiu,Role-Playing,Other,3,2,66.666667,False,0.10,1.54,6.428571,6.493506
+wiiu,Shooter,North America,9,2,22.222222,False,0.31,0.57,51.883117,54.385965
+wiiu,Shooter,Japan,9,2,22.222222,False,0.04,0.57,8.246753,7.017544
+wiiu,Shooter,PAL,9,2,22.222222,False,0.17,0.57,31.038961,29.824561
+wiiu,Shooter,Other,9,2,22.222222,False,0.05,0.57,8.831169,8.771930
+wiiu,Sports,North America,8,3,37.500000,False,0.70,1.72,40.205491,40.697674
+wiiu,Sports,Japan,8,3,37.500000,False,0.33,1.72,18.601365,19.186047
+wiiu,Sports,PAL,8,3,37.500000,False,0.57,1.72,34.209714,33.139535
+wiiu,Sports,Other,8,3,37.500000,False,0.12,1.72,6.983431,6.976744
+wiiu,Strategy,North America,1,0,0.000000,False,0.00,0.00,,
+wiiu,Strategy,Japan,1,0,0.000000,False,0.00,0.00,,
+wiiu,Strategy,PAL,1,0,0.000000,False,0.00,0.00,,
+wiiu,Strategy,Other,1,0,0.000000,False,0.00,0.00,,
+ws,Role-Playing,North America,2,0,0.000000,False,0.00,0.00,,
+ws,Role-Playing,Japan,2,0,0.000000,False,0.00,0.00,,
+ws,Role-Playing,PAL,2,0,0.000000,False,0.00,0.00,,
+ws,Role-Playing,Other,2,0,0.000000,False,0.00,0.00,,
+ws,Strategy,North America,3,0,0.000000,False,0.00,0.00,,
+ws,Strategy,Japan,3,0,0.000000,False,0.00,0.00,,
+ws,Strategy,PAL,3,0,0.000000,False,0.00,0.00,,
+ws,Strategy,Other,3,0,0.000000,False,0.00,0.00,,
+ww,Misc,North America,1,0,0.000000,False,0.00,0.00,,
+ww,Misc,Japan,1,0,0.000000,False,0.00,0.00,,
+ww,Misc,PAL,1,0,0.000000,False,0.00,0.00,,
+ww,Misc,Other,1,0,0.000000,False,0.00,0.00,,
+ww,Racing,North America,1,0,0.000000,False,0.00,0.00,,
+ww,Racing,Japan,1,0,0.000000,False,0.00,0.00,,
+ww,Racing,PAL,1,0,0.000000,False,0.00,0.00,,
+ww,Racing,Other,1,0,0.000000,False,0.00,0.00,,
+x360,Action,North America,230,71,30.869565,True,60.42,102.68,60.197390,58.843007
+x360,Action,Japan,230,71,30.869565,True,2.18,102.68,6.997674,2.123101
+x360,Action,PAL,230,71,30.869565,True,30.69,102.68,24.553528,29.888975
+x360,Action,Other,230,71,30.869565,True,9.39,102.68,8.251408,9.144916
+x360,Action-Adventure,North America,26,9,34.615385,False,10.10,17.06,56.471637,59.202814
+x360,Action-Adventure,Japan,26,9,34.615385,False,0.10,17.06,1.367691,0.586166
+x360,Action-Adventure,PAL,26,9,34.615385,False,5.35,17.06,33.362849,31.359906
+x360,Action-Adventure,Other,26,9,34.615385,False,1.51,17.06,8.797823,8.851114
+x360,Adventure,North America,63,9,14.285714,False,5.06,9.77,56.068604,51.791198
+x360,Adventure,Japan,63,9,14.285714,False,0.14,9.77,1.836208,1.432958
+x360,Adventure,PAL,63,9,14.285714,False,3.64,9.77,33.133022,37.256909
+x360,Adventure,Other,63,9,14.285714,False,0.93,9.77,8.962166,9.518936
+x360,Board Game,North America,1,0,0.000000,False,0.00,0.00,,
+x360,Board Game,Japan,1,0,0.000000,False,0.00,0.00,,
+x360,Board Game,PAL,1,0,0.000000,False,0.00,0.00,,
+x360,Board Game,Other,1,0,0.000000,False,0.00,0.00,,
+x360,Education,North America,1,0,0.000000,False,0.00,0.00,,
+x360,Education,Japan,1,0,0.000000,False,0.00,0.00,,
+x360,Education,PAL,1,0,0.000000,False,0.00,0.00,,
+x360,Education,Other,1,0,0.000000,False,0.00,0.00,,
+x360,Fighting,North America,65,30,46.153846,True,14.47,21.98,63.812424,65.832575
+x360,Fighting,Japan,65,30,46.153846,True,0.58,21.98,5.174452,2.638763
+x360,Fighting,PAL,65,30,46.153846,True,5.04,21.98,22.708997,22.929936
+x360,Fighting,Other,65,30,46.153846,True,1.89,21.98,8.304128,8.598726
+x360,Misc,North America,136,10,7.352941,False,6.51,9.60,64.316280,67.812500
+x360,Misc,Japan,136,10,7.352941,False,0.09,9.60,2.281764,0.937500
+x360,Misc,PAL,136,10,7.352941,False,2.18,9.60,25.671372,22.708333
+x360,Misc,Other,136,10,7.352941,False,0.82,9.60,7.730583,8.541667
+x360,Music,North America,17,2,11.764706,False,2.18,3.02,72.582973,72.185430
+x360,Music,Japan,17,2,11.764706,False,0.01,3.02,0.246305,0.331126
+x360,Music,PAL,17,2,11.764706,False,0.57,3.02,18.179330,18.874172
+x360,Music,Other,17,2,11.764706,False,0.26,3.02,8.991392,8.609272
+x360,Party,North America,1,0,0.000000,False,0.00,0.00,,
+x360,Party,Japan,1,0,0.000000,False,0.00,0.00,,
+x360,Party,PAL,1,0,0.000000,False,0.00,0.00,,
+x360,Party,Other,1,0,0.000000,False,0.00,0.00,,
+x360,Platform,North America,32,4,12.500000,False,2.08,4.23,48.826468,49.172577
+x360,Platform,Japan,32,4,12.500000,False,0.01,4.23,0.217391,0.236407
+x360,Platform,PAL,32,4,12.500000,False,1.72,4.23,40.957285,40.661939
+x360,Platform,Other,32,4,12.500000,False,0.42,4.23,9.998856,9.929078
+x360,Puzzle,North America,11,2,18.181818,False,0.34,0.64,53.470186,53.125000
+x360,Puzzle,Japan,11,2,18.181818,False,0.18,0.64,27.565982,28.125000
+x360,Puzzle,PAL,11,2,18.181818,False,0.08,0.64,12.707722,12.500000
+x360,Puzzle,Other,11,2,18.181818,False,0.04,0.64,6.256109,6.250000
+x360,Racing,North America,111,33,29.729730,True,23.68,48.99,45.110519,48.336395
+x360,Racing,Japan,111,33,29.729730,True,0.52,48.99,1.996750,1.061441
+x360,Racing,PAL,111,33,29.729730,True,19.93,48.99,43.237833,40.681772
+x360,Racing,Other,111,33,29.729730,True,4.86,48.99,9.654898,9.920392
+x360,Role-Playing,North America,74,35,47.297297,True,34.15,55.23,58.521046,61.832337
+x360,Role-Playing,Japan,74,35,47.297297,True,1.65,55.23,6.565388,2.987507
+x360,Role-Playing,PAL,74,35,47.297297,True,14.61,55.23,26.389753,26.453015
+x360,Role-Playing,Other,74,35,47.297297,True,4.82,55.23,8.523813,8.727141
+x360,Shooter,North America,200,93,46.500000,True,120.96,196.51,57.840526,61.554119
+x360,Shooter,Japan,200,93,46.500000,True,2.09,196.51,2.906530,1.063559
+x360,Shooter,PAL,200,93,46.500000,True,55.84,196.51,30.324601,28.415857
+x360,Shooter,Other,200,93,46.500000,True,17.62,196.51,8.928344,8.966465
+x360,Simulation,North America,39,8,20.512821,False,3.14,5.51,56.249456,56.987296
+x360,Simulation,Japan,39,8,20.512821,False,0.17,5.51,11.903320,3.085299
+x360,Simulation,PAL,39,8,20.512821,False,1.73,5.51,23.973281,31.397459
+x360,Simulation,Other,39,8,20.512821,False,0.47,5.51,7.873943,8.529946
+x360,Sports,North America,225,30,13.333333,True,22.09,47.62,54.928524,46.388072
+x360,Sports,Japan,225,30,13.333333,True,0.38,47.62,1.859298,0.797984
+x360,Sports,PAL,225,30,13.333333,True,20.85,47.62,34.684227,43.784124
+x360,Sports,Other,225,30,13.333333,True,4.30,47.62,8.527952,9.029819
+x360,Strategy,North America,28,6,21.428571,False,1.81,2.77,65.054793,65.342960
+x360,Strategy,Japan,28,6,21.428571,False,0.05,2.77,3.082945,1.805054
+x360,Strategy,PAL,28,6,21.428571,False,0.67,2.77,23.786246,24.187726
+x360,Strategy,Other,28,6,21.428571,False,0.24,2.77,8.076016,8.664260
+x360,Visual Novel,North America,10,0,0.000000,False,0.00,0.00,,
+x360,Visual Novel,Japan,10,0,0.000000,False,0.00,0.00,,
+x360,Visual Novel,PAL,10,0,0.000000,False,0.00,0.00,,
+x360,Visual Novel,Other,10,0,0.000000,False,0.00,0.00,,
+xb,Action,North America,140,6,4.285714,False,1.19,2.01,57.227310,59.203980
+xb,Action,Japan,140,6,4.285714,False,0.19,2.01,20.817053,9.452736
+xb,Action,PAL,140,6,4.285714,False,0.57,2.01,19.911986,28.358209
+xb,Action,Other,140,6,4.285714,False,0.06,2.01,2.043651,2.985075
+xb,Action-Adventure,North America,1,0,0.000000,False,0.00,0.00,,
+xb,Action-Adventure,Japan,1,0,0.000000,False,0.00,0.00,,
+xb,Action-Adventure,PAL,1,0,0.000000,False,0.00,0.00,,
+xb,Action-Adventure,Other,1,0,0.000000,False,0.00,0.00,,
+xb,Adventure,North America,45,0,0.000000,False,0.00,0.00,,
+xb,Adventure,Japan,45,0,0.000000,False,0.00,0.00,,
+xb,Adventure,PAL,45,0,0.000000,False,0.00,0.00,,
+xb,Adventure,Other,45,0,0.000000,False,0.00,0.00,,
+xb,Fighting,North America,48,3,6.250000,False,1.17,1.62,69.339549,72.222222
+xb,Fighting,Japan,48,3,6.250000,False,0.12,1.62,8.907537,7.407407
+xb,Fighting,PAL,48,3,6.250000,False,0.31,1.62,20.419580,19.135802
+xb,Fighting,Other,48,3,6.250000,False,0.02,1.62,1.333333,1.234568
+xb,Misc,North America,45,0,0.000000,False,0.00,0.00,,
+xb,Misc,Japan,45,0,0.000000,False,0.00,0.00,,
+xb,Misc,PAL,45,0,0.000000,False,0.00,0.00,,
+xb,Misc,Other,45,0,0.000000,False,0.00,0.00,,
+xb,Party,North America,1,0,0.000000,False,0.00,0.00,,
+xb,Party,Japan,1,0,0.000000,False,0.00,0.00,,
+xb,Party,PAL,1,0,0.000000,False,0.00,0.00,,
+xb,Party,Other,1,0,0.000000,False,0.00,0.00,,
+xb,Platform,North America,49,1,2.040816,False,0.41,0.90,45.555556,45.555556
+xb,Platform,Japan,49,1,2.040816,False,0.01,0.90,1.111111,1.111111
+xb,Platform,PAL,49,1,2.040816,False,0.43,0.90,47.777778,47.777778
+xb,Platform,Other,49,1,2.040816,False,0.05,0.90,5.555556,5.555556
+xb,Puzzle,North America,6,0,0.000000,False,0.00,0.00,,
+xb,Puzzle,Japan,6,0,0.000000,False,0.00,0.00,,
+xb,Puzzle,PAL,6,0,0.000000,False,0.00,0.00,,
+xb,Puzzle,Other,6,0,0.000000,False,0.00,0.00,,
+xb,Racing,North America,124,4,3.225806,False,1.65,2.64,65.398151,62.500000
+xb,Racing,Japan,124,4,3.225806,False,0.11,2.64,7.804316,4.166667
+xb,Racing,PAL,124,4,3.225806,False,0.77,2.64,22.366170,29.166667
+xb,Racing,Other,124,4,3.225806,False,0.11,2.64,4.431363,4.166667
+xb,Role-Playing,North America,21,1,4.761905,False,2.09,2.86,73.076923,73.076923
+xb,Role-Playing,Japan,21,1,4.761905,False,0.03,2.86,1.048951,1.048951
+xb,Role-Playing,PAL,21,1,4.761905,False,0.63,2.86,22.027972,22.027972
+xb,Role-Playing,Other,21,1,4.761905,False,0.11,2.86,3.846154,3.846154
+xb,Shooter,North America,133,3,2.255639,False,0.82,1.21,57.237207,67.768595
+xb,Shooter,Japan,133,3,2.255639,False,0.11,1.21,23.706849,9.090909
+xb,Shooter,PAL,133,3,2.255639,False,0.24,1.21,16.583417,19.834711
+xb,Shooter,Other,133,3,2.255639,False,0.04,1.21,2.472527,3.305785
+xb,Simulation,North America,27,2,7.407407,False,0.08,0.14,57.777778,57.142857
+xb,Simulation,Japan,27,2,7.407407,False,0.03,0.14,21.111111,21.428571
+xb,Simulation,PAL,27,2,7.407407,False,0.03,0.14,21.111111,21.428571
+xb,Simulation,Other,27,2,7.407407,False,0.00,0.14,0.000000,0.000000
+xb,Sports,North America,176,2,1.136364,False,0.42,1.04,36.818182,40.384615
+xb,Sports,Japan,176,2,1.136364,False,0.16,1.04,13.939394,15.384615
+xb,Sports,PAL,176,2,1.136364,False,0.41,1.04,44.166667,39.423077
+xb,Sports,Other,176,2,1.136364,False,0.05,1.04,5.075758,4.807692
+xb,Strategy,North America,20,0,0.000000,False,0.00,0.00,,
+xb,Strategy,Japan,20,0,0.000000,False,0.00,0.00,,
+xb,Strategy,PAL,20,0,0.000000,False,0.00,0.00,,
+xb,Strategy,Other,20,0,0.000000,False,0.00,0.00,,
+xbl,Action,North America,2,0,0.000000,False,0.00,0.00,,
+xbl,Action,Japan,2,0,0.000000,False,0.00,0.00,,
+xbl,Action,PAL,2,0,0.000000,False,0.00,0.00,,
+xbl,Action,Other,2,0,0.000000,False,0.00,0.00,,
+xbl,Fighting,North America,1,0,0.000000,False,0.00,0.00,,
+xbl,Fighting,Japan,1,0,0.000000,False,0.00,0.00,,
+xbl,Fighting,PAL,1,0,0.000000,False,0.00,0.00,,
+xbl,Fighting,Other,1,0,0.000000,False,0.00,0.00,,
+xbl,Misc,North America,1,0,0.000000,False,0.00,0.00,,
+xbl,Misc,Japan,1,0,0.000000,False,0.00,0.00,,
+xbl,Misc,PAL,1,0,0.000000,False,0.00,0.00,,
+xbl,Misc,Other,1,0,0.000000,False,0.00,0.00,,
+xbl,Platform,North America,2,0,0.000000,False,0.00,0.00,,
+xbl,Platform,Japan,2,0,0.000000,False,0.00,0.00,,
+xbl,Platform,PAL,2,0,0.000000,False,0.00,0.00,,
+xbl,Platform,Other,2,0,0.000000,False,0.00,0.00,,
+xbl,Racing,North America,1,0,0.000000,False,0.00,0.00,,
+xbl,Racing,Japan,1,0,0.000000,False,0.00,0.00,,
+xbl,Racing,PAL,1,0,0.000000,False,0.00,0.00,,
+xbl,Racing,Other,1,0,0.000000,False,0.00,0.00,,
+xbl,Shooter,North America,1,0,0.000000,False,0.00,0.00,,
+xbl,Shooter,Japan,1,0,0.000000,False,0.00,0.00,,
+xbl,Shooter,PAL,1,0,0.000000,False,0.00,0.00,,
+xbl,Shooter,Other,1,0,0.000000,False,0.00,0.00,,
+xone,Action,North America,29,5,17.241379,False,8.94,15.71,57.539224,56.906429
+xone,Action,Japan,29,5,17.241379,False,0.04,15.71,0.645709,0.254615
+xone,Action,PAL,29,5,17.241379,False,5.34,15.71,33.071481,33.991088
+xone,Action,Other,29,5,17.241379,False,1.39,15.71,8.743586,8.847868
+xone,Action-Adventure,North America,13,0,0.000000,False,0.00,0.00,,
+xone,Action-Adventure,Japan,13,0,0.000000,False,0.00,0.00,,
+xone,Action-Adventure,PAL,13,0,0.000000,False,0.00,0.00,,
+xone,Action-Adventure,Other,13,0,0.000000,False,0.00,0.00,,
+xone,Adventure,North America,9,0,0.000000,False,0.00,0.00,,
+xone,Adventure,Japan,9,0,0.000000,False,0.00,0.00,,
+xone,Adventure,PAL,9,0,0.000000,False,0.00,0.00,,
+xone,Adventure,Other,9,0,0.000000,False,0.00,0.00,,
+xone,Fighting,North America,6,1,16.666667,False,0.05,0.10,50.000000,50.000000
+xone,Fighting,Japan,6,1,16.666667,False,0.01,0.10,10.000000,10.000000
+xone,Fighting,PAL,6,1,16.666667,False,0.03,0.10,30.000000,30.000000
+xone,Fighting,Other,6,1,16.666667,False,0.01,0.10,10.000000,10.000000
+xone,MMO,North America,1,0,0.000000,False,0.00,0.00,,
+xone,MMO,Japan,1,0,0.000000,False,0.00,0.00,,
+xone,MMO,PAL,1,0,0.000000,False,0.00,0.00,,
+xone,MMO,Other,1,0,0.000000,False,0.00,0.00,,
+xone,Misc,North America,9,2,22.222222,False,0.78,1.46,53.359684,53.424658
+xone,Misc,Japan,9,2,22.222222,False,0.01,1.46,0.649351,0.684932
+xone,Misc,PAL,9,2,22.222222,False,0.54,1.46,37.097685,36.986301
+xone,Misc,Other,9,2,22.222222,False,0.13,1.46,8.893281,8.904110
+xone,Music,North America,7,0,0.000000,False,0.00,0.00,,
+xone,Music,Japan,7,0,0.000000,False,0.00,0.00,,
+xone,Music,PAL,7,0,0.000000,False,0.00,0.00,,
+xone,Music,Other,7,0,0.000000,False,0.00,0.00,,
+xone,Platform,North America,5,0,0.000000,False,0.00,0.00,,
+xone,Platform,Japan,5,0,0.000000,False,0.00,0.00,,
+xone,Platform,PAL,5,0,0.000000,False,0.00,0.00,,
+xone,Platform,Other,5,0,0.000000,False,0.00,0.00,,
+xone,Puzzle,North America,1,0,0.000000,False,0.00,0.00,,
+xone,Puzzle,Japan,1,0,0.000000,False,0.00,0.00,,
+xone,Puzzle,PAL,1,0,0.000000,False,0.00,0.00,,
+xone,Puzzle,Other,1,0,0.000000,False,0.00,0.00,,
+xone,Racing,North America,12,2,16.666667,False,1.84,3.87,45.714286,47.545220
+xone,Racing,Japan,12,2,16.666667,False,0.02,3.87,0.548469,0.516796
+xone,Racing,PAL,12,2,16.666667,False,1.69,3.87,45.620748,43.669251
+xone,Racing,Other,12,2,16.666667,False,0.32,3.87,8.116497,8.268734
+xone,Role-Playing,North America,7,2,28.571429,False,3.57,6.02,61.042834,59.302326
+xone,Role-Playing,Japan,7,2,28.571429,False,0.02,6.02,0.198807,0.332226
+xone,Role-Playing,PAL,7,2,28.571429,False,1.89,6.02,29.739743,31.395349
+xone,Role-Playing,Other,7,2,28.571429,False,0.54,6.02,9.018616,8.970100
+xone,Shooter,North America,24,8,33.333333,False,16.28,26.93,58.772342,60.453026
+xone,Shooter,Japan,24,8,33.333333,False,0.15,26.93,0.636582,0.557000
+xone,Shooter,PAL,24,8,33.333333,False,8.06,26.93,31.678288,29.929447
+xone,Shooter,Other,24,8,33.333333,False,2.44,26.93,8.912788,9.060527
+xone,Simulation,North America,3,0,0.000000,False,0.00,0.00,,
+xone,Simulation,Japan,3,0,0.000000,False,0.00,0.00,,
+xone,Simulation,PAL,3,0,0.000000,False,0.00,0.00,,
+xone,Simulation,Other,3,0,0.000000,False,0.00,0.00,,
+xone,Sports,North America,30,1,3.333333,False,0.30,0.62,48.387097,48.387097
+xone,Sports,Japan,30,1,3.333333,False,0.02,0.62,3.225806,3.225806
+xone,Sports,PAL,30,1,3.333333,False,0.25,0.62,40.322581,40.322581
+xone,Sports,Other,30,1,3.333333,False,0.05,0.62,8.064516,8.064516
+xone,Visual Novel,North America,1,0,0.000000,False,0.00,0.00,,
+xone,Visual Novel,Japan,1,0,0.000000,False,0.00,0.00,,
+xone,Visual Novel,PAL,1,0,0.000000,False,0.00,0.00,,
+xone,Visual Novel,Other,1,0,0.000000,False,0.00,0.00,,
