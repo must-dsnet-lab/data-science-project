@@ -13,7 +13,7 @@ from matplotlib.backends.backend_agg import FigureCanvasAgg
 from matplotlib.figure import Figure
 from matplotlib.ticker import PercentFormatter
 
-from sample_data import INPUT_DIR, ROOT, TRAIN_YEARS, load_main_records
+from src.data.sample_data import INPUT_DIR, ROOT, TRAIN_YEARS, load_main_records
 
 OUTPUT_DIR = ROOT / "reports" / "r07_global_sales"
 YEAR_START, YEAR_END = TRAIN_YEARS

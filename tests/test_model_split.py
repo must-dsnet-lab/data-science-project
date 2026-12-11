@@ -1,6 +1,6 @@
 import unittest
 
-from split_model_data import split_model_records, summarize_coverage
+from src.modeling.split_model_data import split_model_records, summarize_coverage
 
 
 def release(record_id, year, title, console="ps4", japan_sales=""):

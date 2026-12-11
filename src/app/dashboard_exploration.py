@@ -5,11 +5,11 @@ from decimal import InvalidOperation
 import pandas as pd
 import streamlit as st
 
-from analyze_global_segments import MIN_RECORDS
-from analyze_regional_segments import MIN_COMPARABLE_RECORDS, SEGMENT_FIELDS, summarize_segments
-from audit_sales_coverage import BANDS, band_coverage, coverage_counts, group_coverage
-from platform_analysis import filter_records, global_breakdown, global_overview, load_analysis_data
-from sample_data import INPUT_DIR, TRAIN_YEARS, GameRecord
+from src.analysis.analyze_global_segments import MIN_RECORDS
+from src.analysis.analyze_regional_segments import MIN_COMPARABLE_RECORDS, SEGMENT_FIELDS, summarize_segments
+from src.analysis.audit_sales_coverage import BANDS, band_coverage, coverage_counts, group_coverage
+from src.analysis.platform_analysis import filter_records, global_breakdown, global_overview, load_analysis_data
+from src.data.sample_data import INPUT_DIR, TRAIN_YEARS, GameRecord
 
 TEAL = "#10675d"
 GRAY_GREEN = "#9bb0a9"

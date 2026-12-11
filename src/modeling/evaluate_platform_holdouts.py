@@ -7,13 +7,13 @@ from pathlib import Path
 
 import numpy as np
 
-from evaluate_ps4_holdout import error_metrics, verify_frozen_plan
-from sample_data import (
+from src.modeling.evaluate_ps4_holdout import error_metrics, verify_frozen_plan
+from src.data.sample_data import (
     INPUT_DIR, ROOT, GameRecord, load_main_records, observed_target_records,
     record_ids_sha256, write_json_report,
 )
-from split_model_data import REGION_TARGETS, split_model_records
-from train_sales_regression import MIN_CATEGORY_COUNT, fit_ridge
+from src.modeling.split_model_data import REGION_TARGETS, split_model_records
+from src.modeling.train_sales_regression import MIN_CATEGORY_COUNT, fit_ridge
 
 OUTPUT = ROOT / "reports" / "r19_platform_holdout" / "platform_holdout_evaluation.json"
 MIN_HOLDOUT_LABELS = 30

@@ -6,7 +6,7 @@ from pathlib import Path
 
 import pandas as pd
 
-from compare_sources import RAW_CSV, read_snapshot
+from src.data.compare_sources import RAW_CSV, read_snapshot
 
 DATE_COLUMNS = ["release_date", "last_update"]
 KEY_COLUMNS = ["title_group", "console_key"]

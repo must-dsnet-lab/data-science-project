@@ -11,7 +11,7 @@ from matplotlib.backends.backend_agg import FigureCanvasAgg
 from matplotlib.figure import Figure
 from matplotlib.ticker import PercentFormatter
 
-from analyze_global_sales import INPUT_DIR, ROOT, YEAR_END, YEAR_START, load_training_records
+from src.analysis.analyze_global_sales import INPUT_DIR, ROOT, YEAR_END, YEAR_START, load_training_records
 
 OUTPUT_DIR = ROOT / "reports" / "r08_regional_sales"
 REGIONS = {

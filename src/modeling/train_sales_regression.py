@@ -7,12 +7,12 @@ from pathlib import Path
 
 import numpy as np
 
-from evaluate_median_baseline import TARGET, grouped_validation_folds, summarize_baseline
-from sample_data import (
+from src.modeling.evaluate_median_baseline import TARGET, grouped_validation_folds, summarize_baseline
+from src.data.sample_data import (
     INPUT_DIR, ROOT, TRAIN_YEARS, GameRecord, load_main_records,
     observed_target_records, record_ids_sha256, write_json_report,
 )
-from split_model_data import split_model_records
+from src.modeling.split_model_data import split_model_records
 
 CATEGORY_FIELDS = ("console_key", "genre", "publisher", "developer")
 MIN_CATEGORY_COUNT = 10

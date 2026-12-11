@@ -1,6 +1,6 @@
 import unittest
 
-from audit_sales_coverage import coverage_counts, sales_band
+from src.analysis.audit_sales_coverage import coverage_counts, sales_band
 
 
 class SalesCoverageTests(unittest.TestCase):

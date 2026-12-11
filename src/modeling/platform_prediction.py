@@ -8,14 +8,14 @@ from pathlib import Path
 
 import numpy as np
 
-from evaluate_historical_windows import HISTORICAL_WINDOWS, OUTPUT as HISTORICAL_REPORT
-from evaluate_historical_windows import model_settings, split_historical_window, window_metadata
-from evaluate_platform_holdouts import MIN_HOLDOUT_LABELS, OUTPUT as PLATFORM_REPORT, group_by_platform
-from evaluate_ps4_holdout import OUTPUT as HOLDOUT_REPORT
-from evaluate_ps4_holdout import RANK_RESOLUTION, leading_regions, verify_frozen_plan
-from sample_data import INPUT_DIR, TRAIN_YEARS, GameRecord, load_main_records, observed_target_records, record_ids_sha256
-from split_model_data import REGION_TARGETS, TEST_YEARS, split_model_records
-from train_sales_regression import MIN_CATEGORY_COUNT, SalesRidge, fit_ridge
+from src.modeling.evaluate_historical_windows import HISTORICAL_WINDOWS, OUTPUT as HISTORICAL_REPORT
+from src.modeling.evaluate_historical_windows import model_settings, split_historical_window, window_metadata
+from src.modeling.evaluate_platform_holdouts import MIN_HOLDOUT_LABELS, OUTPUT as PLATFORM_REPORT, group_by_platform
+from src.modeling.evaluate_ps4_holdout import OUTPUT as HOLDOUT_REPORT
+from src.modeling.evaluate_ps4_holdout import RANK_RESOLUTION, leading_regions, verify_frozen_plan
+from src.data.sample_data import INPUT_DIR, TRAIN_YEARS, GameRecord, load_main_records, observed_target_records, record_ids_sha256
+from src.modeling.split_model_data import REGION_TARGETS, TEST_YEARS, split_model_records
+from src.modeling.train_sales_regression import MIN_CATEGORY_COUNT, SalesRidge, fit_ridge
 
 PLATFORM_LABELS = {"ps4": "PS4", "3ds": "3DS", "psv": "PS Vita", "ds": "DS", "ps3": "PS3",
                    "psp": "PSP", "wii": "Wii", "x360": "Xbox 360"}

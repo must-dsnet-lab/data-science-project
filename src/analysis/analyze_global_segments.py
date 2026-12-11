@@ -11,8 +11,8 @@ from statistics import median
 from matplotlib.figure import Figure
 from matplotlib.ticker import PercentFormatter
 
-from analyze_global_sales import load_training_records
-from sample_data import INPUT_DIR, ROOT, TRAIN_YEARS, GameRecord
+from src.analysis.analyze_global_sales import load_training_records
+from src.data.sample_data import INPUT_DIR, ROOT, TRAIN_YEARS, GameRecord
 
 OUTPUT_DIR = ROOT / "reports" / "eda_global_segments"
 MIN_RECORDS = 100

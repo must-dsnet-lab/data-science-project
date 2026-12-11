@@ -30,7 +30,7 @@ Raw 全量有 **57,338 条**评分空白。可以和 Cleaned 对齐的 18,832 �
 在仓库根目录用项目的 Python 环境运行，将参数替换为本机 Cleaned CSV 路径。
 
 ```powershell
-python audit_missing_values.py --cleaned-reference "<Cleaned CSV 的路径>"
+python -m src.data.audit_missing_values --cleaned-reference "<Cleaned CSV 的路径>"
 ```
 
 输出包含两个输入文件的指纹、各字段空值数、五项销量中的缺失与零值计数，以及可回查的评分对照记录号。

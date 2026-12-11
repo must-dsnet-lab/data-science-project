@@ -1,10 +1,10 @@
 import hashlib
 import unittest
 
-from evaluate_historical_windows import (
+from src.modeling.evaluate_historical_windows import (
     evaluate_historical_windows, split_historical_window, window_metadata,
 )
-from split_model_data import REGION_TARGETS
+from src.modeling.split_model_data import REGION_TARGETS
 
 
 def release(record_id, year, title, platform="ps3", sales="1"):

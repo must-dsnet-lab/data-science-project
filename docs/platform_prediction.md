@@ -7,8 +7,8 @@
 在项目根目录运行两组预测。第一个使用 R13 的固定示例，第二个只输入年份和类型。平台默认为 PS4。发行商及开发商为空时，沿用训练编码中的缺失列。已填写的未见组织名使用低频或未见列。
 
 ```powershell
-.\.venv\Scripts\python.exe .\platform_prediction.py --year 2017 --genre Action --publisher "Example Studio (unseen)"
-.\.venv\Scripts\python.exe .\platform_prediction.py --year 2017 --genre Action
+.\.venv\Scripts\python.exe -m src.modeling.platform_prediction --year 2017 --genre Action --publisher "Example Studio (unseen)"
+.\.venv\Scripts\python.exe -m src.modeling.platform_prediction --year 2017 --genre Action
 .\.venv\Scripts\python.exe -m unittest discover -s tests -v
 ```
 

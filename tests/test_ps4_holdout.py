@@ -2,7 +2,7 @@ import unittest
 
 import numpy as np
 
-from evaluate_ps4_holdout import error_metrics, leading_region, score_leaders
+from src.modeling.evaluate_ps4_holdout import error_metrics, leading_region, score_leaders
 
 
 class PS4HoldoutTests(unittest.TestCase):

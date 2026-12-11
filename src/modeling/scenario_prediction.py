@@ -8,10 +8,10 @@ from pathlib import Path
 
 import numpy as np
 
-from evaluate_platform_holdouts import group_by_platform
-from platform_prediction import HistoricalPredictor, load_historical_predictor, platform_key, platform_label
-from sample_data import INPUT_DIR, load_sample_records, observed_target_records
-from split_model_data import REGION_TARGETS
+from src.modeling.evaluate_platform_holdouts import group_by_platform
+from src.modeling.platform_prediction import HistoricalPredictor, load_historical_predictor, platform_key, platform_label
+from src.data.sample_data import INPUT_DIR, load_sample_records, observed_target_records
+from src.modeling.split_model_data import REGION_TARGETS
 
 
 # Raw uses these codes for aggregate entries. Xbox Series X|S is recorded separately as xs.

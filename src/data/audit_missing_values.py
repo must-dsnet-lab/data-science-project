@@ -6,7 +6,7 @@ from pathlib import Path
 
 import pandas as pd
 
-from compare_sources import RAW_CSV, compare_records, read_snapshot, select_reference_records
+from src.data.compare_sources import RAW_CSV, compare_records, read_snapshot, select_reference_records
 
 SALES_FIELDS = ["total_sales", "na_sales", "jp_sales", "pal_sales", "other_sales"]
 

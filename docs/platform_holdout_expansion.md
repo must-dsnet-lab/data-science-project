@@ -23,9 +23,9 @@
 在仓库根目录运行以下命令，重算多平台留出报告并启动页面。模型输出 JSON 以百万份计，预测页面以万份计。
 
 ```powershell
-.\.venv\Scripts\python.exe .\evaluate_platform_holdouts.py
-.\.venv\Scripts\python.exe .\platform_prediction.py --platform 3DS --year 2017 --genre Action
-.\.venv\Scripts\python.exe .\platform_prediction.py --platform "PS Vita" --year 2017 --genre Action
+.\.venv\Scripts\python.exe -m src.modeling.evaluate_platform_holdouts
+.\.venv\Scripts\python.exe -m src.modeling.platform_prediction --platform 3DS --year 2017 --genre Action
+.\.venv\Scripts\python.exe -m src.modeling.platform_prediction --platform "PS Vita" --year 2017 --genre Action
 .\.venv\Scripts\python.exe -m streamlit run dashboard.py
 ```
 

@@ -6,12 +6,12 @@ from pathlib import Path
 
 import numpy as np
 
-from evaluate_platform_holdouts import evaluate_platforms
-from sample_data import (
+from src.modeling.evaluate_platform_holdouts import evaluate_platforms
+from src.data.sample_data import (
     INPUT_DIR, ROOT, TRAIN_YEARS, GameRecord, load_main_records,
     record_ids_sha256, write_json_report,
 )
-from train_sales_regression import (
+from src.modeling.train_sales_regression import (
     CATEGORY_FIELDS, MIN_CATEGORY_COUNT, RIDGE_PENALTY, SALES_SCALE_MILLION,
 )
 

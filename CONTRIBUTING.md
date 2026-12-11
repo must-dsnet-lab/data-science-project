@@ -4,7 +4,7 @@
 
 使用 Python 3.12，按 [README](README.md) 创建独立环境。运行平台和完整测试时安装 `requirements-dashboard.txt`。在仓库根目录执行命令。新增依赖时记录依赖用途和实际验证过的版本。
 
-- 数据读写与统计逻辑放在可重复运行的脚本中。Notebook 用于解释分析步骤、图表和结果，可调用脚本中的公共逻辑。
+- 按 [README 的项目结构](README.md#项目结构) 放置源码。数据、分析和建模从仓库根目录以模块方式运行，页面用根目录的 `dashboard.py` 启动。Notebook 可调用公共模块来解释分析步骤、图表和结果。
 - 使用清楚的函数与字段命名。复用已有字段口径，尤其是 `record_id`、`title_group`、`release_year` 和销量单位。规则修改须同步更新相关说明和验收记录。
 - 对照数据中观察到的情况讨论缺失、异常值和冲突。报告数量时写明筛选条件与分母。修正原始值时记录证据、规则和影响行数。
 
@@ -20,10 +20,10 @@
 
 ## 按改动验收
 
-数据准备的常用检查命令如下。把 Raw 放到 README 指定的路径。若要和现有交接版本并排比较，可用 `prepare_samples.py --output-dir` 生成到单独的目录。
+数据准备的常用检查命令如下。把 Raw 放到 README 指定的路径。若要和现有交接版本并排比较，可用 `python -m src.data.prepare_samples --output-dir <路径>` 生成到单独的目录。
 
 ```text
-python prepare_samples.py
+python -m src.data.prepare_samples
 python -m unittest discover -s tests -v
 git diff --check
 ```

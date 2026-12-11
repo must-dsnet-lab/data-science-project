@@ -21,7 +21,7 @@
 命令行可复算同样的三组情景，JSON 的销量单位为百万份。
 
 ```powershell
-.\.venv\Scripts\python.exe .\scenario_prediction.py --platform PS4 --year 2027 --genre Action
-.\.venv\Scripts\python.exe .\scenario_prediction.py --platform PS5 --year 2027 --genre Action
-.\.venv\Scripts\python.exe .\scenario_prediction.py --platform PS5 --year 2027 --genre Action --reference-platform PS4
+.\.venv\Scripts\python.exe -m src.modeling.scenario_prediction --platform PS4 --year 2027 --genre Action
+.\.venv\Scripts\python.exe -m src.modeling.scenario_prediction --platform PS5 --year 2027 --genre Action
+.\.venv\Scripts\python.exe -m src.modeling.scenario_prediction --platform PS5 --year 2027 --genre Action --reference-platform PS4
 ```

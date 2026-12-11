@@ -25,7 +25,7 @@ VGChartz 说明其于 2018 年底停止自行估算软件销量，之后依据�
 把 Raw 原样放进仓库的 `data/raw/`。在仓库根目录用项目的 Python 环境运行，将参数换成自己的 Cleaned CSV 路径。
 
 ```powershell
-python compare_sources.py --cleaned-reference "<Cleaned CSV 的路径>"
+python -m src.data.compare_sources --cleaned-reference "<Cleaned CSV 的路径>"
 ```
 
 命令输出文件校验值、列差异、逐条核对结果和一条可追溯的样例。下载后可用 PowerShell 的 `Get-FileHash -Algorithm SHA256`、macOS 的 `shasum -a 256` 或 Linux 的 `sha256sum` 核对上表。原下载日期、Kaggle 版本号和公开再分发许可待核实。仓库只发布复现代码、约定和汇总产物，Raw、对照 CSV 和逐条记录的生成数据保存在本地。

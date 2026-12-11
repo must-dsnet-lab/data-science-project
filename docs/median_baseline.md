@@ -28,7 +28,7 @@
 
 ```powershell
 .\.venv\Scripts\python.exe -m unittest discover -s tests -v
-.\.venv\Scripts\python.exe .\evaluate_median_baseline.py
+.\.venv\Scripts\python.exe -m src.modeling.evaluate_median_baseline
 ```
 
 报告记录 R06 主表、R09 训练成员与各验证折成员的 SHA-256 指纹。相同输入重跑会生成相同报告。 [北美基线汇总](../reports/r10_median_baseline/na_median_baseline.json)

@@ -8,7 +8,9 @@ from pathlib import Path
 
 import pandas as pd
 
-RAW_CSV = Path(__file__).resolve().parent / "data" / "raw" / "Video Games Sales (1980-2024) - Raw.csv"
+from src.paths import ROOT
+
+RAW_CSV = ROOT / "data" / "raw" / "Video Games Sales (1980-2024) - Raw.csv"
 TEXT_FIELDS = ["title", "console", "genre", "publisher", "developer"]
 
 

@@ -1,6 +1,6 @@
 import unittest
 
-from evaluate_median_baseline import summarize_baseline
+from src.modeling.evaluate_median_baseline import summarize_baseline
 
 
 class MedianBaselineTests(unittest.TestCase):

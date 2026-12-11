@@ -6,9 +6,9 @@ from pathlib import Path
 
 import numpy as np
 
-from sample_data import INPUT_DIR, ROOT, TRAIN_YEARS, load_main_records, record_ids_sha256, write_json_report
-from split_model_data import REGION_TARGETS, split_model_records
-from train_sales_regression import (
+from src.data.sample_data import INPUT_DIR, ROOT, TRAIN_YEARS, load_main_records, record_ids_sha256, write_json_report
+from src.modeling.split_model_data import REGION_TARGETS, split_model_records
+from src.modeling.train_sales_regression import (
     CATEGORY_FIELDS, EXAMPLE_PS4, MIN_CATEGORY_COUNT, RIDGE_PENALTY, SALES_SCALE_MILLION,
     summarize_regression,
 )

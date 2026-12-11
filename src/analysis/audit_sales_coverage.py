@@ -6,8 +6,8 @@ from collections import defaultdict
 from decimal import Decimal, InvalidOperation
 from pathlib import Path
 
-from sample_data import INPUT_DIR, ROOT, TRAIN_YEARS, GameRecord, load_sample_records, write_json_report
-from split_model_data import REGION_TARGETS
+from src.data.sample_data import INPUT_DIR, ROOT, TRAIN_YEARS, GameRecord, load_sample_records, write_json_report
+from src.modeling.split_model_data import REGION_TARGETS
 
 OUTPUT_DIR = ROOT / "reports" / "eda_coverage"
 BANDS = ("Zero", "Above 0 to below 0.1", "0.1 to below 1", "1 or more")
@@ -65,8 +65,8 @@ def band_coverage(main: list[GameRecord]) -> list[dict]:
 
 
 def sensitivity(main: list[GameRecord]) -> dict:
-    from analyze_global_sales import summarize_sales
-    from analyze_regional_sales import summarize_regions
+    from src.analysis.analyze_global_sales import summarize_sales
+    from src.analysis.analyze_regional_sales import summarize_regions
 
     estimates = {}
     clean = [row for row in main if row["title_console_conflict"] != "True"]

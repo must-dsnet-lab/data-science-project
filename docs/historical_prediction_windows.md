@@ -23,9 +23,9 @@
 ## 本机验收
 
 ```powershell
-.\.venv\Scripts\python.exe .\evaluate_historical_windows.py
-.\.venv\Scripts\python.exe .\platform_prediction.py --platform PS3 --year 2011 --genre Action
-.\.venv\Scripts\python.exe .\platform_prediction.py --platform PS3 --year 2014 --genre Action
+.\.venv\Scripts\python.exe -m src.modeling.evaluate_historical_windows
+.\.venv\Scripts\python.exe -m src.modeling.platform_prediction --platform PS3 --year 2011 --genre Action
+.\.venv\Scripts\python.exe -m src.modeling.platform_prediction --platform PS3 --year 2014 --genre Action
 .\.venv\Scripts\python.exe -m streamlit run dashboard.py
 ```
 

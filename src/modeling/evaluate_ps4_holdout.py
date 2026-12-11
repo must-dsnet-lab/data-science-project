@@ -8,14 +8,14 @@ from pathlib import Path
 
 import numpy as np
 
-from sample_data import (
+from src.data.sample_data import (
     INPUT_DIR, ROOT, TRAIN_YEARS, GameRecord, load_main_records,
     observed_target_records, record_ids_sha256, write_json_report,
 )
-from split_model_data import OUTPUT as R09_REPORT
-from split_model_data import REGION_TARGETS, TEST_YEARS, count_records_and_titles, split_model_records
-from train_regional_models import OUTPUT as R12_REPORT
-from train_sales_regression import (
+from src.modeling.split_model_data import OUTPUT as R09_REPORT
+from src.modeling.split_model_data import REGION_TARGETS, TEST_YEARS, count_records_and_titles, split_model_records
+from src.modeling.train_regional_models import OUTPUT as R12_REPORT
+from src.modeling.train_sales_regression import (
     CATEGORY_FIELDS, EXAMPLE_PS4, MIN_CATEGORY_COUNT, RIDGE_PENALTY, SALES_SCALE_MILLION, fit_ridge,
 )
 

@@ -50,7 +50,7 @@ R06 为同标题同平台的候选保留了原值。为了检查这项决定，�
 ## 复现
 
 ```powershell
-python audit_sales_coverage.py
+python -m src.analysis.audit_sales_coverage
 ```
 
 绘图环境需要 `requirements-eda.txt`。报告默认生成到 `reports/eda_coverage/`。

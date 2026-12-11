@@ -27,7 +27,7 @@
 
 ```powershell
 .\.venv\Scripts\python.exe -m unittest discover -s tests -v
-.\.venv\Scripts\python.exe .\train_sales_regression.py
+.\.venv\Scripts\python.exe -m src.modeling.train_sales_regression
 ```
 
 使用现有 `requirements.txt` 的 NumPy。报告包含各折验证记录的指纹，可与 R10 逐折核对。 [岭回归运行报告](../reports/r11_sales_regression/na_ridge_regression.json)
