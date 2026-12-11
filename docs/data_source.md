@@ -14,6 +14,12 @@
 - 例如第一条《Grand Theft Auto V》PS3 记录的 Raw 发行日期为 `17-09-2013`，Cleaned 的发行年为 2013。核对过的字段组合中有四组重复，因此按表内原序和字段一起复核。
 - 后续的评分与缺失审查继续从 Raw 出发，本轮的记录对照使用发行信息与总销量。
 
+## 上游对照与适用范围
+
+早期审查将 Raw 与本地留存的 `vgchartz-2024.csv` 对照，64,016 条记录顺序一致。统一发行日期和更新日期的格式后，有三条记录的 `publisher` 在 Raw 中是 `08-Apr`，在对照文件中是 `8-4`。项目保留 Raw 原值。差异与表格自动日期转换现象相符，具体转换过程仍待核实。 [Kaggle 上游数据集](https://www.kaggle.com/datasets/asaniczka/video-game-sales-2024) · [早期审查记录](data_quality_report.md)
+
+VGChartz 说明其于 2018 年底停止自行估算软件销量，之后依据发行商或开发商公布的数字记录销量或出货量。项目用全量 Raw 检查覆盖，重点分析有有效总销量的 2000–2018 年发行记录，各区模型另外检查本区标签。 [VGChartz 数据方法](https://www.vgchartz.com/methodology.php) · [本项目样本规则](sample_preparation.md)
+
 ## 复现
 
 把 Raw 原样放进仓库的 `data/raw/`。在仓库根目录用项目的 Python 环境运行，将参数换成自己的 Cleaned CSV 路径。
@@ -22,4 +28,4 @@
 python compare_sources.py --cleaned-reference "<Cleaned CSV 的路径>"
 ```
 
-命令输出文件校验值、列差异、逐条核对结果和一条可追溯的样例。原下载日期、Kaggle 版本号和公开再分发许可待核实。
+命令输出文件校验值、列差异、逐条核对结果和一条可追溯的样例。下载后可用 PowerShell 的 `Get-FileHash -Algorithm SHA256`、macOS 的 `shasum -a 256` 或 Linux 的 `sha256sum` 核对上表。原下载日期、Kaggle 版本号和公开再分发许可待核实。仓库只发布复现代码、约定和汇总产物，Raw、对照 CSV 和逐条记录的生成数据保存在本地。

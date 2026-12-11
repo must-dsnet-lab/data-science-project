@@ -166,6 +166,12 @@ $cleanedReference = Read-Host '输入 Cleaned CSV 的完整路径'
 
 覆盖率随年份、平台和地区变化。训练期全球销量至少 100 万份的记录有 **49.20%** 四区可比，正销量但不足 10 万份的记录则为 **1.16%**。地区份额和领先地区结果应结合可比样本与分母解读。2019–2020 年仅 **63 条**记录同时有有效发行日期和总销量，2021–2024 年为 **0 条**。销量是快照中的累计值，各游戏缺少统一的发行后观测期。情景试算的历史参照数值只适用于比较发行假设。验证较新市场需要同口径的较新四区销量及独立留出。 [覆盖与候选记录敏感性](docs/sales_coverage_analysis.md) · [年限依据](docs/global_sales_analysis.md#年限依据)
 
+## 早期数据审查与协作资料
+
+项目保留了 `data-audit` 阶段的 Notebook、数据字典、质量报告和 `src/` 脚本。复查早期审查时可用 `python -m src.prepare_data --raw "data/raw/Video Games Sales (1980-2024) - Raw.csv"` 生成 `data/processed/`。当前前端加载 `prepare_samples.py` 生成的 `data/processed-rebuild/`，请按本页「本机启动」步骤准备。 [审查 Notebook](notebooks/01_data_audit.ipynb) · [数据字典](docs/data_dictionary.md) · [数据质量报告](docs/data_quality_report.md)
+
+组员在复核与开发时记录代码版本、运行命令和实际结果。课程提交时间和格式请以课程正式通知为准。 [开发规范](CONTRIBUTING.md) · [仓库协作指令](AGENTS.md) · [课程要求核对](docs/course_requirements.md)
+
 ## 小组复核待办
 
 下表沿用问题定义中的协调分工。个人贡献在完成后按实际工作与证据填写。
