@@ -108,3 +108,11 @@ I independently ranked the 15,141 game–platform records released in 2000–201
 I recalculated regional shares from individual records and cross-checked the totals by platform and genre. Among the 82 comparable PS4 records out of 196, PAL accounted for 43.04% when each record had equal weight and 46.71% when sales were pooled. [Regional results](../reports/r08_regional_sales/regional_sales_shares.csv) · [Segment tables](regional_sales_segments.md)
 
 I added regression tests for a tie at the top-decile cutoff, observed zeros, incomplete regional records and the two weighting methods. On Python 3.12.12, `python -m unittest discover -s tests -v` passed all 51 tests, including the exploration filters. Both the Streamlit home page and health endpoint returned HTTP 200. [Sales summary tests](../tests/test_sales_summaries.py) · [Dashboard checks](../tests/test_dashboard_exploration.py)
+
+### Feng Sunzhou — dashboard updates and validation
+
+I added a Chinese–English switch across all three dashboard pages and labeled each bar with its value. The share axis stays between 0% and 100% when users scroll. I moved shared sample counts, coverage and total regional sales above the overall table. Each row now shows one region’s rank, sales, share and mean sales per comparable record. Grouped views retain their own sample counts and coverage. [Dashboard revision](https://github.com/must-dsnet-lab/data-science-project/commit/17ea23a1c5692053a0aa9a24647be92c496bb7e0)
+
+I checked both weighting methods on the same 1,763 comparable records. Japan ranked third with equal record weights (16.61%) and fourth when sales were pooled (7.69%). Other moved from fourth (10.42%) to third (12.16%). Pooling gives more weight to releases with higher combined sales. The regional totals and per-record means stayed the same. [Regional sales table](../reports/r08_regional_sales/regional_sales_shares.csv)
+
+I checked the English interface on all three pages and extended the dashboard tests to verify the four-region total, share ranks and mean sales after filtering. All 51 tests passed. [Exploration tests](../tests/test_dashboard_exploration.py) · [Pull request #4](https://github.com/must-dsnet-lab/data-science-project/pull/4)
